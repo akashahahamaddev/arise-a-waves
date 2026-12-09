@@ -70,11 +70,11 @@
       "atk": 1498,
       "def": 1152,
       "maxCircle": "CMC",
-      "effect": "Must first be Erosion ARISA from your Extra Entity Zone by removing 7 Corruption Counters from your field. When this card is ARISA: Attach 1 ARMORY card from the PAST to this card. Once per turn: You can equip 1 ARMORY from either player's PAST to this card. Once per turn, when an ARMORY is equipped to a Floranette entity you control: You can draw 1 card. When this card is ARISA from your ARISA Deck: inflict 126 damage to your opponent.",
+      "effect": "EROSION ARISA Cost: 7 Corruption Counters from your field. When this card is ARISA: Attach 1 ARMORY card from the PAST to this card. Once per turn: You can equip 1 ARMORY from either player's PAST to this card. Once per turn, when an ARMORY is equipped to a Floranette entity you control: You can draw 1 card.",
       "profiles": {
-        "CC": "Must first be Erosion ARISA from your Extra Entity Zone by removing 7 Corruption Counters from your field. When this card is ARISA: Attach 1 ARMORY card from the PAST to this card.",
-        "BC": "Must first be Erosion ARISA from your Extra Entity Zone by removing 7 Corruption Counters from your field. When this card is ARISA: Attach 1 ARMORY card from the PAST to this card. Once per turn: You can equip 1 ARMORY from either player's PAST to this card.",
-        "CMC": "Must first be Erosion ARISA from your Extra Entity Zone by removing 7 Corruption Counters from your field. When this card is ARISA: Attach 1 ARMORY card from the PAST to this card. Once per turn: You can equip 1 ARMORY from either player's PAST to this card. Once per turn, when an ARMORY is equipped to a Floranette entity you control: You can draw 1 card. When this card is ARISA from your ARISA Deck: inflict 126 damage to your opponent."
+        "CC": "EROSION ARISA Cost: 7 Corruption Counters from your field. When this card is ARISA: Attach 1 ARMORY card from the PAST to this card.",
+        "BC": "EROSION ARISA Cost: 7 Corruption Counters from your field. When this card is ARISA: Attach 1 ARMORY card from the PAST to this card. Once per turn: You can equip 1 ARMORY from either player's PAST to this card.",
+        "CMC": "EROSION ARISA Cost: 7 Corruption Counters from your field. When this card is ARISA: Attach 1 ARMORY card from the PAST to this card. Once per turn: You can equip 1 ARMORY from either player's PAST to this card. Once per turn, when an ARMORY is equipped to a Floranette entity you control: You can draw 1 card."
       },
       "lore": "The failed king seized the blue flame he had beaten out of her, and it ate him from the inside.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/gulotone-floranette-blue-flame-is-mine/"
@@ -127,11 +127,11 @@
       "atk": 2000,
       "def": 1500,
       "maxCircle": "CMC",
-      "effect": "Must first be Erosion ARISA from your Extra Entity Zone by removing 5 Corruption Counters from your field. When this card is ARISA: Attach 1 ARMORY card from the PAST to this card. Once per turn (Quick Effect): When your opponent activates an entity effect: You can shuffle 2 \"Floranette\" cards from your PAST into your Deck; negate the activation, and if you do, gain 200 Memories. When this card is ARISA from your ARISA Deck: inflict 90 damage to your opponent.",
+      "effect": "EROSION ARISA Cost: 5 Corruption Counters from your field. When this card is ARISA: Attach 1 ARMORY card from the PAST to this card. Once per turn (Quick Effect): When your opponent activates an entity effect: You can shuffle 2 \"Floranette\" cards from your PAST into your Deck; negate the activation, and if you do, gain 200 Memories.",
       "profiles": {
-        "CC": "Must first be Erosion ARISA from your Extra Entity Zone by removing 5 Corruption Counters from your field. When this card is ARISA: Attach 1 ARMORY card from the PAST to this card.",
-        "BC": "Must first be Erosion ARISA from your Extra Entity Zone by removing 5 Corruption Counters from your field. When this card is ARISA: Attach 1 ARMORY card from the PAST to this card. Once per turn (Quick Effect): When your opponent activates an entity effect: You can shuffle 2 \"Floranette\" cards from your PAST into your Deck; negate the activation, and if you do, gain 200 Memories.",
-        "CMC": "Must first be Erosion ARISA from your Extra Entity Zone by removing 5 Corruption Counters from your field. When this card is ARISA: Attach 1 ARMORY card from the PAST to this card. Once per turn (Quick Effect): When your opponent activates an entity effect: You can shuffle 2 \"Floranette\" cards from your PAST into your Deck; negate the activation, and if you do, gain 200 Memories. When this card is ARISA from your ARISA Deck: inflict 90 damage to your opponent."
+        "CC": "EROSION ARISA Cost: 5 Corruption Counters from your field. When this card is ARISA: Attach 1 ARMORY card from the PAST to this card.",
+        "BC": "EROSION ARISA Cost: 5 Corruption Counters from your field. When this card is ARISA: Attach 1 ARMORY card from the PAST to this card. Once per turn (Quick Effect): When your opponent activates an entity effect: You can shuffle 2 \"Floranette\" cards from your PAST into your Deck; negate the activation, and if you do, gain 200 Memories.",
+        "CMC": "EROSION ARISA Cost: 5 Corruption Counters from your field. When this card is ARISA: Attach 1 ARMORY card from the PAST to this card. Once per turn (Quick Effect): When your opponent activates an entity effect: You can shuffle 2 \"Floranette\" cards from your PAST into your Deck; negate the activation, and if you do, gain 200 Memories."
       },
       "lore": "The chains melted in blue fire. What walked out of the dungeon was no longer a peasant girl.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/silverheart-escape-from-dungeon/"
@@ -146,11 +146,11 @@
       "atk": 180,
       "def": 160,
       "maxCircle": "CMC",
-      "effect": "Must first be Possessed ARISA from your Extra Entity Zone by using 1 Psychic entity and 1 or more non-Psychic entities whose total Levels equal 6. Each time an ARMORY is equipped to a \"Floranette\" entity you control: Place 1 Corruption Counter on that entity. Once per turn: You can send 1 \"Floranette\" card from your hand to the PAST; send the top 2 cards of your Deck to the PAST. When this card is ARISA from your ARISA Deck: inflict 108 damage to your opponent.",
+      "effect": "POSSESSED ARISA Cost: 1 Psychic entity + 1 or more non-Psychic entities whose Levels total 6. Each time an ARMORY is equipped to a \"Floranette\" entity you control: Place 1 Corruption Counter on that entity. Once per turn: You can send 1 \"Floranette\" card from your hand to the PAST; send the top 2 cards of your Deck to the PAST.",
       "profiles": {
-        "CC": "Must first be Possessed ARISA from your Extra Entity Zone by using 1 Psychic entity and 1 or more non-Psychic entities whose total Levels equal 6. Each time an ARMORY is equipped to a \"Floranette\" entity you control: Place 1 Corruption Counter on that entity.",
-        "BC": "Must first be Possessed ARISA from your Extra Entity Zone by using 1 Psychic entity and 1 or more non-Psychic entities whose total Levels equal 6. Each time an ARMORY is equipped to a \"Floranette\" entity you control: Place 1 Corruption Counter on that entity. Once per turn: You can send 1 \"Floranette\" card from your hand to the PAST; send the top 2 cards of your Deck to the PAST.",
-        "CMC": "Must first be Possessed ARISA from your Extra Entity Zone by using 1 Psychic entity and 1 or more non-Psychic entities whose total Levels equal 6. Each time an ARMORY is equipped to a \"Floranette\" entity you control: Place 1 Corruption Counter on that entity. Once per turn: You can send 1 \"Floranette\" card from your hand to the PAST; send the top 2 cards of your Deck to the PAST. When this card is ARISA from your ARISA Deck: inflict 108 damage to your opponent."
+        "CC": "POSSESSED ARISA Cost: 1 Psychic entity + 1 or more non-Psychic entities whose Levels total 6. Each time an ARMORY is equipped to a \"Floranette\" entity you control: Place 1 Corruption Counter on that entity.",
+        "BC": "POSSESSED ARISA Cost: 1 Psychic entity + 1 or more non-Psychic entities whose Levels total 6. Each time an ARMORY is equipped to a \"Floranette\" entity you control: Place 1 Corruption Counter on that entity. Once per turn: You can send 1 \"Floranette\" card from your hand to the PAST; send the top 2 cards of your Deck to the PAST.",
+        "CMC": "POSSESSED ARISA Cost: 1 Psychic entity + 1 or more non-Psychic entities whose Levels total 6. Each time an ARMORY is equipped to a \"Floranette\" entity you control: Place 1 Corruption Counter on that entity. Once per turn: You can send 1 \"Floranette\" card from your hand to the PAST; send the top 2 cards of your Deck to the PAST."
       },
       "lore": "They burned the slum to clear the debtors out. She laughed until the flames turned blue.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/silverheart-slum-burned-and-goes-insane/"
