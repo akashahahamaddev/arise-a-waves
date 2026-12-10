@@ -89,11 +89,11 @@
       "atk": 1219,
       "def": 636,
       "maxCircle": "CMC",
-      "effect": "If an entity is equipped, you can Special ARISE this card, send 2 cards from your Deck to PAST. If this card is sent to PAST by a card effect except by its own effect, Special ARISE it, equip 1 ARMORY from your PAST to it, and it gains 300 ATK until the end of the turn. Once per counter, each time your opponent's entity activate an effect, you can send 2 equipped cards to any of your entities to your PAST, then negate the activation of the opponent effect.",
+      "effect": "When your opponent activates an entity effect (once per turn): send 2 cards equipped to your entities to the PAST → negate that activation",
       "profiles": {
-        "CC": "If an entity is equipped, you can Special ARISE this card, send 2 cards from your Deck to PAST.",
-        "BC": "If an entity is equipped, you can Special ARISE this card, send 2 cards from your Deck to PAST. If this card is sent to PAST by a card effect except by its own effect, Special ARISE it, equip 1 ARMORY from your PAST to it, and it gains 300 ATK until the end of the turn.",
-        "CMC": "If an entity is equipped, you can Special ARISE this card, send 2 cards from your Deck to PAST. If this card is sent to PAST by a card effect except by its own effect, Special ARISE it, equip 1 ARMORY from your PAST to it, and it gains 300 ATK until the end of the turn. Once per counter, each time your opponent's entity activate an effect, you can send 2 equipped cards to any of your entities to your PAST, then negate the activation of the opponent effect."
+        "CC": "",
+        "BC": "",
+        "CMC": "When your opponent activates an entity effect (once per turn): send 2 cards equipped to your entities to the PAST → negate that activation"
       },
       "lore": "Long retired from the Darkmagia throne, Selene lives out her twilight years among the ruins of Floranette, Vex and Jax still at her side. Whether old age or an old enemy reaches her first, she waits.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/t5/"
@@ -127,11 +127,11 @@
       "atk": 500,
       "def": 200,
       "maxCircle": "BC",
-      "effect": "This card can make a second attack during each Battle Phase.\nIf a card is Special ARISEd by your opponent, if your opponent has Special ARISEd 2 or more times this turn: discard this card → draw 2",
+      "effect": "This card can make a second attack during each Battle Phase.\nIf a card your opponent controls is Special ARISEd by your opponent (once per turn): discard this card → draw 2",
       "profiles": {
-        "CC": "If a card is Special ARISEd by your opponent, if your opponent has Special ARISEd 2 or more times this turn: discard this card → draw 2",
-        "BC": "This card can make a second attack during each Battle Phase.\nIf a card is Special ARISEd by your opponent, if your opponent has Special ARISEd 2 or more times this turn: discard this card → draw 2",
-        "CMC": "This card can make a second attack during each Battle Phase.\nIf a card is Special ARISEd by your opponent, if your opponent has Special ARISEd 2 or more times this turn: discard this card → draw 2"
+        "CC": "If a card your opponent controls is Special ARISEd by your opponent (once per turn): discard this card → draw 2",
+        "BC": "This card can make a second attack during each Battle Phase.\nIf a card your opponent controls is Special ARISEd by your opponent (once per turn): discard this card → draw 2",
+        "CMC": "This card can make a second attack during each Battle Phase.\nIf a card your opponent controls is Special ARISEd by your opponent (once per turn): discard this card → draw 2"
       },
       "lore": "A propaganda slogan used by the Darkmagia oligarchs to justify taxing the absolute poorest of the realm.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/m7/"
@@ -290,7 +290,7 @@
     },
     {
       "id": "m16",
-      "name": "Umbra, the Darkmagia Dragon",
+      "name": "Umbra the Darkmagia Dragon",
       "category": "entity",
       "kind": "arisaPossessed",
       "faction": "darkmagia",
@@ -298,11 +298,11 @@
       "atk": 573,
       "def": 662,
       "maxCircle": "CMC",
-      "effect": "POSSESSED ARISA Cost: 1 Psychic entity + 1 or more non-Psychic entities whose Levels total 10. Once per counter 4 or higher, you can send all equipped ARMORY cards on the field to the PAST, then your opponent mills cards equal to the number of cards sent.",
+      "effect": "POSSESSED ARISA Cost: 1 Psychic entity + 1 or more non-Psychic entities whose Levels total 10.\nQuick Effect, as Chain Link 2 or higher (once per chain) → send all ARMORYs equipped to either player’s entities to the PAST, then your opponent sends that many cards from the top of their Deck to the PAST\nOn the field and in the PAST, this card is also treated as \"Erosion Caller\"",
       "profiles": {
-        "CC": "POSSESSED ARISA Cost: 1 Psychic entity + 1 or more non-Psychic entities whose Levels total 10. Once per counter 4 or higher, you can send all equipped ARMORY cards on the field to the PAST, then your opponent mills cards equal to the number of cards sent.",
-        "BC": "POSSESSED ARISA Cost: 1 Psychic entity + 1 or more non-Psychic entities whose Levels total 10. Once per counter 4 or higher, you can send all equipped ARMORY cards on the field to the PAST, then your opponent mills cards equal to the number of cards sent.",
-        "CMC": "POSSESSED ARISA Cost: 1 Psychic entity + 1 or more non-Psychic entities whose Levels total 10. Once per counter 4 or higher, you can send all equipped ARMORY cards on the field to the PAST, then your opponent mills cards equal to the number of cards sent."
+        "CC": "POSSESSED ARISA Cost: 1 Psychic entity + 1 or more non-Psychic entities whose Levels total 10.\nQuick Effect, as Chain Link 2 or higher (once per chain) → send all ARMORYs equipped to either player’s entities to the PAST, then your opponent sends that many cards from the top of their Deck to the PAST\nOn the field and in the PAST, this card is also treated as \"Erosion Caller\"",
+        "BC": "POSSESSED ARISA Cost: 1 Psychic entity + 1 or more non-Psychic entities whose Levels total 10.\nQuick Effect, as Chain Link 2 or higher (once per chain) → send all ARMORYs equipped to either player’s entities to the PAST, then your opponent sends that many cards from the top of their Deck to the PAST\nOn the field and in the PAST, this card is also treated as \"Erosion Caller\"",
+        "CMC": "POSSESSED ARISA Cost: 1 Psychic entity + 1 or more non-Psychic entities whose Levels total 10.\nQuick Effect, as Chain Link 2 or higher (once per chain) → send all ARMORYs equipped to either player’s entities to the PAST, then your opponent sends that many cards from the top of their Deck to the PAST\nOn the field and in the PAST, this card is also treated as \"Erosion Caller\""
       },
       "lore": "A mythical beast of pure shadow, awakened by the massive concentration of dark magical wealth in the capital.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/m16/"
@@ -389,15 +389,15 @@
       "category": "entity",
       "kind": "arisaPossessed",
       "faction": "floranette",
-      "level": 4,
-      "atk": 576,
+      "level": 8,
+      "atk": 1576,
       "def": 1440,
       "maxCircle": "CMC",
-      "effect": "POSSESSED ARISA Cost: 1 Psychic entity + 1 or more non-Psychic entities whose Levels total 4. When this card is ARISA: you may equip 1 ARMORY from either player's PAST to this entity.",
+      "effect": "POSSESSED ARISA Cost: 1 Psychic entity + 1 or more non-Psychic entities whose Levels total 4. If this card is ARISA → Set 1 \"Floranette\" Caster or Restrain from your Deck to your field",
       "profiles": {
-        "CC": "POSSESSED ARISA Cost: 1 Psychic entity + 1 or more non-Psychic entities whose Levels total 4. When this card is ARISA: you may equip 1 ARMORY from either player's PAST to this entity.",
-        "BC": "POSSESSED ARISA Cost: 1 Psychic entity + 1 or more non-Psychic entities whose Levels total 4. When this card is ARISA: you may equip 1 ARMORY from either player's PAST to this entity.",
-        "CMC": "POSSESSED ARISA Cost: 1 Psychic entity + 1 or more non-Psychic entities whose Levels total 4. When this card is ARISA: you may equip 1 ARMORY from either player's PAST to this entity."
+        "CC": "POSSESSED ARISA Cost: 1 Psychic entity + 1 or more non-Psychic entities whose Levels total 4. If this card is ARISA → Set 1 \"Floranette\" Caster or Restrain from your Deck to your field",
+        "BC": "POSSESSED ARISA Cost: 1 Psychic entity + 1 or more non-Psychic entities whose Levels total 4. If this card is ARISA → Set 1 \"Floranette\" Caster or Restrain from your Deck to your field",
+        "CMC": "POSSESSED ARISA Cost: 1 Psychic entity + 1 or more non-Psychic entities whose Levels total 4. If this card is ARISA → Set 1 \"Floranette\" Caster or Restrain from your Deck to your field"
       },
       "lore": "A former royal guard whose duty extended beyond death, now blindly protecting empty, crumbling vaults.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/m21/"
@@ -450,11 +450,11 @@
       "atk": 14,
       "def": 13,
       "maxCircle": "CMC",
-      "effect": "EROSION ARISA Cost: 6 Corruption Counters from your field. When this card is ARISA: Attach 1 ARMORY card from the PAST to this card. If this card is ARISA: Target 1 entity your opponent controls; send it to the PAST, and if you do, your opponent sends the top 3 cards of their Deck to the PAST. If this card is sent to the PAST: You can add 1 Floranette or Darkmagia Caster from your Deck to your hand. This card can make a second attack during each Battle Phase.",
+      "effect": "EROSION ARISA Cost: 6 Corruption Counters from your field.\nThis card can make a second attack during each Battle Phase.\nIf this card is ARISA → send 1 entity your opponent controls to the PAST, and if you do, send the top 3 cards of your opponent's Deck to the PAST",
       "profiles": {
-        "CC": "EROSION ARISA Cost: 6 Corruption Counters from your field. When this card is ARISA: Attach 1 ARMORY card from the PAST to this card. This card can make a second attack during each Battle Phase.",
-        "BC": "EROSION ARISA Cost: 6 Corruption Counters from your field. When this card is ARISA: Attach 1 ARMORY card from the PAST to this card. If this card is ARISA: Target 1 entity your opponent controls; send it to the PAST, and if you do, your opponent sends the top 3 cards of their Deck to the PAST. This card can make a second attack during each Battle Phase.",
-        "CMC": "EROSION ARISA Cost: 6 Corruption Counters from your field. When this card is ARISA: Attach 1 ARMORY card from the PAST to this card. If this card is ARISA: Target 1 entity your opponent controls; send it to the PAST, and if you do, your opponent sends the top 3 cards of their Deck to the PAST. If this card is sent to the PAST: You can add 1 Floranette or Darkmagia Caster from your Deck to your hand. This card can make a second attack during each Battle Phase."
+        "CC": "EROSION ARISA Cost: 6 Corruption Counters from your field. This card can make a second attack during each Battle Phase.",
+        "BC": "EROSION ARISA Cost: 6 Corruption Counters from your field.\nThis card can make a second attack during each Battle Phase.\nIf this card is ARISA → send 1 entity your opponent controls to the PAST, and if you do, send the top 3 cards of your opponent's Deck to the PAST",
+        "CMC": "EROSION ARISA Cost: 6 Corruption Counters from your field.\nThis card can make a second attack during each Battle Phase.\nIf this card is ARISA → send 1 entity your opponent controls to the PAST, and if you do, send the top 3 cards of your opponent's Deck to the PAST"
       },
       "lore": "Her weeping evolved into a hypnotic, deadly song. She lures desperate scavengers into the ruins of the old kingdom only to end their misery.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/m24/"
@@ -1077,11 +1077,11 @@
       "atk": 650,
       "def": 575,
       "maxCircle": "CMC",
-      "effect": "You can Special ARISE this card (from your hand) by sending 1 \"Floranette\" or \"Zephira\" entity you control to the PAST. (Quick Effect): When a card is sent to your opponent's PAST or shuffled into your opponent's Deck: You can Special ARISE this card from your hand. If this card is Special ARISE: You can send 1 \"Floranette\" or \"Sunken\" card from your Deck to the PAST, and if you do, add 1 ARMORY card from your PAST to your hand. Once per turn: If a \"Zephira\" card is shuffled into your Deck, you can Special ARISE 1 \"Floranette\" entity from your PAST in Defense Position. If a \"Floranette\" card is sent to the PAST, you can add 1 \"Zephira\" card from your Deck to your hand. You can only use each effect of \"Cloey Silverheart, the Floranette Zephira Descendant\" once per turn.",
+      "effect": "From your hand (once per turn, by name): send 1 \"Floranette\" or \"Zephira\" entity you control to the PAST → Special ARISE this card\nIf this card is Normal or Special ARISEd (once per turn, by name) → send up to 1 \"Floranette\", \"Sunken\" or \"Zephira\" card from your Deck to the PAST, then add up to 1 \"Floranette\", \"Sunken\" or \"Zephira\" card or ARMORY from your Deck or PAST to your hand",
       "profiles": {
-        "CC": "You can Special ARISE this card (from your hand) by sending 1 \"Floranette\" or \"Zephira\" entity you control to the PAST. You can only use each effect of \"Cloey Silverheart, the Floranette Zephira Descendant\" once per turn.",
-        "BC": "You can Special ARISE this card (from your hand) by sending 1 \"Floranette\" or \"Zephira\" entity you control to the PAST. (Quick Effect): When a card is sent to your opponent's PAST or shuffled into your opponent's Deck: You can Special ARISE this card from your hand. You can only use each effect of \"Cloey Silverheart, the Floranette Zephira Descendant\" once per turn.",
-        "CMC": "You can Special ARISE this card (from your hand) by sending 1 \"Floranette\" or \"Zephira\" entity you control to the PAST. (Quick Effect): When a card is sent to your opponent's PAST or shuffled into your opponent's Deck: You can Special ARISE this card from your hand. If this card is Special ARISE: You can send 1 \"Floranette\" or \"Sunken\" card from your Deck to the PAST, and if you do, add 1 ARMORY card from your PAST to your hand. Once per turn: If a \"Zephira\" card is shuffled into your Deck, you can Special ARISE 1 \"Floranette\" entity from your PAST in Defense Position. If a \"Floranette\" card is sent to the PAST, you can add 1 \"Zephira\" card from your Deck to your hand. You can only use each effect of \"Cloey Silverheart, the Floranette Zephira Descendant\" once per turn."
+        "CC": "From your hand (once per turn, by name): send 1 \"Floranette\" or \"Zephira\" entity you control to the PAST → Special ARISE this card",
+        "BC": "From your hand (once per turn, by name): send 1 \"Floranette\" or \"Zephira\" entity you control to the PAST → Special ARISE this card",
+        "CMC": "From your hand (once per turn, by name): send 1 \"Floranette\" or \"Zephira\" entity you control to the PAST → Special ARISE this card\nIf this card is Normal or Special ARISEd (once per turn, by name) → send up to 1 \"Floranette\", \"Sunken\" or \"Zephira\" card from your Deck to the PAST, then add up to 1 \"Floranette\", \"Sunken\" or \"Zephira\" card or ARMORY from your Deck or PAST to your hand"
       },
       "lore": "Descendant of the ancient Zephira hubris and Silverheart sword masters, she inherited the ancestral sin of drowning dreams in steel.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/cloey-silverheart-the-floranette-zephira-descendant/"
@@ -1096,11 +1096,11 @@
       "atk": 666,
       "def": 476,
       "maxCircle": "CMC",
-      "effect": "You can Special ARISE this card (from your hand) by sending 1 \"Floranette\" or \"Syndica\" card you control or in your hand to the PAST. (Quick Effect): When your opponent activates a card or effect, or if your opponent controls more entities than you: You can Special ARISE this card from your hand. If this card is Special ARISE: You can add 1 Level 4 or lower \"Floranette\" or \"Syndica\" entity from your Deck to your hand. Once per turn: You can send 1 card you control to the PAST; destroy 1 card your opponent controls. If you control 2 or more Syndica entities, this card gains 200 ATK and inflicts piercing battle damage. You can only use each effect of \"Jack Silverheart of Floranette Syndica\" once per turn.",
+      "effect": "When your opponent activates a card or effect (once per turn, by name) → Special ARISE this card\nIf this card is Special ARISEd (once per turn, by name) → add up to 1 \"Floranette\" or \"Syndica\" entity (Level 4 or lower) from your Deck to your hand\nMain Phase, as Chain Link 3 or higher (once per turn): send 1 card you control to the PAST → destroy 1 card your opponent controls",
       "profiles": {
-        "CC": "You can Special ARISE this card (from your hand) by sending 1 \"Floranette\" or \"Syndica\" card you control or in your hand to the PAST. You can only use each effect of \"Jack Silverheart of Floranette Syndica\" once per turn.",
-        "BC": "You can Special ARISE this card (from your hand) by sending 1 \"Floranette\" or \"Syndica\" card you control or in your hand to the PAST. (Quick Effect): When your opponent activates a card or effect, or if your opponent controls more entities than you: You can Special ARISE this card from your hand. You can only use each effect of \"Jack Silverheart of Floranette Syndica\" once per turn.",
-        "CMC": "You can Special ARISE this card (from your hand) by sending 1 \"Floranette\" or \"Syndica\" card you control or in your hand to the PAST. (Quick Effect): When your opponent activates a card or effect, or if your opponent controls more entities than you: You can Special ARISE this card from your hand. If this card is Special ARISE: You can add 1 Level 4 or lower \"Floranette\" or \"Syndica\" entity from your Deck to your hand. Once per turn: You can send 1 card you control to the PAST; destroy 1 card your opponent controls. If you control 2 or more Syndica entities, this card gains 200 ATK and inflicts piercing battle damage. You can only use each effect of \"Jack Silverheart of Floranette Syndica\" once per turn."
+        "CC": "",
+        "BC": "When your opponent activates a card or effect (once per turn, by name) → Special ARISE this card",
+        "CMC": "When your opponent activates a card or effect (once per turn, by name) → Special ARISE this card\nIf this card is Special ARISEd (once per turn, by name) → add up to 1 \"Floranette\" or \"Syndica\" entity (Level 4 or lower) from your Deck to your hand\nMain Phase, as Chain Link 3 or higher (once per turn): send 1 card you control to the PAST → destroy 1 card your opponent controls"
       },
       "lore": "A rebellious Silverheart who walked away from sacred nobility into Syndica's underworld, wielding forbidden psychic blades to pay old blood debts.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/jack-silverheart-of-floranette-syndica/"
@@ -1115,11 +1115,11 @@
       "atk": 650,
       "def": 539,
       "maxCircle": "CMC",
-      "effect": "From your hand (once per turn, by name): send 1 \"Floranette\" or \"Syndica\" card (other than this card) you control to the PAST → Special ARISE this card\nIf a card you own is sent to the PAST (once per turn, by name) → Special ARISE this card\nIf this card is Special ARISEd (once per turn, by name) → Special ARISE up to 1 \"Floranette\" or \"Syndica\" entity (Level 4 or lower) from your PAST in Defense Position\nWhile during your opponent's turn, each \"Floranette\" or \"Syndica\" entity you control gains 300 ATK\nIf this card is sent to the PAST by ARISA (once per turn, by name) → draw 1, then negate the effects of 1 random entity your opponent controls",
+      "effect": "If this card is Special ARISEd (once per turn, by name) → Special ARISE up to 1 \"Floranette\" or \"Syndica\" entity (Level 4 or lower) from your PAST in Defense Position\nIf this card is sent to the PAST by ARISA (once per turn, by name) → draw 1, then negate the effects of 1 random entity your opponent controls until the End Phase",
       "profiles": {
-        "CC": "From your hand (once per turn, by name): send 1 \"Floranette\" or \"Syndica\" card (other than this card) you control to the PAST → Special ARISE this card",
-        "BC": "From your hand (once per turn, by name): send 1 \"Floranette\" or \"Syndica\" card (other than this card) you control to the PAST → Special ARISE this card\nIf a card you own is sent to the PAST (once per turn, by name) → Special ARISE this card",
-        "CMC": "From your hand (once per turn, by name): send 1 \"Floranette\" or \"Syndica\" card (other than this card) you control to the PAST → Special ARISE this card\nIf a card you own is sent to the PAST (once per turn, by name) → Special ARISE this card\nIf this card is Special ARISEd (once per turn, by name) → Special ARISE up to 1 \"Floranette\" or \"Syndica\" entity (Level 4 or lower) from your PAST in Defense Position\nWhile during your opponent's turn, each \"Floranette\" or \"Syndica\" entity you control gains 300 ATK\nIf this card is sent to the PAST by ARISA (once per turn, by name) → draw 1, then negate the effects of 1 random entity your opponent controls"
+        "CC": "",
+        "BC": "",
+        "CMC": "If this card is Special ARISEd (once per turn, by name) → Special ARISE up to 1 \"Floranette\" or \"Syndica\" entity (Level 4 or lower) from your PAST in Defense Position\nIf this card is sent to the PAST by ARISA (once per turn, by name) → draw 1, then negate the effects of 1 random entity your opponent controls until the End Phase"
       },
       "lore": "Jack's kin in Syndica's back alleys, she channels ancestral psychic fires into twin daggers to sever the chains of her family's ancient transgressions.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/kate-silverheart-of-floranette-syndica/"
@@ -1684,12 +1684,12 @@
       "level": 0,
       "atk": 0,
       "def": 0,
-      "maxCircle": "BC",
-      "effect": "Activate (stays face-up)\nIf it is Chain Link 3 or higher, you can activate this card from your hand\nQuick Effect, as Chain Link 4 or higher (once per turn) → each player sends the top 1 card of their Deck to the PAST\nMain Phase (once per turn), if you control 1 or more \"Darkmagia\" entity → equip 1 ARMORY from your opponent's PAST to 1 entity you control\nEach \"Darkmagia\" entity you control gains 500 ATK and inflicts piercing damage",
+      "maxCircle": "CC",
+      "effect": "Activate (stays face-up)\nIf it is Chain Link 3 or higher, you can activate this card from your hand\nQuick Effect, as Chain Link 4 or higher (once per turn) → each player sends the top 1 card of their Deck to the PAST",
       "profiles": {
         "CC": "Activate (stays face-up)\nIf it is Chain Link 3 or higher, you can activate this card from your hand\nQuick Effect, as Chain Link 4 or higher (once per turn) → each player sends the top 1 card of their Deck to the PAST",
-        "BC": "Activate (stays face-up)\nIf it is Chain Link 3 or higher, you can activate this card from your hand\nQuick Effect, as Chain Link 4 or higher (once per turn) → each player sends the top 1 card of their Deck to the PAST\nMain Phase (once per turn), if you control 1 or more \"Darkmagia\" entity → equip 1 ARMORY from your opponent's PAST to 1 entity you control\nEach \"Darkmagia\" entity you control gains 500 ATK and inflicts piercing damage",
-        "CMC": "Activate (stays face-up)\nIf it is Chain Link 3 or higher, you can activate this card from your hand\nQuick Effect, as Chain Link 4 or higher (once per turn) → each player sends the top 1 card of their Deck to the PAST\nMain Phase (once per turn), if you control 1 or more \"Darkmagia\" entity → equip 1 ARMORY from your opponent's PAST to 1 entity you control\nEach \"Darkmagia\" entity you control gains 500 ATK and inflicts piercing damage"
+        "BC": "Activate (stays face-up)\nIf it is Chain Link 3 or higher, you can activate this card from your hand\nQuick Effect, as Chain Link 4 or higher (once per turn) → each player sends the top 1 card of their Deck to the PAST",
+        "CMC": "Activate (stays face-up)\nIf it is Chain Link 3 or higher, you can activate this card from your hand\nQuick Effect, as Chain Link 4 or higher (once per turn) → each player sends the top 1 card of their Deck to the PAST"
       },
       "lore": "The sinister economic engine of the kingdom, trading hexes, souls, and curses as currency to keep the aristocrats endlessly wealthy.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/s5/"
@@ -1989,11 +1989,11 @@
       "atk": 0,
       "def": 0,
       "maxCircle": "BC",
-      "effect": "If it is Chain Link 2 or higher and you control 1 or more \"Sakakris\" entity, you can activate this card from your hand\nWhen a \"Sakakris\" entity is equipped to this card (once per turn) → this card gains 300 ATK\nIf this card is sent to the PAST (once per turn) → Special ARISE 1 \"Sakakris\" entity from your PAST",
+      "effect": "If it is Chain Link 2 or higher and you control 1 or more \"Sakakris\" entity, you can activate this card from your hand\nWhen this card is equipped to a \"Sakakris\" entity (once per turn) → Special ARISE 1 \"Sakakris\" entity at random from your Deck, PAST or banished cards\nIf this card is sent to the PAST (once per turn) → Special ARISE 1 \"Sakakris\" entity from your PAST",
       "profiles": {
-        "CC": "If it is Chain Link 2 or higher and you control 1 or more \"Sakakris\" entity, you can activate this card from your hand\nWhen a \"Sakakris\" entity is equipped to this card (once per turn) → this card gains 300 ATK",
-        "BC": "If it is Chain Link 2 or higher and you control 1 or more \"Sakakris\" entity, you can activate this card from your hand\nWhen a \"Sakakris\" entity is equipped to this card (once per turn) → this card gains 300 ATK\nIf this card is sent to the PAST (once per turn) → Special ARISE 1 \"Sakakris\" entity from your PAST",
-        "CMC": "If it is Chain Link 2 or higher and you control 1 or more \"Sakakris\" entity, you can activate this card from your hand\nWhen a \"Sakakris\" entity is equipped to this card (once per turn) → this card gains 300 ATK\nIf this card is sent to the PAST (once per turn) → Special ARISE 1 \"Sakakris\" entity from your PAST"
+        "CC": "If it is Chain Link 2 or higher and you control 1 or more \"Sakakris\" entity, you can activate this card from your hand\nWhen this card is equipped to a \"Sakakris\" entity (once per turn) → Special ARISE 1 \"Sakakris\" entity at random from your Deck, PAST or banished cards",
+        "BC": "If it is Chain Link 2 or higher and you control 1 or more \"Sakakris\" entity, you can activate this card from your hand\nWhen this card is equipped to a \"Sakakris\" entity (once per turn) → Special ARISE 1 \"Sakakris\" entity at random from your Deck, PAST or banished cards\nIf this card is sent to the PAST (once per turn) → Special ARISE 1 \"Sakakris\" entity from your PAST",
+        "CMC": "If it is Chain Link 2 or higher and you control 1 or more \"Sakakris\" entity, you can activate this card from your hand\nWhen this card is equipped to a \"Sakakris\" entity (once per turn) → Special ARISE 1 \"Sakakris\" entity at random from your Deck, PAST or banished cards\nIf this card is sent to the PAST (once per turn) → Special ARISE 1 \"Sakakris\" entity from your PAST"
       },
       "lore": "The azure cadence of Sakakris, flowing like celestial water to redirect hostile currents and shroud the Sun in unyielding stillness.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/blue-aura-sakakris/"

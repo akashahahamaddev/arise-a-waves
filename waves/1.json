@@ -211,6 +211,25 @@
       },
       "lore": "Raiding the Darkmagia archive's lost-and-found, the clone donned a tailored trench coat, punched horn holes into a fedora, and struck the calmest deadpan pose she could muster. She had no interest in solving financial conspiracies—she only wanted to see how red her immortal mother's face could turn before the cheek-pinching began.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/malphas-the-goofy-eyes-of-detective/"
+    },
+    {
+      "id": "eawynn-maya-of-erosion-caller",
+      "name": "Eawynn Threnody of Erosion Caller",
+      "category": "entity",
+      "kind": "blessedErise",
+      "faction": "generic",
+      "level": 2,
+      "atk": 1250,
+      "def": 1288,
+      "maxCircle": "CC",
+      "effect": "BLESSED ERISE Cost: 1 \"Threnody\".\nImmediately after this card is Blessed ERISE, place it in your Culture Zone (once per turn, by name; later Blessed ERISEs that turn stay in their Entity Zone)\nIf a card you control is shuffled into the Deck (once per turn) → ARISA 1 \"Erosion Caller\" ARISA at random from your Extra Deck\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Runisia\" entity or \"Floranette\" entity or \"Syndica\" entities",
+      "profiles": {
+        "CC": "BLESSED ERISE Cost: 1 \"Threnody\".\nImmediately after this card is Blessed ERISE, place it in your Culture Zone (once per turn, by name; later Blessed ERISEs that turn stay in their Entity Zone)\nIf a card you control is shuffled into the Deck (once per turn) → ARISA 1 \"Erosion Caller\" ARISA at random from your Extra Deck\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Runisia\" entity or \"Floranette\" entity or \"Syndica\" entities",
+        "BC": "BLESSED ERISE Cost: 1 \"Threnody\".\nImmediately after this card is Blessed ERISE, place it in your Culture Zone (once per turn, by name; later Blessed ERISEs that turn stay in their Entity Zone)\nIf a card you control is shuffled into the Deck (once per turn) → ARISA 1 \"Erosion Caller\" ARISA at random from your Extra Deck\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Runisia\" entity or \"Floranette\" entity or \"Syndica\" entities",
+        "CMC": "BLESSED ERISE Cost: 1 \"Threnody\".\nImmediately after this card is Blessed ERISE, place it in your Culture Zone (once per turn, by name; later Blessed ERISEs that turn stay in their Entity Zone)\nIf a card you control is shuffled into the Deck (once per turn) → ARISA 1 \"Erosion Caller\" ARISA at random from your Extra Deck\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Runisia\" entity or \"Floranette\" entity or \"Syndica\" entities"
+      },
+      "lore": "",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/eawynn-maya-of-erosion-caller/"
     }
   ]
 }
