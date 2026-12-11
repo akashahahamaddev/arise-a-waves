@@ -1,0 +1,254 @@
+{
+  "id": "11.5",
+  "title": "The Stoic Kael Against the World",
+  "released": "2026-12-11",
+  "cards": [
+    {
+      "id": "tommy-gun-is-always-ready",
+      "name": "Tommy Gun is always ready",
+      "category": "caster",
+      "kind": "armory",
+      "faction": "floranette",
+      "level": 0,
+      "atk": 0,
+      "def": 0,
+      "maxCircle": "CMC",
+      "effect": "Cards this card is equipped to are treated as a \"Tommy Gun\" entity. All your \"Tommy Gun\" entities in your hand, banished, field, and PAST are also treated as \"Floranette\" entities.\nMain Phase (once per turn) → equip 1 ARMORY from your hand or PAST to 1 \"Floranette\" card you control\nQuick Effect, as Chain Link 3 or higher (once per turn, by name), if this card is equipped → destroy 1 entity your opponent controls (every choice at random)\nQuick Effect, as Chain Link 4 or higher, if this card is equipped → shuffle 2 \"Blue Aura of Sakakris\" or \"Red Aura of Sakakris\" cards from your field, hand, PAST or banished cards into the Deck, and if you do, gain 1500 Memories, then return 1 random card your opponent controls to the hand",
+      "profiles": {
+        "CC": "Cards this card is equipped to are treated as a \"Tommy Gun\" entity. All your \"Tommy Gun\" entities in your hand, banished, field, and PAST are also treated as \"Floranette\" entities.\nMain Phase (once per turn) → equip 1 ARMORY from your hand or PAST to 1 \"Floranette\" card you control",
+        "BC": "Cards this card is equipped to are treated as a \"Tommy Gun\" entity. All your \"Tommy Gun\" entities in your hand, banished, field, and PAST are also treated as \"Floranette\" entities.\nMain Phase (once per turn) → equip 1 ARMORY from your hand or PAST to 1 \"Floranette\" card you control\nQuick Effect, as Chain Link 3 or higher (once per turn, by name), if this card is equipped → destroy 1 entity your opponent controls (every choice at random)",
+        "CMC": "Cards this card is equipped to are treated as a \"Tommy Gun\" entity. All your \"Tommy Gun\" entities in your hand, banished, field, and PAST are also treated as \"Floranette\" entities.\nMain Phase (once per turn) → equip 1 ARMORY from your hand or PAST to 1 \"Floranette\" card you control\nQuick Effect, as Chain Link 3 or higher (once per turn, by name), if this card is equipped → destroy 1 entity your opponent controls (every choice at random)\nQuick Effect, as Chain Link 4 or higher, if this card is equipped → shuffle 2 \"Blue Aura of Sakakris\" or \"Red Aura of Sakakris\" cards from your field, hand, PAST or banished cards into the Deck, and if you do, gain 1500 Memories, then return 1 random card your opponent controls to the hand"
+      },
+      "lore": "The name may change and the royalty may be wherever the damn they wish to be, but once a Floranette, always a Floranette. The past will never erase the proud flame of every children believing that there is nothing to hide on being a Silverhearts nor Floranette.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/tommy-gun-is-always-ready/"
+    },
+    {
+      "id": "darkmagia-vodoo-business-kael-version",
+      "name": "Darkmagia Vodoo Business Kael Version",
+      "category": "caster",
+      "kind": "culture",
+      "faction": "darkmagia",
+      "level": 0,
+      "atk": 0,
+      "def": 0,
+      "maxCircle": "BC",
+      "effect": "When an Autonomous on your field records or replays an effect, as Chain Link 2 or higher (once per chain) → gain 10 Memories, then discard 1 card\nMain Phase, as Chain Link 2 or higher (once per chain), if you control 1 or more \"Kael\" card → shuffle 1 \"Kael\" card at random from your field or PAST into the Deck, then inflict 50 damage to your opponent",
+      "profiles": {
+        "CC": "When an Autonomous on your field records or replays an effect, as Chain Link 2 or higher (once per chain) → gain 10 Memories, then discard 1 card",
+        "BC": "When an Autonomous on your field records or replays an effect, as Chain Link 2 or higher (once per chain) → gain 10 Memories, then discard 1 card\nMain Phase, as Chain Link 2 or higher (once per chain), if you control 1 or more \"Kael\" card → shuffle 1 \"Kael\" card at random from your field or PAST into the Deck, then inflict 50 damage to your opponent",
+        "CMC": "When an Autonomous on your field records or replays an effect, as Chain Link 2 or higher (once per chain) → gain 10 Memories, then discard 1 card\nMain Phase, as Chain Link 2 or higher (once per chain), if you control 1 or more \"Kael\" card → shuffle 1 \"Kael\" card at random from your field or PAST into the Deck, then inflict 50 damage to your opponent"
+      },
+      "lore": "Vodoo Business despite who creates it, it belongs to the nation, hence now belongs to Kael the Empress.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/darkmagia-vodoo-business-kael-version/"
+    },
+    {
+      "id": "jax-final-days-paralyzed-post-civil-war",
+      "name": "Jax Final Days Paralyzed Post Civil War",
+      "category": "entity",
+      "kind": "starFateErise",
+      "faction": "darkmagia",
+      "level": 8,
+      "atk": 160,
+      "def": 1100,
+      "maxCircle": "CMC",
+      "effect": "STAR FATE ERISE Cost: 1 \"Jax\" + 1 \"Civil War\".\nAutonomous: records each effect your opponent resolves (+100 Aura). When a chain reaches Chain Link 2, it spends 50 Aura and replays a random record by itself\nWhen your opponent declares an attack, as Chain Link 2 or higher (once per chain) → gain 300 Memories\nIf this card is sent to the PAST → gain 300 Memories",
+      "profiles": {
+        "CC": "STAR FATE ERISE Cost: 1 \"Jax\" + 1 \"Civil War\".\nAutonomous: records each effect your opponent resolves (+100 Aura). When a chain reaches Chain Link 2, it spends 50 Aura and replays a random record by itself",
+        "BC": "STAR FATE ERISE Cost: 1 \"Jax\" + 1 \"Civil War\".\nAutonomous: records each effect your opponent resolves (+100 Aura). When a chain reaches Chain Link 2, it spends 50 Aura and replays a random record by itself\nWhen your opponent declares an attack, as Chain Link 2 or higher (once per chain) → gain 300 Memories",
+        "CMC": "STAR FATE ERISE Cost: 1 \"Jax\" + 1 \"Civil War\".\nAutonomous: records each effect your opponent resolves (+100 Aura). When a chain reaches Chain Link 2, it spends 50 Aura and replays a random record by itself\nWhen your opponent declares an attack, as Chain Link 2 or higher (once per chain) → gain 300 Memories\nIf this card is sent to the PAST → gain 300 Memories"
+      },
+      "lore": "Everyone leaves the civil war with scars one way or another. For Jax, the loss of her only love Gizmo is the hardest pain to endure while also paralyzed by the Kael's Halo Center strikes. Despite being a mistress, she was treated no less than Selene who is the actual wife of Gizmo. For that, she forever loyal to Selene no matter where fate takes her. Jax died 5 years after Civil War leaving 2 children that remain loyal to Selene and her lineage.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/jax-final-days-paralyzed-post-civil-war/"
+    },
+    {
+      "id": "pure-halo-kael-the-first",
+      "name": "Pure Halo Kael the First",
+      "category": "entity",
+      "kind": "blessedErise",
+      "faction": "generic",
+      "level": 9,
+      "atk": 1700,
+      "def": 1250,
+      "maxCircle": "BC",
+      "effect": "BLESSED ERISE Cost: 1 \"Kael The First\".\nAutonomous Future: records each effect your opponent resolves (+500 Aura) (up to 1 times per chain), filed in Flaming, Ocean and Windy logs; negations are not recorded. Its Aura adds to its ATK and DEF (up to 1000)\nAutonomous Future: when a log holds 2 records, execute that whole log by itself and purge its records, then send 1 random Caster or Restrain you control to the PAST, then send 1 random card your opponent controls to the PAST → ARISA 1 \"Kael The First\" ARISA (except Erosion ARISA) at random of that color from your PAST, banished cards or Extra Deck",
+      "profiles": {
+        "CC": "BLESSED ERISE Cost: 1 \"Kael The First\".",
+        "BC": "BLESSED ERISE Cost: 1 \"Kael The First\".\nAutonomous Future: records each effect your opponent resolves (+500 Aura) (up to 1 times per chain), filed in Flaming, Ocean and Windy logs; negations are not recorded. Its Aura adds to its ATK and DEF (up to 1000)\nAutonomous Future: when a log holds 2 records, execute that whole log by itself and purge its records, then send 1 random Caster or Restrain you control to the PAST, then send 1 random card your opponent controls to the PAST → ARISA 1 \"Kael The First\" ARISA (except Erosion ARISA) at random of that color from your PAST, banished cards or Extra Deck",
+        "CMC": "BLESSED ERISE Cost: 1 \"Kael The First\".\nAutonomous Future: records each effect your opponent resolves (+500 Aura) (up to 1 times per chain), filed in Flaming, Ocean and Windy logs; negations are not recorded. Its Aura adds to its ATK and DEF (up to 1000)\nAutonomous Future: when a log holds 2 records, execute that whole log by itself and purge its records, then send 1 random Caster or Restrain you control to the PAST, then send 1 random card your opponent controls to the PAST → ARISA 1 \"Kael The First\" ARISA (except Erosion ARISA) at random of that color from your PAST, banished cards or Extra Deck"
+      },
+      "lore": "Accused of a lineage she never chose, Kael the First answers the world without a word. Her purest halo opens a seat at the center of the field and calls the Halo Center's guardian beside her.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/pure-halo-kael-the-first/"
+    },
+    {
+      "id": "darkness-halo-kael-the-first",
+      "name": "Darkness Halo Kael the First",
+      "category": "entity",
+      "kind": "sacrificial",
+      "faction": "generic",
+      "level": 6,
+      "atk": 1400,
+      "def": 700,
+      "maxCircle": "CC",
+      "effect": "Quick Effect, as Chain Link 2 or higher (once per turn): send 1 random Caster or Restrain you control to the PAST, send 1 random card your opponent controls to the PAST → ARISA 1 \"Kael The First\" ARISA (except Possessed ARISA) at random from your Extra Deck",
+      "profiles": {
+        "CC": "Quick Effect, as Chain Link 2 or higher (once per turn): send 1 random Caster or Restrain you control to the PAST, send 1 random card your opponent controls to the PAST → ARISA 1 \"Kael The First\" ARISA (except Possessed ARISA) at random from your Extra Deck",
+        "BC": "Quick Effect, as Chain Link 2 or higher (once per turn): send 1 random Caster or Restrain you control to the PAST, send 1 random card your opponent controls to the PAST → ARISA 1 \"Kael The First\" ARISA (except Possessed ARISA) at random from your Extra Deck",
+        "CMC": "Quick Effect, as Chain Link 2 or higher (once per turn): send 1 random Caster or Restrain you control to the PAST, send 1 random card your opponent controls to the PAST → ARISA 1 \"Kael The First\" ARISA (except Possessed ARISA) at random from your Extra Deck"
+      },
+      "lore": "Black wings spread from the same halo the world fears. Kael the First keeps her silence and pays the price herself to bring the guardian back to her post.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/darkness-halo-kael-the-first/"
+    },
+    {
+      "id": "prediction-fusion-kael-the-first-of-darkmagia",
+      "name": "Prediction Fusion Kael the First of Darkmagia",
+      "category": "entity",
+      "kind": "starFateErise",
+      "faction": "darkmagia",
+      "level": 10,
+      "atk": 0,
+      "def": 0,
+      "maxCircle": "CMC",
+      "effect": "STAR FATE ERISE Cost: 1 \"Flaming\" + 1 \"Ocean\" + 1 \"Windy\".\nWhen your opponent activates a card or effect, as Chain Link 3 or higher, if you have 1 or more \"Flaming\" card on your field, in your PAST or among your banished cards and you have 1 or more \"Ocean\" card on your field, in your PAST or among your banished cards and you have 1 or more \"Windy\" card on your field, in your PAST or among your banished cards: pay half of your Memories → Star Fate ERISE this card from your Erise Deck to an Entity Zone\nIf this card is Star Fate ERISE → every other entity on the field loses all its ATK, and this card gains ATK equal to 1/5 of the total ATK they lost (rounded down)\nIf this card is Star Fate ERISE → every other card on the field loses its Aura Accumulation, and this card gains 1/5 of the total (rounded down), then purge every record on the field, except those of \"Pure Halo Kael the First\"\nIf this card leaves the field → ERISE 1 \"Halo Center Kael the First of Darkmagia\" from your Erise Deck, PAST or banished cards, ignoring its summoning conditions",
+      "profiles": {
+        "CC": "STAR FATE ERISE Cost: 1 \"Flaming\" + 1 \"Ocean\" + 1 \"Windy\".\nWhen your opponent activates a card or effect, as Chain Link 3 or higher, if you have 1 or more \"Flaming\" card on your field, in your PAST or among your banished cards and you have 1 or more \"Ocean\" card on your field, in your PAST or among your banished cards and you have 1 or more \"Windy\" card on your field, in your PAST or among your banished cards: pay half of your Memories → Star Fate ERISE this card from your Erise Deck to an Entity Zone\nIf this card is Star Fate ERISE → every other entity on the field loses all its ATK, and this card gains ATK equal to 1/5 of the total ATK they lost (rounded down)",
+        "BC": "STAR FATE ERISE Cost: 1 \"Flaming\" + 1 \"Ocean\" + 1 \"Windy\".\nWhen your opponent activates a card or effect, as Chain Link 3 or higher, if you have 1 or more \"Flaming\" card on your field, in your PAST or among your banished cards and you have 1 or more \"Ocean\" card on your field, in your PAST or among your banished cards and you have 1 or more \"Windy\" card on your field, in your PAST or among your banished cards: pay half of your Memories → Star Fate ERISE this card from your Erise Deck to an Entity Zone\nIf this card is Star Fate ERISE → every other entity on the field loses all its ATK, and this card gains ATK equal to 1/5 of the total ATK they lost (rounded down)\nIf this card is Star Fate ERISE → every other card on the field loses its Aura Accumulation, and this card gains 1/5 of the total (rounded down), then purge every record on the field, except those of \"Pure Halo Kael the First\"",
+        "CMC": "STAR FATE ERISE Cost: 1 \"Flaming\" + 1 \"Ocean\" + 1 \"Windy\".\nWhen your opponent activates a card or effect, as Chain Link 3 or higher, if you have 1 or more \"Flaming\" card on your field, in your PAST or among your banished cards and you have 1 or more \"Ocean\" card on your field, in your PAST or among your banished cards and you have 1 or more \"Windy\" card on your field, in your PAST or among your banished cards: pay half of your Memories → Star Fate ERISE this card from your Erise Deck to an Entity Zone\nIf this card is Star Fate ERISE → every other entity on the field loses all its ATK, and this card gains ATK equal to 1/5 of the total ATK they lost (rounded down)\nIf this card is Star Fate ERISE → every other card on the field loses its Aura Accumulation, and this card gains 1/5 of the total (rounded down), then purge every record on the field, except those of \"Pure Halo Kael the First\"\nIf this card leaves the field → ERISE 1 \"Halo Center Kael the First of Darkmagia\" from your Erise Deck, PAST or banished cards, ignoring its summoning conditions"
+      },
+      "lore": "Flame, tide and gale fold into one prediction. Kael the First of Darkmagia gives up every strength of her own and lets the whole field pay for what she has foreseen.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/prediction-fusion-kael-the-first-of-darkmagia/"
+    },
+    {
+      "id": "halo-center-kael-the-first-of-darkmagia",
+      "name": "Halo Center Kael the First of Darkmagia",
+      "category": "entity",
+      "kind": "blessedErise",
+      "faction": "darkmagia",
+      "level": 10,
+      "atk": 0,
+      "def": 0,
+      "maxCircle": "CMC",
+      "effect": "BLESSED ERISE Cost: 1 \"Prediction Fusion Kael the First of Darkmagia\".\nWhen your opponent activates a card or effect, as Chain Link 3 or higher, if you have 1 or more \"Prediction Fusion Kael the First of Darkmagia\" card in your PAST or among your banished cards: pay half of your Memories → Blessed ERISE this card from your Erise Deck to an Entity Zone\nIf this card is Blessed ERISE → return up to 1 \"Kael\" \"Flaming\" ARISA from your PAST to the Extra Deck, then return up to 1 \"Kael\" \"Ocean\" ARISA from your PAST to the Extra Deck, then return up to 1 \"Kael\" \"Windy\" ARISA from your PAST to the Extra Deck, then draw 1\nQuick Effect, as Chain Link 3 or higher (twice per turn): pay 700 Memories → draw 1, then \"Pure Halo Kael the First\" you control logs 1 record in its fullest Flaming, Ocean or Windy log\nOn the field and in the PAST, this card is also treated as \"Flaming\", \"Ocean\" and \"Windy\"\nEach \"Kael\" ARISA you control can make 1 extra attack each Battle Phase",
+      "profiles": {
+        "CC": "BLESSED ERISE Cost: 1 \"Prediction Fusion Kael the First of Darkmagia\".\nWhen your opponent activates a card or effect, as Chain Link 3 or higher, if you have 1 or more \"Prediction Fusion Kael the First of Darkmagia\" card in your PAST or among your banished cards: pay half of your Memories → Blessed ERISE this card from your Erise Deck to an Entity Zone\nIf this card is Blessed ERISE → return up to 1 \"Kael\" \"Flaming\" ARISA from your PAST to the Extra Deck, then return up to 1 \"Kael\" \"Ocean\" ARISA from your PAST to the Extra Deck, then return up to 1 \"Kael\" \"Windy\" ARISA from your PAST to the Extra Deck, then draw 1\nOn the field and in the PAST, this card is also treated as \"Flaming\", \"Ocean\" and \"Windy\"",
+        "BC": "BLESSED ERISE Cost: 1 \"Prediction Fusion Kael the First of Darkmagia\".\nWhen your opponent activates a card or effect, as Chain Link 3 or higher, if you have 1 or more \"Prediction Fusion Kael the First of Darkmagia\" card in your PAST or among your banished cards: pay half of your Memories → Blessed ERISE this card from your Erise Deck to an Entity Zone\nIf this card is Blessed ERISE → return up to 1 \"Kael\" \"Flaming\" ARISA from your PAST to the Extra Deck, then return up to 1 \"Kael\" \"Ocean\" ARISA from your PAST to the Extra Deck, then return up to 1 \"Kael\" \"Windy\" ARISA from your PAST to the Extra Deck, then draw 1\nQuick Effect, as Chain Link 3 or higher (twice per turn): pay 700 Memories → draw 1, then \"Pure Halo Kael the First\" you control logs 1 record in its fullest Flaming, Ocean or Windy log\nOn the field and in the PAST, this card is also treated as \"Flaming\", \"Ocean\" and \"Windy\"",
+        "CMC": "BLESSED ERISE Cost: 1 \"Prediction Fusion Kael the First of Darkmagia\".\nWhen your opponent activates a card or effect, as Chain Link 3 or higher, if you have 1 or more \"Prediction Fusion Kael the First of Darkmagia\" card in your PAST or among your banished cards: pay half of your Memories → Blessed ERISE this card from your Erise Deck to an Entity Zone\nIf this card is Blessed ERISE → return up to 1 \"Kael\" \"Flaming\" ARISA from your PAST to the Extra Deck, then return up to 1 \"Kael\" \"Ocean\" ARISA from your PAST to the Extra Deck, then return up to 1 \"Kael\" \"Windy\" ARISA from your PAST to the Extra Deck, then draw 1\nQuick Effect, as Chain Link 3 or higher (twice per turn): pay 700 Memories → draw 1, then \"Pure Halo Kael the First\" you control logs 1 record in its fullest Flaming, Ocean or Windy log\nOn the field and in the PAST, this card is also treated as \"Flaming\", \"Ocean\" and \"Windy\"\nEach \"Kael\" ARISA you control can make 1 extra attack each Battle Phase"
+      },
+      "lore": "At the center of three halos, Kael the First of Darkmagia stands where every prediction meets. The colors she once spent return to her hands.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/halo-center-kael-the-first-of-darkmagia/"
+    },
+    {
+      "id": "flaming-halo-kael-the-first",
+      "name": "Flaming Halo Kael the First",
+      "category": "entity",
+      "kind": "arisaPossessed",
+      "faction": "syndica",
+      "level": 7,
+      "atk": 1500,
+      "def": 400,
+      "maxCircle": "CMC",
+      "effect": "If this card is ARISA → gain half of your Memories\nQuick Effect, as Chain Link 3 or higher (once per turn) → send 1 support card your opponent controls to the PAST",
+      "profiles": {
+        "CC": "If this card is ARISA → gain half of your Memories\nQuick Effect, as Chain Link 3 or higher (once per turn) → send 1 support card your opponent controls to the PAST",
+        "BC": "If this card is ARISA → gain half of your Memories\nQuick Effect, as Chain Link 3 or higher (once per turn) → send 1 support card your opponent controls to the PAST",
+        "CMC": "If this card is ARISA → gain half of your Memories\nQuick Effect, as Chain Link 3 or higher (once per turn) → send 1 support card your opponent controls to the PAST"
+      },
+      "lore": "A flaming halo spins over Kael the First. She burns away the warnings posted against her name and keeps walking.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/flaming-halo-kael-the-first/"
+    },
+    {
+      "id": "ocean-halo-kael-the-first",
+      "name": "Ocean Halo Kael the First",
+      "category": "entity",
+      "kind": "arisaPossessed",
+      "faction": "syndica",
+      "level": 7,
+      "atk": 1500,
+      "def": 475,
+      "maxCircle": "CMC",
+      "effect": "If this card is ARISA → gain half of your Memories\nQuick Effect, as Chain Link 3 or higher (once per turn) → draw 1",
+      "profiles": {
+        "CC": "If this card is ARISA → gain half of your Memories\nQuick Effect, as Chain Link 3 or higher (once per turn) → draw 1",
+        "BC": "If this card is ARISA → gain half of your Memories\nQuick Effect, as Chain Link 3 or higher (once per turn) → draw 1",
+        "CMC": "If this card is ARISA → gain half of your Memories\nQuick Effect, as Chain Link 3 or higher (once per turn) → draw 1"
+      },
+      "lore": "The ocean halo hums like a calm tide. Kael the First reads what is coming and does not flinch.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/ocean-halo-kael-the-first/"
+    },
+    {
+      "id": "windy-halo-kael-the-first",
+      "name": "Windy Halo Kael the First",
+      "category": "entity",
+      "kind": "arisaPossessed",
+      "faction": "syndica",
+      "level": 7,
+      "atk": 1500,
+      "def": 425,
+      "maxCircle": "CMC",
+      "effect": "If this card is ARISA → gain half of your Memories\nQuick Effect, as Chain Link 3 or higher (once per turn) → Special ARISE 1 \"Kael The First\" entity at random from your hand or Erise Deck",
+      "profiles": {
+        "CC": "If this card is ARISA → gain half of your Memories\nQuick Effect, as Chain Link 3 or higher (once per turn) → Special ARISE 1 \"Kael The First\" entity at random from your hand or Erise Deck",
+        "BC": "If this card is ARISA → gain half of your Memories\nQuick Effect, as Chain Link 3 or higher (once per turn) → Special ARISE 1 \"Kael The First\" entity at random from your hand or Erise Deck",
+        "CMC": "If this card is ARISA → gain half of your Memories\nQuick Effect, as Chain Link 3 or higher (once per turn) → Special ARISE 1 \"Kael The First\" entity at random from your hand or Erise Deck"
+      },
+      "lore": "Arms folded inside a green gale, Kael the First lets the wind carry the next halo to her side.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/windy-halo-kael-the-first/"
+    },
+    {
+      "id": "flaming-darkness-halo-kael-the-first",
+      "name": "Flaming Darkness Halo Kael the First",
+      "category": "entity",
+      "kind": "arisaErosion",
+      "faction": "syndica",
+      "level": 8,
+      "atk": 1500,
+      "def": 475,
+      "maxCircle": "CMC",
+      "effect": "If this card is ARISA → gain half of your Memories\nQuick Effect, as Chain Link 3 or higher (once per turn) → send 1 card your opponent controls to the PAST\nThis card can make 1 extra attack each Battle Phase and inflicts piercing damage",
+      "profiles": {
+        "CC": "If this card is ARISA → gain half of your Memories\nQuick Effect, as Chain Link 3 or higher (once per turn) → send 1 card your opponent controls to the PAST",
+        "BC": "If this card is ARISA → gain half of your Memories\nQuick Effect, as Chain Link 3 or higher (once per turn) → send 1 card your opponent controls to the PAST\nThis card can make 1 extra attack each Battle Phase and inflicts piercing damage",
+        "CMC": "If this card is ARISA → gain half of your Memories\nQuick Effect, as Chain Link 3 or higher (once per turn) → send 1 card your opponent controls to the PAST\nThis card can make 1 extra attack each Battle Phase and inflicts piercing damage"
+      },
+      "lore": "Dark wings and a burning halo: the stoic professor finally strikes back at the world that named her a genocider's heir.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/flaming-darkness-halo-kael-the-first/"
+    },
+    {
+      "id": "ocean-darkness-halo-kael-the-first",
+      "name": "Ocean Darkness Halo Kael the First",
+      "category": "entity",
+      "kind": "arisaErosion",
+      "faction": "syndica",
+      "level": 8,
+      "atk": 1500,
+      "def": 575,
+      "maxCircle": "CMC",
+      "effect": "If this card is ARISA → gain half of your Memories\nQuick Effect, as Chain Link 3 or higher (once per turn) → add 1 \"Kael The First\" card from your PAST or banished cards to your hand",
+      "profiles": {
+        "CC": "If this card is ARISA → gain half of your Memories\nQuick Effect, as Chain Link 3 or higher (once per turn) → add 1 \"Kael The First\" card from your PAST or banished cards to your hand",
+        "BC": "If this card is ARISA → gain half of your Memories\nQuick Effect, as Chain Link 3 or higher (once per turn) → add 1 \"Kael The First\" card from your PAST or banished cards to your hand",
+        "CMC": "If this card is ARISA → gain half of your Memories\nQuick Effect, as Chain Link 3 or higher (once per turn) → add 1 \"Kael The First\" card from your PAST or banished cards to your hand"
+      },
+      "lore": "Lightning breaks over a dark sea. Kael the First looks back once, then lets the storm return everything she lost.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/ocean-darkness-halo-kael-the-first/"
+    },
+    {
+      "id": "windy-darkness-halo-kael-the-first",
+      "name": "Windy Darkness Halo Kael the First",
+      "category": "entity",
+      "kind": "arisaErosion",
+      "faction": "syndica",
+      "level": 8,
+      "atk": 1500,
+      "def": 525,
+      "maxCircle": "CMC",
+      "effect": "If this card is ARISA → gain half of your Memories\nQuick Effect, as Chain Link 3 or higher (once per turn) → Special ARISE 1 \"Kael\" entity at random from your Deck, PAST or banished cards",
+      "profiles": {
+        "CC": "If this card is ARISA → gain half of your Memories\nQuick Effect, as Chain Link 3 or higher (once per turn) → Special ARISE 1 \"Kael\" entity at random from your Deck, PAST or banished cards",
+        "BC": "If this card is ARISA → gain half of your Memories\nQuick Effect, as Chain Link 3 or higher (once per turn) → Special ARISE 1 \"Kael\" entity at random from your Deck, PAST or banished cards",
+        "CMC": "If this card is ARISA → gain half of your Memories\nQuick Effect, as Chain Link 3 or higher (once per turn) → Special ARISE 1 \"Kael\" entity at random from your Deck, PAST or banished cards"
+      },
+      "lore": "A green storm tears through black feathers. Kael the First calls her own back from the PAST and does not explain herself.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/windy-darkness-halo-kael-the-first/"
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "id": "5",
+  "title": "What Happens After Aisya’s Demise",
+  "released": "2026-12-11",
+  "cards": [
+    {
+      "id": "aisya-the-first-runisia-rais-green-stance-sakakris",
+      "name": "Aisya the First, Runisia Rais Green Stance Sakakris",
+      "category": "entity",
+      "kind": "arisaErosion",
+      "faction": "hybrid",
+      "level": 6,
+      "atk": 1700,
+      "def": 1350,
+      "maxCircle": "CMC",
+      "effect": "Must be Erosion ARISA or Special ARISE from PAST or banishment by using 1 \"Aisya the First\" entity as cost, and cannot be ARISEd by other ways. Cannot be Erosion ARISA or Special ARISE from PAST or banishment if a \"Stance Sakakris\" Sacrificial entity or an entity with the name \"Awangan\" is on your field, in your PAST, or banished. You can only control 1 \"Aisya the First, Runisia Rais Green Stance Sakakris\", and you cannot have more than 1 copy of this card in your deck. While this card is on the field, in the PAST, or banished, your \"Green Aura of Sakakris\" can treat this card or \"Rais the Second, Runisia Green Stance Sakakris\" as \"Awangan, Sun of Sakakris\" for its equip target.\nThis card gains 50 ATK for each Corruption Counter on it and can attack once more for each Corruption Counter on it each Battle Phase",
+      "profiles": {
+        "CC": "Must be Erosion ARISA or Special ARISE from PAST or banishment by using 1 \"Aisya the First\" entity as cost, and cannot be ARISEd by other ways. Cannot be Erosion ARISA or Special ARISE from PAST or banishment if a \"Stance Sakakris\" Sacrificial entity or an entity with the name \"Awangan\" is on your field, in your PAST, or banished. You can only control 1 \"Aisya the First, Runisia Rais Green Stance Sakakris\", and you cannot have more than 1 copy of this card in your deck. While this card is on the field, in the PAST, or banished, your \"Green Aura of Sakakris\" can treat this card or \"Rais the Second, Runisia Green Stance Sakakris\" as \"Awangan, Sun of Sakakris\" for its equip target.",
+        "BC": "Must be Erosion ARISA or Special ARISE from PAST or banishment by using 1 \"Aisya the First\" entity as cost, and cannot be ARISEd by other ways. Cannot be Erosion ARISA or Special ARISE from PAST or banishment if a \"Stance Sakakris\" Sacrificial entity or an entity with the name \"Awangan\" is on your field, in your PAST, or banished. You can only control 1 \"Aisya the First, Runisia Rais Green Stance Sakakris\", and you cannot have more than 1 copy of this card in your deck. While this card is on the field, in the PAST, or banished, your \"Green Aura of Sakakris\" can treat this card or \"Rais the Second, Runisia Green Stance Sakakris\" as \"Awangan, Sun of Sakakris\" for its equip target.",
+        "CMC": "Must be Erosion ARISA or Special ARISE from PAST or banishment by using 1 \"Aisya the First\" entity as cost, and cannot be ARISEd by other ways. Cannot be Erosion ARISA or Special ARISE from PAST or banishment if a \"Stance Sakakris\" Sacrificial entity or an entity with the name \"Awangan\" is on your field, in your PAST, or banished. You can only control 1 \"Aisya the First, Runisia Rais Green Stance Sakakris\", and you cannot have more than 1 copy of this card in your deck. While this card is on the field, in the PAST, or banished, your \"Green Aura of Sakakris\" can treat this card or \"Rais the Second, Runisia Green Stance Sakakris\" as \"Awangan, Sun of Sakakris\" for its equip target.\nThis card gains 50 ATK for each Corruption Counter on it and can attack once more for each Corruption Counter on it each Battle Phase"
+      },
+      "lore": "Channeling the verdant solar rites of the desert alongside her mother's stolen runic flames, the resurrected memory of Aisya stands clad in green stance radiance, converting sacred words into blinding martial fury.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/aisya-the-first-runisia-rais-green-stance-sakakris/"
+    },
+    {
+      "id": "rais-the-second-runisia-green-stance-sakakris",
+      "name": "Rais the Second, Runisia Green Stance Sakakris",
+      "category": "entity",
+      "kind": "arisaErosion",
+      "faction": "hybrid",
+      "level": 6,
+      "atk": 1093,
+      "def": 1283,
+      "maxCircle": "CMC",
+      "effect": "Must be Erosion ARISA or Special ARISE from PAST or banishment by using 1 \"Rais\" entity as cost, and cannot be ARISEd by other ways. Cannot be Erosion ARISA or Special ARISE from PAST or banishment if a \"Stance Sakakris\" Sacrificial entity or an entity with the name \"Awangan\" is on your field, in your PAST, or banished. You can only control 1 \"Rais the Second, Runisia Green Stance Sakakris\", and you cannot have more than 1 copy of this card in your deck. While this card is on the field, in the PAST, or banished, your \"Green Aura of Sakakris\" can treat this card or \"Aisya the First, Runisia Rais Green Stance Sakakris\" as \"Awangan, Sun of Sakakris\" for its equip target.\nQuick Effect: send 1 \"Rais\" entity (face-up) from your hand or entity zones to the PAST → Erosion ARISA this card from your PAST or banished cards",
+      "profiles": {
+        "CC": "Must be Erosion ARISA or Special ARISE from PAST or banishment by using 1 \"Rais\" entity as cost, and cannot be ARISEd by other ways. Cannot be Erosion ARISA or Special ARISE from PAST or banishment if a \"Stance Sakakris\" Sacrificial entity or an entity with the name \"Awangan\" is on your field, in your PAST, or banished. You can only control 1 \"Rais the Second, Runisia Green Stance Sakakris\", and you cannot have more than 1 copy of this card in your deck. While this card is on the field, in the PAST, or banished, your \"Green Aura of Sakakris\" can treat this card or \"Aisya the First, Runisia Rais Green Stance Sakakris\" as \"Awangan, Sun of Sakakris\" for its equip target.",
+        "BC": "Must be Erosion ARISA or Special ARISE from PAST or banishment by using 1 \"Rais\" entity as cost, and cannot be ARISEd by other ways. Cannot be Erosion ARISA or Special ARISE from PAST or banishment if a \"Stance Sakakris\" Sacrificial entity or an entity with the name \"Awangan\" is on your field, in your PAST, or banished. You can only control 1 \"Rais the Second, Runisia Green Stance Sakakris\", and you cannot have more than 1 copy of this card in your deck. While this card is on the field, in the PAST, or banished, your \"Green Aura of Sakakris\" can treat this card or \"Aisya the First, Runisia Rais Green Stance Sakakris\" as \"Awangan, Sun of Sakakris\" for its equip target.",
+        "CMC": "Must be Erosion ARISA or Special ARISE from PAST or banishment by using 1 \"Rais\" entity as cost, and cannot be ARISEd by other ways. Cannot be Erosion ARISA or Special ARISE from PAST or banishment if a \"Stance Sakakris\" Sacrificial entity or an entity with the name \"Awangan\" is on your field, in your PAST, or banished. You can only control 1 \"Rais the Second, Runisia Green Stance Sakakris\", and you cannot have more than 1 copy of this card in your deck. While this card is on the field, in the PAST, or banished, your \"Green Aura of Sakakris\" can treat this card or \"Aisya the First, Runisia Rais Green Stance Sakakris\" as \"Awangan, Sun of Sakakris\" for its equip target.\nQuick Effect: send 1 \"Rais\" entity (face-up) from your hand or entity zones to the PAST → Erosion ARISA this card from your PAST or banished cards"
+      },
+      "lore": "Inheriting his father's noble martial prowess and Awansari's celestial solar teachings, Rais the Second wields the verdant pulse of Sakakris through glowing rune arms, refusing to let the bitter tragedy of the past break his unyielding smile.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/rais-the-second-runisia-green-stance-sakakris/"
+    },
+    {
+      "id": "runisia-aisya-the-first-daughter-of-rais-the-righteous",
+      "name": "Runisia: Aisya the First, Daughter of Rais the Righteous",
+      "category": "entity",
+      "kind": "normal",
+      "faction": "runisia",
+      "level": 3,
+      "atk": 1400,
+      "def": 1300,
+      "maxCircle": "CMC",
+      "effect": "If you control an \"Awansari\" or \"Rais\" entity: You can Special ARISE this card from your hand. When this card is ARISEd or Special ARISEd: You can send 1 \"Rais\" or \"Runisia\" card from your Deck to the PAST; add 1 \"Green Aura of Sakakris\" or 1 \"Awansari\" card from your Deck or PAST to your hand. If this card is tributed, or sent to the PAST or banished: You can target 1 \"Awansari\", \"Rais\", or \"Green Stance Sakakris\" entity you control; place 3 Corruption Counters on it, and if you do, draw 1 card. You can only use each effect of \"Runisia: Aisya the First, Daughter of Rais the Righteous\" once per turn.",
+      "profiles": {
+        "CC": "If you control an \"Awansari\" or \"Rais\" entity: You can Special ARISE this card from your hand. You can only use each effect of \"Runisia: Aisya the First, Daughter of Rais the Righteous\" once per turn.",
+        "BC": "If you control an \"Awansari\" or \"Rais\" entity: You can Special ARISE this card from your hand. When this card is ARISEd or Special ARISEd: You can send 1 \"Rais\" or \"Runisia\" card from your Deck to the PAST; add 1 \"Green Aura of Sakakris\" or 1 \"Awansari\" card from your Deck or PAST to your hand. You can only use each effect of \"Runisia: Aisya the First, Daughter of Rais the Righteous\" once per turn.",
+        "CMC": "If you control an \"Awansari\" or \"Rais\" entity: You can Special ARISE this card from your hand. When this card is ARISEd or Special ARISEd: You can send 1 \"Rais\" or \"Runisia\" card from your Deck to the PAST; add 1 \"Green Aura of Sakakris\" or 1 \"Awansari\" card from your Deck or PAST to your hand. If this card is tributed, or sent to the PAST or banished: You can target 1 \"Awansari\", \"Rais\", or \"Green Stance Sakakris\" entity you control; place 3 Corruption Counters on it, and if you do, draw 1 card. You can only use each effect of \"Runisia: Aisya the First, Daughter of Rais the Righteous\" once per turn."
+      },
+      "lore": "Bearing her late mother's name and braided white hair with purple accents, young Aisya survived the temple's scorn shielded by her protective elder brother. With a pure, innocent smile, she grasps the desert sands, sensing the warm celestial sun of Awansari welcoming them into a new dawn.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/runisia-aisya-the-first-daughter-of-rais-the-righteous/"
+    },
+    {
+      "id": "awansari-found-the-abandoned-rais-children",
+      "name": "Awansari Found the Abandoned Rais Children",
+      "category": "caster",
+      "kind": "continuous",
+      "faction": "runisia",
+      "level": 0,
+      "atk": 0,
+      "def": 0,
+      "maxCircle": "CMC",
+      "effect": "If it is counter 2 or higher, or if you control an \"Awansari\", \"Rais\", or \"Aisya the First\" entity, you can activate this card from your hand. When this card is activated: You can add 1 \"Green Aura of Sakakris\", or 1 \"Aisya the First\" or \"Rais\" card from your Deck or PAST to your hand. If this card is sent to the PAST: You can Special ARISE 1 \"Aisya the First\" or \"Rais\" entity from your PAST or banishment. You can only use 1 effect of \"Awansari Found the Abandoned Rais Children\" per turn, and only once that turn.",
+      "profiles": {
+        "CC": "If it is counter 2 or higher, or if you control an \"Awansari\", \"Rais\", or \"Aisya the First\" entity, you can activate this card from your hand. You can only use 1 effect of \"Awansari Found the Abandoned Rais Children\" per turn, and only once that turn.",
+        "BC": "If it is counter 2 or higher, or if you control an \"Awansari\", \"Rais\", or \"Aisya the First\" entity, you can activate this card from your hand. When this card is activated: You can add 1 \"Green Aura of Sakakris\", or 1 \"Aisya the First\" or \"Rais\" card from your Deck or PAST to your hand. You can only use 1 effect of \"Awansari Found the Abandoned Rais Children\" per turn, and only once that turn.",
+        "CMC": "If it is counter 2 or higher, or if you control an \"Awansari\", \"Rais\", or \"Aisya the First\" entity, you can activate this card from your hand. When this card is activated: You can add 1 \"Green Aura of Sakakris\", or 1 \"Aisya the First\" or \"Rais\" card from your Deck or PAST to your hand. If this card is sent to the PAST: You can Special ARISE 1 \"Aisya the First\" or \"Rais\" entity from your PAST or banishment. You can only use 1 effect of \"Awansari Found the Abandoned Rais Children\" per turn, and only once that turn."
+      },
+      "lore": "Wandering into the sun-scorched wastes beyond the fallen temple, Awansari stumbled upon the battered young Rais the Second and his weeping little sister Aisya. Looking upon the boy who smiled even in defeat, the nomadic daughter whispered: \"Your father was a fool, but you two have nowhere left to go. Come with me.\"",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/awansari-found-the-abandoned-rais-children/"
+    },
+    {
+      "id": "racism-perspective-runisia-despise-impurity",
+      "name": "Perspective: Runisia Despise Impurity",
+      "category": "restrain",
+      "kind": "continuous",
+      "faction": "runisia",
+      "level": 0,
+      "atk": 0,
+      "def": 0,
+      "maxCircle": "BC",
+      "effect": "When your opponent activates an Entity card or effect while this card is in your Support zone: You can send 1 card from your hand or Support zone to the PAST; place 3 Corruption Counters on an entity you control, then negate that opponent's activation, and if you do, you can equip 1 \"Green Aura of Sakakris\" from your hand, Deck, or PAST to an entity you control. If an entity you control leaves the field by an opponent's card or effect: You can Special ARISE 1 \"Aisya the First\" or \"Rais\" entity from your PAST or banishment. You can only use each effect of this card once per turn.",
+      "profiles": {
+        "CC": "When your opponent activates an Entity card or effect while this card is in your Support zone: You can send 1 card from your hand or Support zone to the PAST; place 3 Corruption Counters on an entity you control, then negate that opponent's activation, and if you do, you can equip 1 \"Green Aura of Sakakris\" from your hand, Deck, or PAST to an entity you control. You can only use each effect of this card once per turn.",
+        "BC": "When your opponent activates an Entity card or effect while this card is in your Support zone: You can send 1 card from your hand or Support zone to the PAST; place 3 Corruption Counters on an entity you control, then negate that opponent's activation, and if you do, you can equip 1 \"Green Aura of Sakakris\" from your hand, Deck, or PAST to an entity you control. If an entity you control leaves the field by an opponent's card or effect: You can Special ARISE 1 \"Aisya the First\" or \"Rais\" entity from your PAST or banishment. You can only use each effect of this card once per turn.",
+        "CMC": "When your opponent activates an Entity card or effect while this card is in your Support zone: You can send 1 card from your hand or Support zone to the PAST; place 3 Corruption Counters on an entity you control, then negate that opponent's activation, and if you do, you can equip 1 \"Green Aura of Sakakris\" from your hand, Deck, or PAST to an entity you control. If an entity you control leaves the field by an opponent's card or effect: You can Special ARISE 1 \"Aisya the First\" or \"Rais\" entity from your PAST or banishment. You can only use each effect of this card once per turn."
+      },
+      "lore": "\"Offspring of the deceitful witch! Impure vermin!\" The high temple children spat curses and threw stones at the bruised young Rais the Second. Even after Aisya's demise, the orthodox priesthood could not forgive her bloodline, abandoning the innocent children to perish in the dust.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/racism-perspective-runisia-despise-impurity/"
+    },
+    {
+      "id": "malphas-berserker-cult-teachings",
+      "name": "Malphas Berserker Cult Teachings",
+      "category": "restrain",
+      "kind": "continuous",
+      "faction": "generic",
+      "level": 0,
+      "atk": 0,
+      "def": 0,
+      "maxCircle": "CMC",
+      "effect": "If a \"Malphas\" card you control is Special ARISEd → pay 500 Memories, then draw 1\nWhen a card your opponent controls battles (once per turn) → each entity you control gains 100 ATK\nIf a \"Malphas\" card you control is sent to the PAST (once per turn): pay half of your Memories → Special ARISE 1 \"Malphas\" entity from your banished cards",
+      "profiles": {
+        "CC": "If a \"Malphas\" card you control is Special ARISEd → pay 500 Memories, then draw 1",
+        "BC": "If a \"Malphas\" card you control is Special ARISEd → pay 500 Memories, then draw 1\nWhen a card your opponent controls battles (once per turn) → each entity you control gains 100 ATK",
+        "CMC": "If a \"Malphas\" card you control is Special ARISEd → pay 500 Memories, then draw 1\nWhen a card your opponent controls battles (once per turn) → each entity you control gains 100 ATK\nIf a \"Malphas\" card you control is sent to the PAST (once per turn): pay half of your Memories → Special ARISE 1 \"Malphas\" entity from your banished cards"
+      },
+      "lore": "We all know most followers of Berserker Cult are.. Malphas simps",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/malphas-berserker-cult-teachings/"
+    },
+    {
+      "id": "asmiya-style-berserker-cult-stance",
+      "name": "Asmiya Style Berserker Cult Stance",
+      "category": "restrain",
+      "kind": "normal",
+      "faction": "generic",
+      "level": 0,
+      "atk": 0,
+      "def": 0,
+      "maxCircle": "BC",
+      "effect": "Activate (once per turn) → Special ARISE 1 \"Berserker Cult\" entity from your Deck\nWhen your opponent activates an entity effect (once per turn) → Set 1 \"Berserker Cult\" Restrain from your PAST to your field",
+      "profiles": {
+        "CC": "Activate (once per turn) → Special ARISE 1 \"Berserker Cult\" entity from your Deck",
+        "BC": "Activate (once per turn) → Special ARISE 1 \"Berserker Cult\" entity from your Deck\nWhen your opponent activates an entity effect (once per turn) → Set 1 \"Berserker Cult\" Restrain from your PAST to your field",
+        "CMC": "Activate (once per turn) → Special ARISE 1 \"Berserker Cult\" entity from your Deck\nWhen your opponent activates an entity effect (once per turn) → Set 1 \"Berserker Cult\" Restrain from your PAST to your field"
+      },
+      "lore": "Well.. Asmiya is no less hottie herself.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/asmiya-style-berserker-cult-stance/"
+    },
+    {
+      "id": "asmiya-berserker-cult-s-first-crush",
+      "name": "Asmiya Berserker Cult's First Crush",
+      "category": "entity",
+      "kind": "normal",
+      "faction": "floranette",
+      "level": 4,
+      "atk": 1150,
+      "def": 12,
+      "maxCircle": "CMC",
+      "effect": "When a card declares an attack (once per turn) → Special ARISE this card\nQuick Effect, as Chain Link 3 or higher (once per turn) → add 1 \"Berserker Cult\" entity from your Deck to your hand, then send the top 1 card of your Deck to the PAST\nOn the field and in the PAST, this card is also treated as \"Doubtful Eyes of Detective\"",
+      "profiles": {
+        "CC": "When a card declares an attack (once per turn) → Special ARISE this card",
+        "BC": "When a card declares an attack (once per turn) → Special ARISE this card\nQuick Effect, as Chain Link 3 or higher (once per turn) → add 1 \"Berserker Cult\" entity from your Deck to your hand, then send the top 1 card of your Deck to the PAST",
+        "CMC": "When a card declares an attack (once per turn) → Special ARISE this card\nQuick Effect, as Chain Link 3 or higher (once per turn) → add 1 \"Berserker Cult\" entity from your Deck to your hand, then send the top 1 card of your Deck to the PAST\nOn the field and in the PAST, this card is also treated as \"Doubtful Eyes of Detective\""
+      },
+      "lore": "\"Malpy I just met someone so handsome I think I got a crush on hi-\", \"DO NOT SAY FURTHER IF YOU WANNA LIVE ASMI THATS MY MOM'S!\"",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/asmiya-berserker-cult-s-first-crush/"
+    },
+    {
+      "id": "berserker-cult-starter-pack-pink-axe",
+      "name": "Berserker Cult Starter Pack - Pink Axe",
+      "category": "caster",
+      "kind": "armory",
+      "faction": "generic",
+      "level": 0,
+      "atk": 0,
+      "def": 0,
+      "maxCircle": "BC",
+      "effect": "Activate, as Chain Link 3 or higher (once per turn) → add 1 \"Berserker Cult\" Caster at random from your PAST or banished cards to your hand\nIf this card is sent to the PAST (once per turn) → add 1 \"Berserker Cult\" entity from your PAST or banished cards to your hand",
+      "profiles": {
+        "CC": "Activate, as Chain Link 3 or higher (once per turn) → add 1 \"Berserker Cult\" Caster at random from your PAST or banished cards to your hand",
+        "BC": "Activate, as Chain Link 3 or higher (once per turn) → add 1 \"Berserker Cult\" Caster at random from your PAST or banished cards to your hand\nIf this card is sent to the PAST (once per turn) → add 1 \"Berserker Cult\" entity from your PAST or banished cards to your hand",
+        "CMC": "Activate, as Chain Link 3 or higher (once per turn) → add 1 \"Berserker Cult\" Caster at random from your PAST or banished cards to your hand\nIf this card is sent to the PAST (once per turn) → add 1 \"Berserker Cult\" entity from your PAST or banished cards to your hand"
+      },
+      "lore": "IT IS AN INVESTMENT!",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/berserker-cult-starter-pack-pink-axe/"
+    },
+    {
+      "id": "a-world-that-hates-kael-the-first",
+      "name": "A World That Hates Kael The First",
+      "category": "entity",
+      "kind": "normal",
+      "faction": "syndica",
+      "level": 4,
+      "atk": 150,
+      "def": 120,
+      "maxCircle": "CMC",
+      "effect": "From your hand (once per turn) → Special ARISE this card, then gain half of your Memories\nWhile you control 1 or more \"Rais The Second\" entity, On the field and in the PAST, this card is also treated as \"Mob Justice\"",
+      "profiles": {
+        "CC": "From your hand (once per turn) → Special ARISE this card, then gain half of your Memories",
+        "BC": "From your hand (once per turn) → Special ARISE this card, then gain half of your Memories",
+        "CMC": "From your hand (once per turn) → Special ARISE this card, then gain half of your Memories\nWhile you control 1 or more \"Rais The Second\" entity, On the field and in the PAST, this card is also treated as \"Mob Justice\""
+      },
+      "lore": "Only Rais The Second have the power to take someone as hated as anyone with the name of Kael",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/a-world-that-hates-kael-the-first/"
+    },
+    {
+      "id": "accelerated-galvanic-corrosion",
+      "name": "Accelerated Galvanic Corrosion",
+      "category": "caster",
+      "kind": "armory",
+      "faction": "generic",
+      "level": 0,
+      "atk": 0,
+      "def": 0,
+      "maxCircle": "CC",
+      "effect": "On the field and in the PAST, this card is also treated as \"Erosion Caller\"\nIf this card is sent to the PAST (once per turn) → shuffle 2 \"Erosion Caller\" Caster or Restrains at random from your PAST or banished cards into the Deck, and if you do, ARISA 1 \"Erosion Caller\" ARISA at random from your PAST or banished cards",
+      "profiles": {
+        "CC": "On the field and in the PAST, this card is also treated as \"Erosion Caller\"\nIf this card is sent to the PAST (once per turn) → shuffle 2 \"Erosion Caller\" Caster or Restrains at random from your PAST or banished cards into the Deck, and if you do, ARISA 1 \"Erosion Caller\" ARISA at random from your PAST or banished cards",
+        "BC": "On the field and in the PAST, this card is also treated as \"Erosion Caller\"\nIf this card is sent to the PAST (once per turn) → shuffle 2 \"Erosion Caller\" Caster or Restrains at random from your PAST or banished cards into the Deck, and if you do, ARISA 1 \"Erosion Caller\" ARISA at random from your PAST or banished cards",
+        "CMC": "On the field and in the PAST, this card is also treated as \"Erosion Caller\"\nIf this card is sent to the PAST (once per turn) → shuffle 2 \"Erosion Caller\" Caster or Restrains at random from your PAST or banished cards into the Deck, and if you do, ARISA 1 \"Erosion Caller\" ARISA at random from your PAST or banished cards"
+      },
+      "lore": "",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/accelerated-galvanic-corrosion/"
+    },
+    {
+      "id": "electrical-discharge-machining",
+      "name": "Electrical Discharge Machining",
+      "category": "caster",
+      "kind": "normal",
+      "faction": "generic",
+      "level": 0,
+      "atk": 0,
+      "def": 0,
+      "maxCircle": "CC",
+      "effect": "On the field and in the PAST, this card is also treated as \"Erosion Caller\"\nIf your opponent draws by a card effect (once per turn) → each player sends the top 3 cards of their Deck to the PAST",
+      "profiles": {
+        "CC": "On the field and in the PAST, this card is also treated as \"Erosion Caller\"\nIf your opponent draws by a card effect (once per turn) → each player sends the top 3 cards of their Deck to the PAST",
+        "BC": "On the field and in the PAST, this card is also treated as \"Erosion Caller\"\nIf your opponent draws by a card effect (once per turn) → each player sends the top 3 cards of their Deck to the PAST",
+        "CMC": "On the field and in the PAST, this card is also treated as \"Erosion Caller\"\nIf your opponent draws by a card effect (once per turn) → each player sends the top 3 cards of their Deck to the PAST"
+      },
+      "lore": "",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/electrical-discharge-machining/"
+    }
+  ]
+}

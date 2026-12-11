@@ -1,0 +1,235 @@
+{
+  "id": "9",
+  "title": "Dream of Democracy",
+  "released": "2026-12-11",
+  "cards": [
+    {
+      "id": "anarchy-project-sentinel-of-mistake-desire-the-fall-of-all-nation-because-she-belive-in-cycle-of-power-theory",
+      "name": "Sentinel of Mistake, Desiring the Fall of Nations",
+      "category": "entity",
+      "kind": "blessedErise",
+      "faction": "generic",
+      "level": 7,
+      "atk": 1500,
+      "def": 1650,
+      "maxCircle": "CMC",
+      "effect": "BLESSED ERISE Cost: 1 \"Sentinel of Mistake\". If this card is sent to the PAST or banished: return it to your Erise Deck, then you can Special ARISE 1 \"Sentinel of Mistake\" entity from your PAST. Once per turn (Quick Effect): if your opponent controls more cards than you, you can send the entity your opponent controls with the highest ATK to the PAST. This card can make a second attack during each Battle Phase.",
+      "profiles": {
+        "CC": "BLESSED ERISE Cost: 1 \"Sentinel of Mistake\". If this card is sent to the PAST or banished: return it to your Erise Deck, then you can Special ARISE 1 \"Sentinel of Mistake\" entity from your PAST.",
+        "BC": "BLESSED ERISE Cost: 1 \"Sentinel of Mistake\". If this card is sent to the PAST or banished: return it to your Erise Deck, then you can Special ARISE 1 \"Sentinel of Mistake\" entity from your PAST. Once per turn (Quick Effect): if your opponent controls more cards than you, you can send the entity your opponent controls with the highest ATK to the PAST. This card can make a second attack during each Battle Phase.",
+        "CMC": "BLESSED ERISE Cost: 1 \"Sentinel of Mistake\". If this card is sent to the PAST or banished: return it to your Erise Deck, then you can Special ARISE 1 \"Sentinel of Mistake\" entity from your PAST. Once per turn (Quick Effect): if your opponent controls more cards than you, you can send the entity your opponent controls with the highest ATK to the PAST. This card can make a second attack during each Battle Phase."
+      },
+      "lore": "Centuries of thrones have risen and rotted before her spectacles. She is no other timeline: the Sentinel never ages and never dies, so every fall of a nation finds her waiting with her ledger.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/anarchy-project-sentinel-of-mistake-desire-the-fall-of-all-nation-because-she-belive-in-cycle-of-power-theory/"
+    },
+    {
+      "id": "anarchy-project-initiated-by-sentinel-of-mistake",
+      "name": "The Anarchy Project of the Sentinel of Mistake",
+      "category": "entity",
+      "kind": "arisaErosion",
+      "faction": "generic",
+      "level": 3,
+      "atk": 900,
+      "def": 1300,
+      "maxCircle": "CMC",
+      "effect": "EROSION ARISA Cost: 3 Corruption Counters from the field, your opponent's first. When this card is ARISA: add 1 \"Sentinel of Mistake\", \"Maya\" or \"Ragoth\" entity from your Deck to your hand. Once per turn (Quick Effect): when your opponent activates a card or effect while they control more cards than you, you can send 1 card from your hand to the PAST; negate that activation.",
+      "profiles": {
+        "CC": "EROSION ARISA Cost: 3 Corruption Counters from the field, your opponent's first. When this card is ARISA: add 1 \"Sentinel of Mistake\", \"Maya\" or \"Ragoth\" entity from your Deck to your hand.",
+        "BC": "EROSION ARISA Cost: 3 Corruption Counters from the field, your opponent's first. When this card is ARISA: add 1 \"Sentinel of Mistake\", \"Maya\" or \"Ragoth\" entity from your Deck to your hand. Once per turn (Quick Effect): when your opponent activates a card or effect while they control more cards than you, you can send 1 card from your hand to the PAST; negate that activation.",
+        "CMC": "EROSION ARISA Cost: 3 Corruption Counters from the field, your opponent's first. When this card is ARISA: add 1 \"Sentinel of Mistake\", \"Maya\" or \"Ragoth\" entity from your Deck to your hand. Once per turn (Quick Effect): when your opponent activates a card or effect while they control more cards than you, you can send 1 card from your hand to the PAST; negate that activation."
+      },
+      "lore": "In a torch-lit Floranette alley the Sentinel writes three names in her notebook: Maya of Runisia, Ragoth of Floranette, and the plan that will bring down every throne.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/anarchy-project-initiated-by-sentinel-of-mistake/"
+    },
+    {
+      "id": "anarchy-project-sentinel-of-mistake-its-time-to-end-oligarch-and-tyranny-era",
+      "name": "Sentinel of Mistake Ends the Oligarch and Tyranny Era",
+      "category": "entity",
+      "kind": "sacrificial",
+      "faction": "generic",
+      "level": 6,
+      "atk": 0,
+      "def": 1250,
+      "maxCircle": "CMC",
+      "effect": "When your opponent Special ARISEs or ARISAs an entity whose Level is 6 or higher (Quick Effect): you can Special ARISE this card from your hand by sending that entity to the PAST as its sacrifice. If this card is sent to the PAST: you can add 1 \"Sentinel of Mistake\" card from your Deck to your hand, except \"Sentinel of Mistake Ends the Oligarch and Tyranny Era\". This card can make a second attack during each Battle Phase. If this card is sent to the PAST: you can Special ARISE it, then halve the ATK and DEF of every entity on the field, yours and your opponent's, while they stay on the field, and each keeps only half (rounded down) of its Corruption Counters, Aura Accumulation and logged effects; further halvings stack. If this card is Special ARISE from the PAST: you can Special ARISE 1 \"Sentinel of Mistake\" entity from your Deck, PAST or banished cards. You can only use each effect of \"Sentinel of Mistake Ends the Oligarch and Tyranny Era\" once per turn.",
+      "profiles": {
+        "CC": "When your opponent Special ARISEs or ARISAs an entity whose Level is 6 or higher (Quick Effect): you can Special ARISE this card from your hand by sending that entity to the PAST as its sacrifice. If this card is sent to the PAST: you can Special ARISE it, then halve the ATK and DEF of every entity on the field, yours and your opponent's, while they stay on the field, and each keeps only half (rounded down) of its Corruption Counters, Aura Accumulation and logged effects; further halvings stack. You can only use each effect of \"Sentinel of Mistake Ends the Oligarch and Tyranny Era\" once per turn.",
+        "BC": "When your opponent Special ARISEs or ARISAs an entity whose Level is 6 or higher (Quick Effect): you can Special ARISE this card from your hand by sending that entity to the PAST as its sacrifice. If this card is sent to the PAST: you can add 1 \"Sentinel of Mistake\" card from your Deck to your hand, except \"Sentinel of Mistake Ends the Oligarch and Tyranny Era\". If this card is sent to the PAST: you can Special ARISE it, then halve the ATK and DEF of every entity on the field, yours and your opponent's, while they stay on the field, and each keeps only half (rounded down) of its Corruption Counters, Aura Accumulation and logged effects; further halvings stack. You can only use each effect of \"Sentinel of Mistake Ends the Oligarch and Tyranny Era\" once per turn.",
+        "CMC": "When your opponent Special ARISEs or ARISAs an entity whose Level is 6 or higher (Quick Effect): you can Special ARISE this card from your hand by sending that entity to the PAST as its sacrifice. If this card is sent to the PAST: you can add 1 \"Sentinel of Mistake\" card from your Deck to your hand, except \"Sentinel of Mistake Ends the Oligarch and Tyranny Era\". This card can make a second attack during each Battle Phase. If this card is sent to the PAST: you can Special ARISE it, then halve the ATK and DEF of every entity on the field, yours and your opponent's, while they stay on the field, and each keeps only half (rounded down) of its Corruption Counters, Aura Accumulation and logged effects; further halvings stack. If this card is Special ARISE from the PAST: you can Special ARISE 1 \"Sentinel of Mistake\" entity from your Deck, PAST or banished cards. You can only use each effect of \"Sentinel of Mistake Ends the Oligarch and Tyranny Era\" once per turn."
+      },
+      "lore": "The palace falls and the Sentinel puts her heel on the last blade still raised. \"The era of oligarchs and tyrants ends tonight. Stay down.\"",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/anarchy-project-sentinel-of-mistake-its-time-to-end-oligarch-and-tyranny-era/"
+    },
+    {
+      "id": "floranette-the-anarchy-project-demise-of-gulotone",
+      "name": "The Anarchy Project: Demise of Gulotone",
+      "category": "entity",
+      "kind": "normal",
+      "faction": "generic",
+      "level": 2,
+      "atk": 0,
+      "def": 600,
+      "maxCircle": "CMC",
+      "effect": "If this card is Normal or Special ARISE: send the top 2 cards of your opponent's Deck to the PAST; Floranette cards among them are banished instead. When your opponent activates the effect of a Floranette card in their PAST (Quick Effect): you can negate that effect, and if you do, banish that card. If this card is sent to the PAST: you can add 1 \"Ragoth\" or \"Sentinel of Mistake\" card from your Deck to your hand. If this card is sent to the PAST: you can Special ARISE it, then halve the ATK and DEF of every entity on the field, yours and your opponent's, while they stay on the field, and each keeps only half (rounded down) of its Corruption Counters, Aura Accumulation and logged effects; further halvings stack. If this card is Special ARISE from the PAST: you can Special ARISE 1 \"Sentinel of Mistake\" entity from your Deck, PAST or banished cards. You can only use each effect of \"The Anarchy Project: Demise of Gulotone\" once per turn.",
+      "profiles": {
+        "CC": "If this card is Normal or Special ARISE: send the top 2 cards of your opponent's Deck to the PAST; Floranette cards among them are banished instead. If this card is sent to the PAST: you can Special ARISE it, then halve the ATK and DEF of every entity on the field, yours and your opponent's, while they stay on the field, and each keeps only half (rounded down) of its Corruption Counters, Aura Accumulation and logged effects; further halvings stack. You can only use each effect of \"The Anarchy Project: Demise of Gulotone\" once per turn.",
+        "BC": "If this card is Normal or Special ARISE: send the top 2 cards of your opponent's Deck to the PAST; Floranette cards among them are banished instead. When your opponent activates the effect of a Floranette card in their PAST (Quick Effect): you can negate that effect, and if you do, banish that card. If this card is sent to the PAST: you can Special ARISE it, then halve the ATK and DEF of every entity on the field, yours and your opponent's, while they stay on the field, and each keeps only half (rounded down) of its Corruption Counters, Aura Accumulation and logged effects; further halvings stack. You can only use each effect of \"The Anarchy Project: Demise of Gulotone\" once per turn.",
+        "CMC": "If this card is Normal or Special ARISE: send the top 2 cards of your opponent's Deck to the PAST; Floranette cards among them are banished instead. When your opponent activates the effect of a Floranette card in their PAST (Quick Effect): you can negate that effect, and if you do, banish that card. If this card is sent to the PAST: you can add 1 \"Ragoth\" or \"Sentinel of Mistake\" card from your Deck to your hand. If this card is sent to the PAST: you can Special ARISE it, then halve the ATK and DEF of every entity on the field, yours and your opponent's, while they stay on the field, and each keeps only half (rounded down) of its Corruption Counters, Aura Accumulation and logged effects; further halvings stack. If this card is Special ARISE from the PAST: you can Special ARISE 1 \"Sentinel of Mistake\" entity from your Deck, PAST or banished cards. You can only use each effect of \"The Anarchy Project: Demise of Gulotone\" once per turn."
+      },
+      "lore": "The mob breaks the palace gates. Ragoth locks King Gulotone in an iron chokehold, a cat-eared assassin drives her blade home, and the blue Floranette flame burns the tyrant from within while the Sentinel watches.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/floranette-the-anarchy-project-demise-of-gulotone/"
+    },
+    {
+      "id": "maya-the-anarchy-project-runisia-silencer",
+      "name": "Maya, the Anarchy Project Runisia Silencer",
+      "category": "entity",
+      "kind": "blessedErise",
+      "faction": "generic",
+      "level": 6,
+      "atk": 1600,
+      "def": 1400,
+      "maxCircle": "CMC",
+      "effect": "BLESSED ERISE Cost: 1 \"Maya\". Once per turn, when your opponent's Runisia card or effect would resolve: negate it. If this card is sent to the PAST by a card effect: you can Special ARISE 1 \"Maya\" entity from your PAST, then equip 1 card from either player's PAST to it. Once per turn: you can equip 1 card from your opponent's PAST to this card.",
+      "profiles": {
+        "CC": "BLESSED ERISE Cost: 1 \"Maya\". Once per turn, when your opponent's Runisia card or effect would resolve: negate it.",
+        "BC": "BLESSED ERISE Cost: 1 \"Maya\". Once per turn, when your opponent's Runisia card or effect would resolve: negate it. If this card is sent to the PAST by a card effect: you can Special ARISE 1 \"Maya\" entity from your PAST, then equip 1 card from either player's PAST to it.",
+        "CMC": "BLESSED ERISE Cost: 1 \"Maya\". Once per turn, when your opponent's Runisia card or effect would resolve: negate it. If this card is sent to the PAST by a card effect: you can Special ARISE 1 \"Maya\" entity from your PAST, then equip 1 card from either player's PAST to it. Once per turn: you can equip 1 card from your opponent's PAST to this card."
+      },
+      "lore": "What if Maya had grown up in Floranette, among its gowns and its courts? Every Runisian rite spoken near her would have gone quiet.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/maya-the-anarchy-project-runisia-silencer/"
+    },
+    {
+      "id": "ragoth-the-anarchy-project-conspire-the-scheiren-downfall",
+      "name": "Ragoth, the Anarchy Project: Scheiren's Downfall",
+      "category": "entity",
+      "kind": "sacrificial",
+      "faction": "generic",
+      "level": 5,
+      "atk": 0,
+      "def": 1100,
+      "maxCircle": "CMC",
+      "effect": "You can Special ARISE this card from your hand by sending 1 Floranette entity your opponent controls to the PAST as its sacrifice. If this card is Special ARISE: you can equip 1 ARMORY from either player's PAST to a \"Ragoth\" entity you control. If a Floranette card is sent to your opponent's PAST while this card is in your PAST: you can Special ARISE this card. If this card is sent to the PAST: you can Special ARISE it, then halve the ATK and DEF of every entity on the field, yours and your opponent's, while they stay on the field, and each keeps only half (rounded down) of its Corruption Counters, Aura Accumulation and logged effects; further halvings stack. If this card is Special ARISE from the PAST: you can Special ARISE 1 \"Sentinel of Mistake\" entity from your Deck, PAST or banished cards. You can only use each effect of \"Ragoth, the Anarchy Project: Scheiren's Downfall\" once per turn.",
+      "profiles": {
+        "CC": "You can Special ARISE this card from your hand by sending 1 Floranette entity your opponent controls to the PAST as its sacrifice. If this card is sent to the PAST: you can Special ARISE it, then halve the ATK and DEF of every entity on the field, yours and your opponent's, while they stay on the field, and each keeps only half (rounded down) of its Corruption Counters, Aura Accumulation and logged effects; further halvings stack. You can only use each effect of \"Ragoth, the Anarchy Project: Scheiren's Downfall\" once per turn.",
+        "BC": "You can Special ARISE this card from your hand by sending 1 Floranette entity your opponent controls to the PAST as its sacrifice. If this card is Special ARISE: you can equip 1 ARMORY from either player's PAST to a \"Ragoth\" entity you control. If this card is sent to the PAST: you can Special ARISE it, then halve the ATK and DEF of every entity on the field, yours and your opponent's, while they stay on the field, and each keeps only half (rounded down) of its Corruption Counters, Aura Accumulation and logged effects; further halvings stack. You can only use each effect of \"Ragoth, the Anarchy Project: Scheiren's Downfall\" once per turn.",
+        "CMC": "You can Special ARISE this card from your hand by sending 1 Floranette entity your opponent controls to the PAST as its sacrifice. If this card is Special ARISE: you can equip 1 ARMORY from either player's PAST to a \"Ragoth\" entity you control. If a Floranette card is sent to your opponent's PAST while this card is in your PAST: you can Special ARISE this card. If this card is sent to the PAST: you can Special ARISE it, then halve the ATK and DEF of every entity on the field, yours and your opponent's, while they stay on the field, and each keeps only half (rounded down) of its Corruption Counters, Aura Accumulation and logged effects; further halvings stack. If this card is Special ARISE from the PAST: you can Special ARISE 1 \"Sentinel of Mistake\" entity from your Deck, PAST or banished cards. You can only use each effect of \"Ragoth, the Anarchy Project: Scheiren's Downfall\" once per turn."
+      },
+      "lore": "Ragoth leans over the golden throne and whispers flattery into a flushed king's ear. By morning Gulotone has sent Scheiren to the river front with no reserves.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/ragoth-the-anarchy-project-conspire-the-scheiren-downfall/"
+    },
+    {
+      "id": "ragoth-the-anarchy-project-floranette-strategist",
+      "name": "Ragoth, the Floranette Strategist",
+      "category": "entity",
+      "kind": "blessedErise",
+      "faction": "generic",
+      "level": 6,
+      "atk": 1900,
+      "def": 1200,
+      "maxCircle": "CMC",
+      "effect": "BLESSED ERISE Cost: 1 \"Ragoth\". Once per turn, during your Main Phase: you can take control of 1 face-up entity your opponent controls with lower ATK than this card until the End Phase; while you control it, it cannot attack and its effects are negated. During the End Phase, each entity you took control of with this card's effect is sent to the PAST instead of returning; banish it instead if it is a Floranette entity. This card can make a second attack during each Battle Phase.",
+      "profiles": {
+        "CC": "BLESSED ERISE Cost: 1 \"Ragoth\". Once per turn, during your Main Phase: you can take control of 1 face-up entity your opponent controls with lower ATK than this card until the End Phase; while you control it, it cannot attack and its effects are negated.",
+        "BC": "BLESSED ERISE Cost: 1 \"Ragoth\". Once per turn, during your Main Phase: you can take control of 1 face-up entity your opponent controls with lower ATK than this card until the End Phase; while you control it, it cannot attack and its effects are negated. During the End Phase, each entity you took control of with this card's effect is sent to the PAST instead of returning; banish it instead if it is a Floranette entity.",
+        "CMC": "BLESSED ERISE Cost: 1 \"Ragoth\". Once per turn, during your Main Phase: you can take control of 1 face-up entity your opponent controls with lower ATK than this card until the End Phase; while you control it, it cannot attack and its effects are negated. During the End Phase, each entity you took control of with this card's effect is sent to the PAST instead of returning; banish it instead if it is a Floranette entity. This card can make a second attack during each Battle Phase."
+      },
+      "lore": "What if there had been no war, and Ragoth had never joined the Anarchy Project? She would wander Floranette smiling, still a killer, luring her prey with her body, tying them up and torturing them until they die.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/ragoth-the-anarchy-project-floranette-strategist/"
+    },
+    {
+      "id": "asmiya-the-berserker-cult-kael-s-halo-center",
+      "name": "Asmiya the Berserker Cult, Kael's Halo Center",
+      "category": "caster",
+      "kind": "armory",
+      "faction": "darkmagia",
+      "level": 0,
+      "atk": 0,
+      "def": 0,
+      "maxCircle": "CMC",
+      "effect": "Activate, as Chain Link 3 or higher (once per turn), if you control 2 or more \"Kael\" entities → place Corruption Counters on this card equal to half the cards on the field (rounded down)\nIf a \"Kael\" card you control is sent to the PAST → pay 1500 Memories, then shuffle 1 \"Kael\" entity at random from your PAST or banished cards into the Deck, then send the top 2 cards of your opponent's Deck to the PAST\nIf this card is sent to the PAST (once per turn) → pay half of your Memories, then Special ARISE 1 \"Kael\" entity from your hand or Deck",
+      "profiles": {
+        "CC": "Activate, as Chain Link 3 or higher (once per turn), if you control 2 or more \"Kael\" entities → place Corruption Counters on this card equal to half the cards on the field (rounded down)",
+        "BC": "Activate, as Chain Link 3 or higher (once per turn), if you control 2 or more \"Kael\" entities → place Corruption Counters on this card equal to half the cards on the field (rounded down)\nIf a \"Kael\" card you control is sent to the PAST → pay 1500 Memories, then shuffle 1 \"Kael\" entity at random from your PAST or banished cards into the Deck, then send the top 2 cards of your opponent's Deck to the PAST",
+        "CMC": "Activate, as Chain Link 3 or higher (once per turn), if you control 2 or more \"Kael\" entities → place Corruption Counters on this card equal to half the cards on the field (rounded down)\nIf a \"Kael\" card you control is sent to the PAST → pay 1500 Memories, then shuffle 1 \"Kael\" entity at random from your PAST or banished cards into the Deck, then send the top 2 cards of your opponent's Deck to the PAST\nIf this card is sent to the PAST (once per turn) → pay half of your Memories, then Special ARISE 1 \"Kael\" entity from your hand or Deck"
+      },
+      "lore": "Where Leon saw harmony between calculations and ether, Kael saw only raw voltage. Stripped of living flesh and bound into the cold iron of the prototype Halo Center, Asmiya's resurrected soul channels centuries of accumulated corruption. Suspended between ceiling cables and leaking ether, what remains of the fallen warrior weeps, screams, and cackles into the humming dark.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/asmiya-the-berserker-cult-kael-s-halo-center/"
+    },
+    {
+      "id": "partial-realization-windy-halo-kael-the-first",
+      "name": "Partial Realization Windy Halo Kael The First",
+      "category": "entity",
+      "kind": "arisaPossessed",
+      "faction": "syndica",
+      "level": 8,
+      "atk": 1050,
+      "def": 450,
+      "maxCircle": "CMC",
+      "effect": "Quick Effect, as Chain Link 3 or higher (once per turn), if you control 1 or more \"Darkness Halo Kael The First\" entity → Special ARISE 1 entity (Level 4 or lower) from your PAST or banished cards\nWhen an Autonomous on your field records or replays an effect (once per turn) → gain half of your Memories",
+      "profiles": {
+        "CC": "Quick Effect, as Chain Link 3 or higher (once per turn), if you control 1 or more \"Darkness Halo Kael The First\" entity → Special ARISE 1 entity (Level 4 or lower) from your PAST or banished cards",
+        "BC": "Quick Effect, as Chain Link 3 or higher (once per turn), if you control 1 or more \"Darkness Halo Kael The First\" entity → Special ARISE 1 entity (Level 4 or lower) from your PAST or banished cards\nWhen an Autonomous on your field records or replays an effect (once per turn) → gain half of your Memories",
+        "CMC": "Quick Effect, as Chain Link 3 or higher (once per turn), if you control 1 or more \"Darkness Halo Kael The First\" entity → Special ARISE 1 entity (Level 4 or lower) from your PAST or banished cards\nWhen an Autonomous on your field records or replays an effect (once per turn) → gain half of your Memories"
+      },
+      "lore": "\"SHUT UP KAEL WE KNOW YOU GOT YOUR REALIZATION AGAIN\"",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/partial-realization-windy-halo-kael-the-first/"
+    },
+    {
+      "id": "kael-the-first-valerius-encounter",
+      "name": "Kael The First Valerius Encounter",
+      "category": "entity",
+      "kind": "normal",
+      "faction": "syndica",
+      "level": 3,
+      "atk": 150,
+      "def": 120,
+      "maxCircle": "BC",
+      "effect": "If a card your opponent controls is Special ARISEd by your opponent (once per turn) → Special ARISE this card\nIf this card is sent to the PAST (once per turn) → send 1 random entity (Level 5 or lower, other than this card) you control to the PAST, then ARISA 1 \"Syndica\" Possessed ARISA (Level 7 or lower) at random from your Extra Deck",
+      "profiles": {
+        "CC": "If a card your opponent controls is Special ARISEd by your opponent (once per turn) → Special ARISE this card",
+        "BC": "If a card your opponent controls is Special ARISEd by your opponent (once per turn) → Special ARISE this card\nIf this card is sent to the PAST (once per turn) → send 1 random entity (Level 5 or lower, other than this card) you control to the PAST, then ARISA 1 \"Syndica\" Possessed ARISA (Level 7 or lower) at random from your Extra Deck",
+        "CMC": "If a card your opponent controls is Special ARISEd by your opponent (once per turn) → Special ARISE this card\nIf this card is sent to the PAST (once per turn) → send 1 random entity (Level 5 or lower, other than this card) you control to the PAST, then ARISA 1 \"Syndica\" Possessed ARISA (Level 7 or lower) at random from your Extra Deck"
+      },
+      "lore": "Kael who understands pain always have a strong empathy towards others. Even without realizing she is donating to Valerius's rebel group",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/kael-the-first-valerius-encounter/"
+    },
+    {
+      "id": "valerius-rebel-of-syndica",
+      "name": "Valerius Rebel of Syndica ",
+      "category": "entity",
+      "kind": "arisaPossessed",
+      "faction": "syndica",
+      "level": 5,
+      "atk": 900,
+      "def": 1100,
+      "maxCircle": "CMC",
+      "effect": "Each \"Rebel of Syndica\" entity you control gains 132 ATK and inflicts piercing damage\nIf this card is sent to the PAST (once per turn) → send 1 random \"Syndica\" entity (Level 5 or lower) on the field to the PAST, then ARISA 1 \"Syndica\" Possessed ARISA (Level 9 or lower, other than this card) from your Extra Deck\nIf a card your opponent controls is Special ARISEd (once per turn), if you control 1 or more \"Syndica\" entity → take control of 1 entity (Level 5 or lower) your opponent controls until the End Phase, then send 1 random entity you control to the PAST",
+      "profiles": {
+        "CC": "Each \"Rebel of Syndica\" entity you control gains 132 ATK and inflicts piercing damage",
+        "BC": "Each \"Rebel of Syndica\" entity you control gains 132 ATK and inflicts piercing damage\nIf this card is sent to the PAST (once per turn) → send 1 random \"Syndica\" entity (Level 5 or lower) on the field to the PAST, then ARISA 1 \"Syndica\" Possessed ARISA (Level 9 or lower, other than this card) from your Extra Deck",
+        "CMC": "Each \"Rebel of Syndica\" entity you control gains 132 ATK and inflicts piercing damage\nIf this card is sent to the PAST (once per turn) → send 1 random \"Syndica\" entity (Level 5 or lower) on the field to the PAST, then ARISA 1 \"Syndica\" Possessed ARISA (Level 9 or lower, other than this card) from your Extra Deck\nIf a card your opponent controls is Special ARISEd (once per turn), if you control 1 or more \"Syndica\" entity → take control of 1 entity (Level 5 or lower) your opponent controls until the End Phase, then send 1 random entity you control to the PAST"
+      },
+      "lore": "Embracing the new wave of rebels lead by Lyra the daughter of Gael, Valerius proves that the oldies still has it in them.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/valerius-rebel-of-syndica/"
+    },
+    {
+      "id": "phenolphthalein-permanganates",
+      "name": "Phenolphthalein & Permanganates",
+      "category": "caster",
+      "kind": "continuous",
+      "faction": "generic",
+      "level": 0,
+      "atk": 0,
+      "def": 0,
+      "maxCircle": "CC",
+      "effect": "On the field and in the PAST, this card is also treated as \"Erosion Caller\"\nIf a card gains Corruption Counters (once per turn) → send the top 2 cards of your Deck to the PAST\nIf a card you control is sent to the PAST (once per turn) → send this card to the PAST, then ARISA 1 \"Erosion Caller\" ARISA at random from your Extra Deck",
+      "profiles": {
+        "CC": "On the field and in the PAST, this card is also treated as \"Erosion Caller\"\nIf a card gains Corruption Counters (once per turn) → send the top 2 cards of your Deck to the PAST\nIf a card you control is sent to the PAST (once per turn) → send this card to the PAST, then ARISA 1 \"Erosion Caller\" ARISA at random from your Extra Deck",
+        "BC": "On the field and in the PAST, this card is also treated as \"Erosion Caller\"\nIf a card gains Corruption Counters (once per turn) → send the top 2 cards of your Deck to the PAST\nIf a card you control is sent to the PAST (once per turn) → send this card to the PAST, then ARISA 1 \"Erosion Caller\" ARISA at random from your Extra Deck",
+        "CMC": "On the field and in the PAST, this card is also treated as \"Erosion Caller\"\nIf a card gains Corruption Counters (once per turn) → send the top 2 cards of your Deck to the PAST\nIf a card you control is sent to the PAST (once per turn) → send this card to the PAST, then ARISA 1 \"Erosion Caller\" ARISA at random from your Extra Deck"
+      },
+      "lore": "",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/phenolphthalein-permanganates/"
+    }
+  ]
+}

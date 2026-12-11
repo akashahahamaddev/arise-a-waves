@@ -1,0 +1,216 @@
+{
+  "id": "11.2",
+  "title": "Card Art Update",
+  "released": "2026-12-11",
+  "cards": [
+    {
+      "id": "neutral-toll-keeper-of-the-canal",
+      "name": "Neutral: The Toll-Keeper of the Canal",
+      "category": "entity",
+      "kind": "normal",
+      "faction": "generic",
+      "level": 4,
+      "atk": 1200,
+      "def": 1300,
+      "maxCircle": "BC",
+      "effect": "If your opponent controls more entities than you do, this card gains 500 ATK and DEF. While this card is face-up, neither player can declare more than 2 attacks per Battle Phase. When your opponent Special ARISEs an entity (Quick Effect): You can pay 500 Memories; send that entity to the PAST. You can only use this effect of \"Neutral: The Toll-Keeper of the Canal\" once per turn. This card can make a second attack during each Battle Phase.",
+      "profiles": {
+        "CC": "If your opponent controls more entities than you do, this card gains 500 ATK and DEF. While this card is face-up, neither player can declare more than 2 attacks per Battle Phase. This card can make a second attack during each Battle Phase.",
+        "BC": "If your opponent controls more entities than you do, this card gains 500 ATK and DEF. While this card is face-up, neither player can declare more than 2 attacks per Battle Phase. When your opponent Special ARISEs an entity (Quick Effect): You can pay 500 Memories; send that entity to the PAST. You can only use this effect of \"Neutral: The Toll-Keeper of the Canal\" once per turn. This card can make a second attack during each Battle Phase.",
+        "CMC": "If your opponent controls more entities than you do, this card gains 500 ATK and DEF. While this card is face-up, neither player can declare more than 2 attacks per Battle Phase. When your opponent Special ARISEs an entity (Quick Effect): You can pay 500 Memories; send that entity to the PAST. You can only use this effect of \"Neutral: The Toll-Keeper of the Canal\" once per turn. This card can make a second attack during each Battle Phase."
+      },
+      "lore": "Surviving the scorched slums and flooded alleys, the toll-keeper no longer answers to kings or syndicates. He measures the runoff of the city's greed and demands a heavy price from every encroaching army.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/neutral-toll-keeper-of-the-canal/"
+    },
+    {
+      "id": "rais-unbroken-will",
+      "name": "Runisia: Rais's Unbroken Will",
+      "category": "entity",
+      "kind": "sacrificial",
+      "faction": "runisia",
+      "level": 5,
+      "atk": 750,
+      "def": 650,
+      "maxCircle": "BC",
+      "effect": "If you control a \"Rais\" or \"Aisya\" entity: You can Special ARISE this card from your hand. If this card is Special ARISE: You can equip 1 ARMORY or \"Runisia\" entity from your Deck to an entity you control. While this card is face-up, entities you control that have an equipped card inflict piercing battle damage. You can only use each effect of \"Runisia: Rais's Unbroken Will\" once per turn. If an equipped \"Runisia\" entity you control battles, your opponent cannot activate cards or effects until the end of the Damage Step. This card can make a second attack during each Battle Phase.",
+      "profiles": {
+        "CC": "If you control a \"Rais\" or \"Aisya\" entity: You can Special ARISE this card from your hand. If this card is Special ARISE: You can equip 1 ARMORY or \"Runisia\" entity from your Deck to an entity you control. While this card is face-up, entities you control that have an equipped card inflict piercing battle damage. You can only use each effect of \"Runisia: Rais's Unbroken Will\" once per turn. This card can make a second attack during each Battle Phase.",
+        "BC": "If you control a \"Rais\" or \"Aisya\" entity: You can Special ARISE this card from your hand. If this card is Special ARISE: You can equip 1 ARMORY or \"Runisia\" entity from your Deck to an entity you control. While this card is face-up, entities you control that have an equipped card inflict piercing battle damage. You can only use each effect of \"Runisia: Rais's Unbroken Will\" once per turn. If an equipped \"Runisia\" entity you control battles, your opponent cannot activate cards or effects until the end of the Damage Step. This card can make a second attack during each Battle Phase.",
+        "CMC": "If you control a \"Rais\" or \"Aisya\" entity: You can Special ARISE this card from your hand. If this card is Special ARISE: You can equip 1 ARMORY or \"Runisia\" entity from your Deck to an entity you control. While this card is face-up, entities you control that have an equipped card inflict piercing battle damage. You can only use each effect of \"Runisia: Rais's Unbroken Will\" once per turn. If an equipped \"Runisia\" entity you control battles, your opponent cannot activate cards or effects until the end of the Damage Step. This card can make a second attack during each Battle Phase."
+      },
+      "lore": "Though his mortal body was sealed into a cursed blade and corrupted by betrayal, the righteous echo of Rais's soul refused to be silenced, manifesting as a phantom of pure runic light to guide his wandering son.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/rais-unbroken-will/"
+    },
+    {
+      "id": "body-aura-sakakris-dawn-first-light",
+      "name": "Sakakris: Dawn's First Light",
+      "category": "restrain",
+      "kind": "continuous",
+      "faction": "sakakris",
+      "level": 0,
+      "atk": 0,
+      "def": 0,
+      "maxCircle": "CMC",
+      "effect": "You can activate this card from your hand. When this card is activated: Place 4 Corruption Counters on 1 \"Sakakris\" entity you control. Once per turn, while this card is face-up: You can remove 2 Corruption Counters from the field; draw 1 card. If a \"Stance Sakakris\" entity is Erosion ARISA to your field while this card is face-up: You can destroy 1 card your opponent controls. You can only use this effect of \"Sakakris: Dawn's First Light\" once per turn. While this card is on the field, it is also treated as \"Green Aura of Sakakris\".",
+      "profiles": {
+        "CC": "You can activate this card from your hand. When this card is activated: Place 4 Corruption Counters on 1 \"Sakakris\" entity you control. Once per turn, while this card is face-up: You can remove 2 Corruption Counters from the field; draw 1 card.",
+        "BC": "You can activate this card from your hand. When this card is activated: Place 4 Corruption Counters on 1 \"Sakakris\" entity you control. Once per turn, while this card is face-up: You can remove 2 Corruption Counters from the field; draw 1 card. If a \"Stance Sakakris\" entity is Erosion ARISA to your field while this card is face-up: You can destroy 1 card your opponent controls. You can only use this effect of \"Sakakris: Dawn's First Light\" once per turn.",
+        "CMC": "You can activate this card from your hand. When this card is activated: Place 4 Corruption Counters on 1 \"Sakakris\" entity you control. Once per turn, while this card is face-up: You can remove 2 Corruption Counters from the field; draw 1 card. If a \"Stance Sakakris\" entity is Erosion ARISA to your field while this card is face-up: You can destroy 1 card your opponent controls. You can only use this effect of \"Sakakris: Dawn's First Light\" once per turn. While this card is on the field, it is also treated as \"Green Aura of Sakakris\"."
+      },
+      "lore": "High in the desert caves, Aisya the First's meditation pierces the long night. Balancing her Runisian runes with the Sakakris stance Awansari taught her, she transmutes the world's accumulated corruption into a blinding, verdant dawn.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/body-aura-sakakris-dawn-first-light/"
+    },
+    {
+      "id": "kael-sealing-the-archives",
+      "name": "Kael Sealing the Archives",
+      "category": "restrain",
+      "kind": "continuous",
+      "faction": "generic",
+      "level": 0,
+      "atk": 0,
+      "def": 0,
+      "maxCircle": "BC",
+      "effect": "While this card is face-up, up to 5 times per turn, if an opponent's Autonomous ARISA would gain a record, negate that record, and this card gains that record instead. While this card is face-up, up to twice per turn, if your opponent would Special ARISE from the PAST, remove 5 records from this card to negate that Special ARISE.",
+      "profiles": {
+        "CC": "While this card is face-up, up to 5 times per turn, if an opponent's Autonomous ARISA would gain a record, negate that record, and this card gains that record instead.",
+        "BC": "While this card is face-up, up to 5 times per turn, if an opponent's Autonomous ARISA would gain a record, negate that record, and this card gains that record instead. While this card is face-up, up to twice per turn, if your opponent would Special ARISE from the PAST, remove 5 records from this card to negate that Special ARISE.",
+        "CMC": "While this card is face-up, up to 5 times per turn, if an opponent's Autonomous ARISA would gain a record, negate that record, and this card gains that record instead. While this card is face-up, up to twice per turn, if your opponent would Special ARISE from the PAST, remove 5 records from this card to negate that Special ARISE."
+      },
+      "lore": "The deepest vaults of Darkmagia hold shadow contracts better left forgotten. When the civil war threatened to unleash centuries of logged sins, Empress Kael sealed the doors with absolute, unbroken silence.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/kael-sealing-the-archives/"
+    },
+    {
+      "id": "malphas-the-daughter-of-eternal-sentinel-of-disapproval",
+      "name": "Malphas, Daughter of Eternal Sentinel of Disapproval",
+      "category": "entity",
+      "kind": "normal",
+      "faction": "generic",
+      "level": 2,
+      "atk": 640,
+      "def": 600,
+      "maxCircle": "BC",
+      "effect": "If your opponent has Special ARISEd 2 or more entities this turn (Quick Effect): You can Special ARISE this card from your hand. If this card is Normal or Special ARISE: You can add 1 \"Eternal Sentinel of Disapproval\" or \"Doubtful Eyes of Detective\" entity from your Deck to your hand, except \"Malphas, Daughter of Eternal Sentinel of Disapproval\". When your opponent activates a card or effect after they have Special ARISEd 2 or more entities this turn (Quick Effect): You can send this face-up card to the PAST; negate that activation. You can only use each effect of \"Malphas, Daughter of Eternal Sentinel of Disapproval\" once per turn. This card can make a second attack during each Battle Phase.",
+      "profiles": {
+        "CC": "If your opponent has Special ARISEd 2 or more entities this turn (Quick Effect): You can Special ARISE this card from your hand. If this card is Normal or Special ARISE: You can add 1 \"Eternal Sentinel of Disapproval\" or \"Doubtful Eyes of Detective\" entity from your Deck to your hand, except \"Malphas, Daughter of Eternal Sentinel of Disapproval\". You can only use each effect of \"Malphas, Daughter of Eternal Sentinel of Disapproval\" once per turn. This card can make a second attack during each Battle Phase.",
+        "BC": "If your opponent has Special ARISEd 2 or more entities this turn (Quick Effect): You can Special ARISE this card from your hand. If this card is Normal or Special ARISE: You can add 1 \"Eternal Sentinel of Disapproval\" or \"Doubtful Eyes of Detective\" entity from your Deck to your hand, except \"Malphas, Daughter of Eternal Sentinel of Disapproval\". When your opponent activates a card or effect after they have Special ARISEd 2 or more entities this turn (Quick Effect): You can send this face-up card to the PAST; negate that activation. You can only use each effect of \"Malphas, Daughter of Eternal Sentinel of Disapproval\" once per turn. This card can make a second attack during each Battle Phase.",
+        "CMC": "If your opponent has Special ARISEd 2 or more entities this turn (Quick Effect): You can Special ARISE this card from your hand. If this card is Normal or Special ARISE: You can add 1 \"Eternal Sentinel of Disapproval\" or \"Doubtful Eyes of Detective\" entity from your Deck to your hand, except \"Malphas, Daughter of Eternal Sentinel of Disapproval\". When your opponent activates a card or effect after they have Special ARISEd 2 or more entities this turn (Quick Effect): You can send this face-up card to the PAST; negate that activation. You can only use each effect of \"Malphas, Daughter of Eternal Sentinel of Disapproval\" once per turn. This card can make a second attack during each Battle Phase."
+      },
+      "lore": "Malphas was made in the Eternal Sentinel's image, but not with her indifference. While the immortal shrugs at the world, her clone wanders it preaching what she calls the berserker cult, and comes home to a scolding that leaves her in tears.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/malphas-the-daughter-of-eternal-sentinel-of-disapproval/"
+    },
+    {
+      "id": "malphas-the-mixed-harbinger",
+      "name": "Malphas, the Mixed Harbinger",
+      "category": "entity",
+      "kind": "sacrificial",
+      "faction": "generic",
+      "level": 6,
+      "atk": 1900,
+      "def": 1500,
+      "maxCircle": "BC",
+      "effect": "If your opponent controls more entities than you do: You can Special ARISE this card from your hand by sending 1 entity your opponent controls to the PAST. If this card is Special ARISE: You can negate the effects of 1 face-up entity your opponent controls until the end of this turn. If this card is sent to the PAST: You can Special ARISE 1 \"Eternal Sentinel of Disapproval\" or \"Doubtful Eyes of Detective\" entity from your Deck in Defense Position. You can only use each effect of \"Malphas, the Mixed Harbinger\" once per turn.",
+      "profiles": {
+        "CC": "If your opponent controls more entities than you do: You can Special ARISE this card from your hand by sending 1 entity your opponent controls to the PAST. If this card is Special ARISE: You can negate the effects of 1 face-up entity your opponent controls until the end of this turn. You can only use each effect of \"Malphas, the Mixed Harbinger\" once per turn.",
+        "BC": "If your opponent controls more entities than you do: You can Special ARISE this card from your hand by sending 1 entity your opponent controls to the PAST. If this card is Special ARISE: You can negate the effects of 1 face-up entity your opponent controls until the end of this turn. If this card is sent to the PAST: You can Special ARISE 1 \"Eternal Sentinel of Disapproval\" or \"Doubtful Eyes of Detective\" entity from your Deck in Defense Position. You can only use each effect of \"Malphas, the Mixed Harbinger\" once per turn.",
+        "CMC": "If your opponent controls more entities than you do: You can Special ARISE this card from your hand by sending 1 entity your opponent controls to the PAST. If this card is Special ARISE: You can negate the effects of 1 face-up entity your opponent controls until the end of this turn. If this card is sent to the PAST: You can Special ARISE 1 \"Eternal Sentinel of Disapproval\" or \"Doubtful Eyes of Detective\" entity from your Deck in Defense Position. You can only use each effect of \"Malphas, the Mixed Harbinger\" once per turn."
+      },
+      "lore": "Half possessed, half blessed: Malphas carries both of her forms at once, black and white split through her hair, eyes and wings. Wherever her berserker cult took root, Floranette turned on itself, and some say her sermons hastened the kingdom's fall.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/malphas-the-mixed-harbinger/"
+    },
+    {
+      "id": "eternal-sentinel-of-disapproval-tsundere-towards-the-doubtful-eyes-of-detective",
+      "name": "Eternal Sentinel of Disapproval, Tsundere Eyes",
+      "category": "entity",
+      "kind": "starFateErise",
+      "faction": "generic",
+      "level": 7,
+      "atk": 1750,
+      "def": 1800,
+      "maxCircle": "BC",
+      "effect": "STAR FATE ERISE Cost: 1 \"Eternal Sentinel of Disapproval\" + 1 \"Eyes of Detective\". Other \"Detective\" and \"Malphas\" entities you control cannot be destroyed by battle or by your opponent's card effects. When this card arrives: You can add 1 \"Doubtful Eyes of Detective\" from your PAST to your hand. Once per turn, if your opponent adds a card(s) to their hand outside the Draw Phase: You can look at their hand, and if you do, shuffle 1 card from it into their Deck. Once per turn, when your opponent activates a card or effect (Quick Effect): You can shuffle 1 \"Doubtful Eyes of Detective\" from your hand or PAST into your Deck; negate that activation.",
+      "profiles": {
+        "CC": "STAR FATE ERISE Cost: 1 \"Eternal Sentinel of Disapproval\" + 1 \"Eyes of Detective\". Other \"Detective\" and \"Malphas\" entities you control cannot be destroyed by battle or by your opponent's card effects. When this card arrives: You can add 1 \"Doubtful Eyes of Detective\" from your PAST to your hand. Once per turn, if your opponent adds a card(s) to their hand outside the Draw Phase: You can look at their hand, and if you do, shuffle 1 card from it into their Deck.",
+        "BC": "STAR FATE ERISE Cost: 1 \"Eternal Sentinel of Disapproval\" + 1 \"Eyes of Detective\". Other \"Detective\" and \"Malphas\" entities you control cannot be destroyed by battle or by your opponent's card effects. When this card arrives: You can add 1 \"Doubtful Eyes of Detective\" from your PAST to your hand. Once per turn, if your opponent adds a card(s) to their hand outside the Draw Phase: You can look at their hand, and if you do, shuffle 1 card from it into their Deck. Once per turn, when your opponent activates a card or effect (Quick Effect): You can shuffle 1 \"Doubtful Eyes of Detective\" from your hand or PAST into your Deck; negate that activation.",
+        "CMC": "STAR FATE ERISE Cost: 1 \"Eternal Sentinel of Disapproval\" + 1 \"Eyes of Detective\". Other \"Detective\" and \"Malphas\" entities you control cannot be destroyed by battle or by your opponent's card effects. When this card arrives: You can add 1 \"Doubtful Eyes of Detective\" from your PAST to your hand. Once per turn, if your opponent adds a card(s) to their hand outside the Draw Phase: You can look at their hand, and if you do, shuffle 1 card from it into their Deck. Once per turn, when your opponent activates a card or effect (Quick Effect): You can shuffle 1 \"Doubtful Eyes of Detective\" from your hand or PAST into your Deck; negate that activation."
+      },
+      "lore": "Fate keeps putting the Eternal Sentinel in the same library aisle as a Darkmagia commoner chasing the oligarchs' money. The detective never looks up from the ledgers; the Sentinel insists she only came for the books. Neither one leaves first.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/eternal-sentinel-of-disapproval-tsundere-towards-the-doubtful-eyes-of-detective/"
+    },
+    {
+      "id": "byonce-of-berserker-cult-apprentice",
+      "name": "Byonce of Berserker Cult Apprentice",
+      "category": "entity",
+      "kind": "normal",
+      "faction": "floranette",
+      "level": 4,
+      "atk": 800,
+      "def": 5,
+      "maxCircle": "BC",
+      "effect": "If this card is Normal ARISEd (once per turn) → Set 1 \"Berserker Cult\" Culture from your Deck to your field\nIf this card is sent to the PAST (once per turn) → add 1 \"Berserker Cult\" Culture from your PAST or banished cards to your hand",
+      "profiles": {
+        "CC": "If this card is Normal ARISEd (once per turn) → Set 1 \"Berserker Cult\" Culture from your Deck to your field",
+        "BC": "If this card is Normal ARISEd (once per turn) → Set 1 \"Berserker Cult\" Culture from your Deck to your field\nIf this card is sent to the PAST (once per turn) → add 1 \"Berserker Cult\" Culture from your PAST or banished cards to your hand",
+        "CMC": "If this card is Normal ARISEd (once per turn) → Set 1 \"Berserker Cult\" Culture from your Deck to your field\nIf this card is sent to the PAST (once per turn) → add 1 \"Berserker Cult\" Culture from your PAST or banished cards to your hand"
+      },
+      "lore": "Asmiya went missing after she built her guerrilla squad outside Floranette and nobody to help Malphas but the young Byonce. Started as only a fan but one day she believe that she will be as bright as her idols. ",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/byonce-of-berserker-cult-apprentice/"
+    },
+    {
+      "id": "aisya-the-first-resonance",
+      "name": "Aisya The First Resonance",
+      "category": "entity",
+      "kind": "arisaResonant",
+      "faction": "runisia",
+      "level": 2,
+      "atk": 1890,
+      "def": 1800,
+      "maxCircle": "CMC",
+      "effect": "RESONANT ARISA Cost: 1 \"Aisya\" + 1 Earth entity.\nEach Earth entity you control gains 300 ATK. Equip only to Earth entity\nIf a Earth entity you control is sent to the PAST (up to 3 times per turn) → draw 1\nMain Phase, as Chain Link 3 or higher (once per turn), if you control 1 or more Earth entity → equip 1 card (other than this card) from your PAST to this card",
+      "profiles": {
+        "CC": "RESONANT ARISA Cost: 1 \"Aisya\" + 1 Earth entity.\nEach Earth entity you control gains 300 ATK. Equip only to Earth entity",
+        "BC": "RESONANT ARISA Cost: 1 \"Aisya\" + 1 Earth entity.\nEach Earth entity you control gains 300 ATK. Equip only to Earth entity\nIf a Earth entity you control is sent to the PAST (up to 3 times per turn) → draw 1",
+        "CMC": "RESONANT ARISA Cost: 1 \"Aisya\" + 1 Earth entity.\nEach Earth entity you control gains 300 ATK. Equip only to Earth entity\nIf a Earth entity you control is sent to the PAST (up to 3 times per turn) → draw 1\nMain Phase, as Chain Link 3 or higher (once per turn), if you control 1 or more Earth entity → equip 1 card (other than this card) from your PAST to this card"
+      },
+      "lore": "Aisya is always ready.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/aisya-the-first-resonance/"
+    },
+    {
+      "id": "rais-the-second-resonance",
+      "name": "Rais The Second Resonance",
+      "category": "entity",
+      "kind": "arisaResonant",
+      "faction": "runisia",
+      "level": 2,
+      "atk": 1660,
+      "def": 18,
+      "maxCircle": "CMC",
+      "effect": "RESONANT ARISA Cost: 1 \"Rais\" + 1 Earth entity.\nMain Phase, as Chain Link 3 or higher (once per turn) → equip 1 Earth entity (other than this card) from your PAST to this card\nIf a card you control is sent to the PAST (twice per turn) → Set 1 \"Runisia\" Caster or Restrain from your Deck, PAST or banished cards to your field, and if you do, this card gains 300 ATK",
+      "profiles": {
+        "CC": "RESONANT ARISA Cost: 1 \"Rais\" + 1 Earth entity.\nMain Phase, as Chain Link 3 or higher (once per turn) → equip 1 Earth entity (other than this card) from your PAST to this card",
+        "BC": "RESONANT ARISA Cost: 1 \"Rais\" + 1 Earth entity.\nMain Phase, as Chain Link 3 or higher (once per turn) → equip 1 Earth entity (other than this card) from your PAST to this card\nIf a card you control is sent to the PAST (twice per turn) → Set 1 \"Runisia\" Caster or Restrain from your Deck, PAST or banished cards to your field",
+        "CMC": "RESONANT ARISA Cost: 1 \"Rais\" + 1 Earth entity.\nMain Phase, as Chain Link 3 or higher (once per turn) → equip 1 Earth entity (other than this card) from your PAST to this card\nIf a card you control is sent to the PAST (twice per turn) → Set 1 \"Runisia\" Caster or Restrain from your Deck, PAST or banished cards to your field, and if you do, this card gains 300 ATK"
+      },
+      "lore": "",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/rais-the-second-resonance/"
+    },
+    {
+      "id": "mich-leon-selene-resonance",
+      "name": "Mich Leon Selene Resonance",
+      "category": "entity",
+      "kind": "arisaResonant",
+      "faction": "runisia",
+      "level": 2,
+      "atk": 1399,
+      "def": 110,
+      "maxCircle": "CC",
+      "effect": "RESONANT ARISA Cost: 1 \"Mich Leon\" + 1 Wind entity.\nQuick Effect (once per turn): pay 500 Memories → equip 1 Earth ARMORY from your PAST to this card",
+      "profiles": {
+        "CC": "RESONANT ARISA Cost: 1 \"Mich Leon\" + 1 Wind entity.\nQuick Effect (once per turn): pay 500 Memories → equip 1 Earth ARMORY from your PAST to this card",
+        "BC": "RESONANT ARISA Cost: 1 \"Mich Leon\" + 1 Wind entity.\nQuick Effect (once per turn): pay 500 Memories → equip 1 Earth ARMORY from your PAST to this card",
+        "CMC": "RESONANT ARISA Cost: 1 \"Mich Leon\" + 1 Wind entity.\nQuick Effect (once per turn): pay 500 Memories → equip 1 Earth ARMORY from your PAST to this card"
+      },
+      "lore": "",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/mich-leon-selene-resonance/"
+    }
+  ]
+}

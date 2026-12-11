@@ -1,0 +1,216 @@
+{
+  "id": "11.6",
+  "title": "Cloey Silverheart Origin",
+  "released": "2026-12-11",
+  "cards": [
+    {
+      "id": "juggerna-zephira-saves-silverheart-from-merrli-s-dungeon",
+      "name": "Juggerna Zephira Saves Silverheart from Merrli",
+      "category": "entity",
+      "kind": "sacrificial",
+      "faction": "sunken",
+      "level": 7,
+      "atk": 390,
+      "def": 360,
+      "maxCircle": "CMC",
+      "effect": "From your hand (once per turn), if your PAST holds 1 or more \"Silverheart\" entity → Special ARISE this card, and if you do, add 1 \"Silverheart\" entity at random from your PAST to your hand\nWhen your opponent activates a card or effect (twice per turn), if your opponent controls 1 or more \"Floranette\" entity → this card gains 200 ATK and 200 DEF\nIf this card is sent to the PAST (once per turn) → Special ARISE 1 \"Cloey Silverheart\" entity at random from your Deck",
+      "profiles": {
+        "CC": "From your hand (once per turn), if your PAST holds 1 or more \"Silverheart\" entity → Special ARISE this card, and if you do, add 1 \"Silverheart\" entity at random from your PAST to your hand",
+        "BC": "From your hand (once per turn), if your PAST holds 1 or more \"Silverheart\" entity → Special ARISE this card, and if you do, add 1 \"Silverheart\" entity at random from your PAST to your hand\nWhen your opponent activates a card or effect (twice per turn), if your opponent controls 1 or more \"Floranette\" entity → this card gains 200 ATK and 200 DEF",
+        "CMC": "From your hand (once per turn), if your PAST holds 1 or more \"Silverheart\" entity → Special ARISE this card, and if you do, add 1 \"Silverheart\" entity at random from your PAST to your hand\nWhen your opponent activates a card or effect (twice per turn), if your opponent controls 1 or more \"Floranette\" entity → this card gains 200 ATK and 200 DEF\nIf this card is sent to the PAST (once per turn) → Special ARISE 1 \"Cloey Silverheart\" entity at random from your Deck"
+      },
+      "lore": "Wandering the Floranette market after his own cleansing, Juggerna heard tales of the locked blue flame girl. Seeing his own past torment in her, he tore the dungeon gates apart to bring her into the light.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/juggerna-zephira-saves-silverheart-from-merrli-s-dungeon/"
+    },
+    {
+      "id": "juggerna-zephira-life-as-a-single-father",
+      "name": "Juggerna Zephira, Life as a Single Father",
+      "category": "entity",
+      "kind": "normal",
+      "faction": "sunken",
+      "level": 4,
+      "atk": 500,
+      "def": 200,
+      "maxCircle": "BC",
+      "effect": "Each \"Cloey Silverheart\" entity you control gains 300 ATK and 300 DEF\nWhen an effect resolves by your opponent (once per turn), if you control 1 or more \"Cloey SIlverheart\" entity → 1 entity you control cannot be destroyed by card effects this turn, then send this card to the PAST",
+      "profiles": {
+        "CC": "Each \"Cloey Silverheart\" entity you control gains 300 ATK and 300 DEF",
+        "BC": "Each \"Cloey Silverheart\" entity you control gains 300 ATK and 300 DEF\nWhen an effect resolves by your opponent (once per turn), if you control 1 or more \"Cloey SIlverheart\" entity → 1 entity you control cannot be destroyed by card effects this turn, then send this card to the PAST",
+        "CMC": "Each \"Cloey Silverheart\" entity you control gains 300 ATK and 300 DEF\nWhen an effect resolves by your opponent (once per turn), if you control 1 or more \"Cloey SIlverheart\" entity → 1 entity you control cannot be destroyed by card effects this turn, then send this card to the PAST"
+      },
+      "lore": "Her mother kept running back to the burned slums, trapped in a cycle of madness. Eventually, Juggerna had to let the wife he couldn't fix go, turning all his strength toward raising their only daughter.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/juggerna-zephira-life-as-a-single-father/"
+    },
+    {
+      "id": "juggerna-zephira-begs-awansari-to-help-cloey",
+      "name": "Juggerna Zephira Begs Awansari to Help Cloey",
+      "category": "caster",
+      "kind": "armory",
+      "faction": "sunken",
+      "level": 0,
+      "atk": 0,
+      "def": 0,
+      "maxCircle": "BC",
+      "effect": "Main Phase (once per turn), if you control 1 or more \"Cloey Silverheart\" entity: remove 5 Corruption Counters from the field → add 1 card from your Deck to your hand\nQuick Effect, as Chain Link 3 or higher (twice per turn) → shuffle 1 card at random from your opponent's support zones into the Deck",
+      "profiles": {
+        "CC": "Main Phase (once per turn), if you control 1 or more \"Cloey Silverheart\" entity: remove 5 Corruption Counters from the field → add 1 card from your Deck to your hand",
+        "BC": "Main Phase (once per turn), if you control 1 or more \"Cloey Silverheart\" entity: remove 5 Corruption Counters from the field → add 1 card from your Deck to your hand\nQuick Effect, as Chain Link 3 or higher (twice per turn) → shuffle 1 card at random from your opponent's support zones into the Deck",
+        "CMC": "Main Phase (once per turn), if you control 1 or more \"Cloey Silverheart\" entity: remove 5 Corruption Counters from the field → add 1 card from your Deck to your hand\nQuick Effect, as Chain Link 3 or higher (twice per turn) → shuffle 1 card at random from your opponent's support zones into the Deck"
+      },
+      "lore": "Knowing his daughter was a quarter-sentinel highly prone to the blue flame's corruption, the desperate father swallowed his pride and sought out Tophir's oldest friend.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/juggerna-zephira-begs-awansari-to-help-cloey/"
+    },
+    {
+      "id": "awansari-s-100-days-corruption-cleansing-ritual",
+      "name": "Awansari's 100 Days Corruption Cleansing Ritual",
+      "category": "caster",
+      "kind": "culture",
+      "faction": "sunken",
+      "level": 0,
+      "atk": 0,
+      "def": 0,
+      "maxCircle": "CMC",
+      "effect": "From your hand, as Chain Link 3 or higher (once per chain) → Special ARISE 1 \"Zephira\" entity from your PAST\nWhen your opponent activates an entity effect, as Chain Link 5 or higher (once per chain) → ARISA 1 \"Zephira\" entity from your Erise Deck\nActivate, if you control 1 or more \"Cloey Silverheart\" entity → each entity you control gains 300 ATK",
+      "profiles": {
+        "CC": "Activate, if you control 1 or more \"Cloey Silverheart\" entity → each entity you control gains 300 ATK",
+        "BC": "From your hand, as Chain Link 3 or higher (once per chain) → Special ARISE 1 \"Zephira\" entity from your PAST\nActivate, if you control 1 or more \"Cloey Silverheart\" entity → each entity you control gains 300 ATK",
+        "CMC": "From your hand, as Chain Link 3 or higher (once per chain) → Special ARISE 1 \"Zephira\" entity from your PAST\nWhen your opponent activates an entity effect, as Chain Link 5 or higher (once per chain) → ARISA 1 \"Zephira\" entity from your Erise Deck\nActivate, if you control 1 or more \"Cloey Silverheart\" entity → each entity you control gains 300 ATK"
+      },
+      "lore": "The nomad’s fists met the abyss not with malice, but with a harsh, relentless discipline. It was the only way to beat the madness out of the sunken bloodline.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/awansari-s-100-days-corruption-cleansing-ritual/"
+    },
+    {
+      "id": "juggerna-zephira-the-blessed-repent",
+      "name": "Juggerna Zephira, the Blessed Repent",
+      "category": "entity",
+      "kind": "blessedErise",
+      "faction": "sunken",
+      "level": 8,
+      "atk": 770,
+      "def": 1400,
+      "maxCircle": "CMC",
+      "effect": "BLESSED ERISE Cost: 1 \"Juggerna Zephira\".\nWhen your opponent activates a card or effect, as Chain Link 3 or higher (once per chain) → add 1 \"Cloey Zephira\" entity from your PAST to your hand\nIf this card is sent to the PAST (once per turn) → ARISA 1 \"Zephira\" entity at random from your Extra Deck\nEach \"Cloey Zephira\" entity you control gains 100 ATK",
+      "profiles": {
+        "CC": "BLESSED ERISE Cost: 1 \"Juggerna Zephira\".\nEach \"Cloey Zephira\" entity you control gains 100 ATK",
+        "BC": "BLESSED ERISE Cost: 1 \"Juggerna Zephira\".\nIf this card is sent to the PAST (once per turn) → ARISA 1 \"Zephira\" entity at random from your Extra Deck\nEach \"Cloey Zephira\" entity you control gains 100 ATK",
+        "CMC": "BLESSED ERISE Cost: 1 \"Juggerna Zephira\".\nWhen your opponent activates a card or effect, as Chain Link 3 or higher (once per chain) → add 1 \"Cloey Zephira\" entity from your PAST to your hand\nIf this card is sent to the PAST (once per turn) → ARISA 1 \"Zephira\" entity at random from your Extra Deck\nEach \"Cloey Zephira\" entity you control gains 100 ATK"
+      },
+      "lore": "Cleansed by the nomad's grueling 100-day ritual, Juggerna emerged not as a monster of the deep, but as a sentinel of genuine clarity and repentant strength.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/juggerna-zephira-the-blessed-repent/"
+    },
+    {
+      "id": "child-cloey-silverheart-controlling-corruption",
+      "name": "Child Cloey Silverheart Body Aura of Sakakris",
+      "category": "entity",
+      "kind": "blessedErise",
+      "faction": "sunken",
+      "level": 3,
+      "atk": 1000,
+      "def": 500,
+      "maxCircle": "CMC",
+      "effect": "BLESSED ERISE Cost: 1 \"Cloey Silverheart\".\nWhen your opponent activates an entity effect of \"Awansari\" (once per turn) → Set 1 \"Sakakris\" Restrain from your Deck, PAST or banished cards to your field, then ARISA 1 \"Awansari\" ARISA from your Extra Deck\nWhen your opponent declares an attack → this card gains 200 Aura Accumulation\nIf this card is sent to the PAST → shuffle 1 \"Zephira\" card at random from your PAST or banished cards into the Deck, then ARISA 1 \"Awansari\" Possessed ARISA at random from your Extra Deck\nWhen your opponent activates a Caster (once per turn) → ARISA 1 \"Zephira\" entity at random from your Extra Deck, then Set 1 \"Zephira\" Restrain from your Deck to your field",
+      "profiles": {
+        "CC": "BLESSED ERISE Cost: 1 \"Cloey Silverheart\".\nWhen your opponent activates an entity effect of \"Awansari\" (once per turn) → Set 1 \"Sakakris\" Restrain from your Deck, PAST or banished cards to your field, then ARISA 1 \"Awansari\" ARISA from your Extra Deck\nWhen your opponent activates a Caster (once per turn) → ARISA 1 \"Zephira\" entity at random from your Extra Deck, then Set 1 \"Zephira\" Restrain from your Deck to your field",
+        "BC": "BLESSED ERISE Cost: 1 \"Cloey Silverheart\".\nWhen your opponent activates an entity effect of \"Awansari\" (once per turn) → Set 1 \"Sakakris\" Restrain from your Deck, PAST or banished cards to your field, then ARISA 1 \"Awansari\" ARISA from your Extra Deck\nIf this card is sent to the PAST → shuffle 1 \"Zephira\" card at random from your PAST or banished cards into the Deck, then ARISA 1 \"Awansari\" Possessed ARISA at random from your Extra Deck\nWhen your opponent activates a Caster (once per turn) → ARISA 1 \"Zephira\" entity at random from your Extra Deck, then Set 1 \"Zephira\" Restrain from your Deck to your field",
+        "CMC": "BLESSED ERISE Cost: 1 \"Cloey Silverheart\".\nWhen your opponent activates an entity effect of \"Awansari\" (once per turn) → Set 1 \"Sakakris\" Restrain from your Deck, PAST or banished cards to your field, then ARISA 1 \"Awansari\" ARISA from your Extra Deck\nWhen your opponent declares an attack → this card gains 200 Aura Accumulation\nIf this card is sent to the PAST → shuffle 1 \"Zephira\" card at random from your PAST or banished cards into the Deck, then ARISA 1 \"Awansari\" Possessed ARISA at random from your Extra Deck\nWhen your opponent activates a Caster (once per turn) → ARISA 1 \"Zephira\" entity at random from your Extra Deck, then Set 1 \"Zephira\" Restrain from your Deck to your field"
+      },
+      "lore": "A quarter-sentinel's blood mixed with the blue flame of a madwoman. To survive her own lineage, the child had to learn the nomad's perfect stillness.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/child-cloey-silverheart-controlling-corruption/"
+    },
+    {
+      "id": "cloey-silverheart-the-possessed-zephira",
+      "name": "Cloey Silverheart, the Possessed Zephira",
+      "category": "entity",
+      "kind": "arisaPossessed",
+      "faction": "sunken",
+      "level": 8,
+      "atk": 750,
+      "def": 250,
+      "maxCircle": "CMC",
+      "effect": "While you control 1 or more \"Silverheart\" entity, each \"Awansari\" entity you control gains 500 ATK\nIf this card is sent to the PAST → ARISA 1 \"Awansari\" ARISA from your Extra Deck, then shuffle 1 \"Cloey Silverheart\" entity at random from your PAST or banished cards into the Deck\nQuick Effect, as Chain Link 2 or higher (up to 3 times per turn), if you control 1 or more \"Awansari\" entity and you control 1 or more \"Sakakris\" Caster: pay 2000 Memories → take control of 1 ARISA your opponent controls until the End Phase, then place 5 Corruption Counters on 1 entity you control",
+      "profiles": {
+        "CC": "While you control 1 or more \"Silverheart\" entity, each \"Awansari\" entity you control gains 500 ATK\nQuick Effect, as Chain Link 2 or higher (up to 3 times per turn), if you control 1 or more \"Awansari\" entity and you control 1 or more \"Sakakris\" Caster: pay 2000 Memories → take control of 1 ARISA your opponent controls until the End Phase, then place 5 Corruption Counters on 1 entity you control",
+        "BC": "While you control 1 or more \"Silverheart\" entity, each \"Awansari\" entity you control gains 500 ATK\nIf this card is sent to the PAST → ARISA 1 \"Awansari\" ARISA from your Extra Deck, then shuffle 1 \"Cloey Silverheart\" entity at random from your PAST or banished cards into the Deck\nQuick Effect, as Chain Link 2 or higher (up to 3 times per turn), if you control 1 or more \"Awansari\" entity and you control 1 or more \"Sakakris\" Caster: pay 2000 Memories → take control of 1 ARISA your opponent controls until the End Phase, then place 5 Corruption Counters on 1 entity you control",
+        "CMC": "While you control 1 or more \"Silverheart\" entity, each \"Awansari\" entity you control gains 500 ATK\nIf this card is sent to the PAST → ARISA 1 \"Awansari\" ARISA from your Extra Deck, then shuffle 1 \"Cloey Silverheart\" entity at random from your PAST or banished cards into the Deck\nQuick Effect, as Chain Link 2 or higher (up to 3 times per turn), if you control 1 or more \"Awansari\" entity and you control 1 or more \"Sakakris\" Caster: pay 2000 Memories → take control of 1 ARISA your opponent controls until the End Phase, then place 5 Corruption Counters on 1 entity you control"
+      },
+      "lore": "Decades later in the neon streets of Syndica, she blended in perfectly with Kate and Jack. But when pushed, the suppressed blood of a Sunken sentinel and the blue flame of a Floranette lunatic erupt in terrifying harmony.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/cloey-silverheart-the-possessed-zephira/"
+    },
+    {
+      "id": "rais-the-second-peace-call",
+      "name": "Rais The Second Peace Call",
+      "category": "entity",
+      "kind": "arisaResonant",
+      "faction": "runisia",
+      "level": 2,
+      "atk": 2010,
+      "def": 311,
+      "maxCircle": "CC",
+      "effect": "RESONANT ARISA Cost: 1 \"Rais\" + 1 Wind entity.\nEach time a \"Runisia\" entity you control inflicts battle damage to your opponent, restore your Memories by one third of that damage, rounded down",
+      "profiles": {
+        "CC": "RESONANT ARISA Cost: 1 \"Rais\" + 1 Wind entity.\nEach time a \"Runisia\" entity you control inflicts battle damage to your opponent, restore your Memories by one third of that damage, rounded down",
+        "BC": "RESONANT ARISA Cost: 1 \"Rais\" + 1 Wind entity.\nEach time a \"Runisia\" entity you control inflicts battle damage to your opponent, restore your Memories by one third of that damage, rounded down",
+        "CMC": "RESONANT ARISA Cost: 1 \"Rais\" + 1 Wind entity.\nEach time a \"Runisia\" entity you control inflicts battle damage to your opponent, restore your Memories by one third of that damage, rounded down"
+      },
+      "lore": "",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/rais-the-second-peace-call/"
+    },
+    {
+      "id": "prediction-fusion-kael-the-first-resonance",
+      "name": "Prediction Fusion Kael The FIrst Resonance",
+      "category": "entity",
+      "kind": "arisaResonant",
+      "faction": "darkmagia",
+      "level": 3,
+      "atk": 2400,
+      "def": 1800,
+      "maxCircle": "CC",
+      "effect": "RESONANT ARISA Cost: 1 \"Kael The First\" + 1 \"Halo Kael\" + 1 Earth entity.\nWhen your opponent activates a card or effect (once per chain): pay half of your Memories → ARISA 1 \"Kael The FIrst\" ARISA at random from your Extra Deck",
+      "profiles": {
+        "CC": "RESONANT ARISA Cost: 1 \"Kael The First\" + 1 \"Halo Kael\" + 1 Earth entity.\nWhen your opponent activates a card or effect (once per chain): pay half of your Memories → ARISA 1 \"Kael The FIrst\" ARISA at random from your Extra Deck",
+        "BC": "RESONANT ARISA Cost: 1 \"Kael The First\" + 1 \"Halo Kael\" + 1 Earth entity.\nWhen your opponent activates a card or effect (once per chain): pay half of your Memories → ARISA 1 \"Kael The FIrst\" ARISA at random from your Extra Deck",
+        "CMC": "RESONANT ARISA Cost: 1 \"Kael The First\" + 1 \"Halo Kael\" + 1 Earth entity.\nWhen your opponent activates a card or effect (once per chain): pay half of your Memories → ARISA 1 \"Kael The FIrst\" ARISA at random from your Extra Deck"
+      },
+      "lore": "",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/prediction-fusion-kael-the-first-resonance/"
+    },
+    {
+      "id": "young-umbra-the-twin-lightning",
+      "name": "Young Umbra The Erosion Caller",
+      "category": "entity",
+      "kind": "arisaResonant",
+      "faction": "darkmagia",
+      "level": 2,
+      "atk": 1573,
+      "def": 1662,
+      "maxCircle": "CC",
+      "effect": "RESONANT ARISA Cost: 1 \"Umbra\" + 1 Dark entity.\nIf a card your opponent controls is sent to the PAST from your opponent's Deck by a card effect (once per turn) → send cards from the top of your opponent's Deck to the PAST equal to half the cards on the field (rounded down), then send that many cards from the top of your Deck to the PAST\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities",
+      "profiles": {
+        "CC": "RESONANT ARISA Cost: 1 \"Umbra\" + 1 Dark entity.\nIf a card your opponent controls is sent to the PAST from your opponent's Deck by a card effect (once per turn) → send cards from the top of your opponent's Deck to the PAST equal to half the cards on the field (rounded down), then send that many cards from the top of your Deck to the PAST\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities",
+        "BC": "RESONANT ARISA Cost: 1 \"Umbra\" + 1 Dark entity.\nIf a card your opponent controls is sent to the PAST from your opponent's Deck by a card effect (once per turn) → send cards from the top of your opponent's Deck to the PAST equal to half the cards on the field (rounded down), then send that many cards from the top of your Deck to the PAST\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities",
+        "CMC": "RESONANT ARISA Cost: 1 \"Umbra\" + 1 Dark entity.\nIf a card your opponent controls is sent to the PAST from your opponent's Deck by a card effect (once per turn) → send cards from the top of your opponent's Deck to the PAST equal to half the cards on the field (rounded down), then send that many cards from the top of your Deck to the PAST\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities"
+      },
+      "lore": "Born with an unstable dual-polarity bloodline, young Umbra was treated as an anomaly to be contained behind academy walls. Every time the administration tried to suppress her draconic charge, she simply split the current, magenta in one wing, cyan in the other and eroded the locks from the inside.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/young-umbra-the-twin-lightning/"
+    },
+    {
+      "id": "enheduanna-the-first-of-erosion-caller",
+      "name": "Enheduanna The First of Erosion Caller",
+      "category": "entity",
+      "kind": "arisaPossessed",
+      "faction": "generic",
+      "level": 4,
+      "atk": 1501,
+      "def": 1240,
+      "maxCircle": "CMC",
+      "effect": "When your opponent's Entity effect resolves at Chain Link 2 or higher, you must send 1 \"Enheduanna The First\" entity you control to the PAST as material to Possessed ARISA this card from your Extra Deck. Once per turn for this card.\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities",
+      "profiles": {
+        "CC": "When your opponent's Entity effect resolves at Chain Link 2 or higher, you must send 1 \"Enheduanna The First\" entity you control to the PAST as material to Possessed ARISA this card from your Extra Deck. Once per turn for this card.\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities",
+        "BC": "When your opponent's Entity effect resolves at Chain Link 2 or higher, you must send 1 \"Enheduanna The First\" entity you control to the PAST as material to Possessed ARISA this card from your Extra Deck. Once per turn for this card.\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities",
+        "CMC": "When your opponent's Entity effect resolves at Chain Link 2 or higher, you must send 1 \"Enheduanna The First\" entity you control to the PAST as material to Possessed ARISA this card from your Extra Deck. Once per turn for this card.\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities"
+      },
+      "lore": "",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/enheduanna-the-first-of-erosion-caller/"
+    }
+  ]
+}

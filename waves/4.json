@@ -1,0 +1,254 @@
+{
+  "id": "4",
+  "title": "Adventures of Awansari, Part 2",
+  "released": "2026-12-11",
+  "cards": [
+    {
+      "id": "awangan-body-aura-sakakris",
+      "name": "Awangan, Body Aura Sakakris",
+      "category": "entity",
+      "kind": "arisaPossessed",
+      "faction": "sakakris",
+      "level": 1,
+      "atk": 2000,
+      "def": 564,
+      "maxCircle": "CMC",
+      "effect": "POSSESSED ARISA Cost: 1 \"Awangan, Sun of Sakakris\" as material. This card is always treated as \"Awangan, Sun of Sakakris\" (max 3 total in Deck). You can only control 1 \"Awangan, Sun of Sakakris\". This card cannot be changed to Defense Position (including by effects that change it to face-down Defense Position). If this card is Possessed ARISA: It gains all Corruption Counters from the material \"Awangan, Sun of Sakakris\", and moves all other Corruption Counters on the field to itself. At the end of Main Phase 2: Return this card to the Extra deck, then Special ARISE 1 \"Awangan, Sun of Sakakris\" from your hand, Deck, PAST, or banished cards; transfer all Corruption Counters from this card to it, and permanently increase its ATK and DEF by this card's Aura Accumulation. After each attack this card makes, remove all Corruption Counters from it; it cannot attack again this Battle Phase unless it has more Corruption Counters than the number of attacks it has already made.",
+      "profiles": {
+        "CC": "POSSESSED ARISA Cost: 1 \"Awangan, Sun of Sakakris\" as material. This card is always treated as \"Awangan, Sun of Sakakris\" (max 3 total in Deck). You can only control 1 \"Awangan, Sun of Sakakris\". This card cannot be changed to Defense Position (including by effects that change it to face-down Defense Position). If this card is Possessed ARISA: It gains all Corruption Counters from the material \"Awangan, Sun of Sakakris\", and moves all other Corruption Counters on the field to itself. At the end of Main Phase 2: Return this card to the Extra deck, then Special ARISE 1 \"Awangan, Sun of Sakakris\" from your hand, Deck, PAST, or banished cards; transfer all Corruption Counters from this card to it, and permanently increase its ATK and DEF by this card's Aura Accumulation. After each attack this card makes, remove all Corruption Counters from it; it cannot attack again this Battle Phase unless it has more Corruption Counters than the number of attacks it has already made.",
+        "BC": "POSSESSED ARISA Cost: 1 \"Awangan, Sun of Sakakris\" as material. This card is always treated as \"Awangan, Sun of Sakakris\" (max 3 total in Deck). You can only control 1 \"Awangan, Sun of Sakakris\". This card cannot be changed to Defense Position (including by effects that change it to face-down Defense Position). If this card is Possessed ARISA: It gains all Corruption Counters from the material \"Awangan, Sun of Sakakris\", and moves all other Corruption Counters on the field to itself. At the end of Main Phase 2: Return this card to the Extra deck, then Special ARISE 1 \"Awangan, Sun of Sakakris\" from your hand, Deck, PAST, or banished cards; transfer all Corruption Counters from this card to it, and permanently increase its ATK and DEF by this card's Aura Accumulation. After each attack this card makes, remove all Corruption Counters from it; it cannot attack again this Battle Phase unless it has more Corruption Counters than the number of attacks it has already made.",
+        "CMC": "POSSESSED ARISA Cost: 1 \"Awangan, Sun of Sakakris\" as material. This card is always treated as \"Awangan, Sun of Sakakris\" (max 3 total in Deck). You can only control 1 \"Awangan, Sun of Sakakris\". This card cannot be changed to Defense Position (including by effects that change it to face-down Defense Position). If this card is Possessed ARISA: It gains all Corruption Counters from the material \"Awangan, Sun of Sakakris\", and moves all other Corruption Counters on the field to itself. At the end of Main Phase 2: Return this card to the Extra deck, then Special ARISE 1 \"Awangan, Sun of Sakakris\" from your hand, Deck, PAST, or banished cards; transfer all Corruption Counters from this card to it, and permanently increase its ATK and DEF by this card's Aura Accumulation. After each attack this card makes, remove all Corruption Counters from it; it cannot attack again this Battle Phase unless it has more Corruption Counters than the number of attacks it has already made."
+      },
+      "lore": "When the radiant sun manifests its corporeal aura, the divine essence of Sakakris condenses into a blazing avatar of light, turning corruption into overwhelming martial vigor.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/awangan-body-aura-sakakris/"
+    },
+    {
+      "id": "awansari-body-aura-sakakris",
+      "name": "Awansari, Body Aura Sakakris",
+      "category": "entity",
+      "kind": "arisaErosion",
+      "faction": "sakakris",
+      "level": 1,
+      "atk": 2000,
+      "def": 1350,
+      "maxCircle": "CMC",
+      "effect": "EROSION ARISA Cost: 1 \"Awansari, Daughter of Sakakris\" as material. This card is always treated as \"Awansari, Daughter of Sakakris\" (max 3 total in Deck). While on the field, when a card would equip to \"Awangan, Sun of Sakakris\", this card can be treated as \"Awangan, Sun of Sakakris\". This card cannot be changed to Defense Position (including by effects that change it to face-down Defense Position). If this card is Erosion ARISA: It gains all Corruption Counters from the material \"Awansari, Daughter of Sakakris\", and moves all other Corruption Counters on the field (except from your own \"Awangan, Sun of Sakakris\") to itself. At the end of Main Phase 2: Return this card to the Extra deck, then Special ARISE 1 \"Awansari, Daughter of Sakakris\" from your hand, Deck, PAST, or banished cards; transfer all Corruption Counters from this card to it, and permanently increase its ATK and DEF by this card's Aura Accumulation. After each attack this card makes, remove all Corruption Counters from it; it cannot attack again this Battle Phase unless it has more Corruption Counters than the number of attacks it has already made.",
+      "profiles": {
+        "CC": "EROSION ARISA Cost: 1 \"Awansari, Daughter of Sakakris\" as material. This card is always treated as \"Awansari, Daughter of Sakakris\" (max 3 total in Deck). While on the field, when a card would equip to \"Awangan, Sun of Sakakris\", this card can be treated as \"Awangan, Sun of Sakakris\". This card cannot be changed to Defense Position (including by effects that change it to face-down Defense Position). If this card is Erosion ARISA: It gains all Corruption Counters from the material \"Awansari, Daughter of Sakakris\", and moves all other Corruption Counters on the field (except from your own \"Awangan, Sun of Sakakris\") to itself. At the end of Main Phase 2: Return this card to the Extra deck, then Special ARISE 1 \"Awansari, Daughter of Sakakris\" from your hand, Deck, PAST, or banished cards; transfer all Corruption Counters from this card to it, and permanently increase its ATK and DEF by this card's Aura Accumulation. After each attack this card makes, remove all Corruption Counters from it; it cannot attack again this Battle Phase unless it has more Corruption Counters than the number of attacks it has already made.",
+        "BC": "EROSION ARISA Cost: 1 \"Awansari, Daughter of Sakakris\" as material. This card is always treated as \"Awansari, Daughter of Sakakris\" (max 3 total in Deck). While on the field, when a card would equip to \"Awangan, Sun of Sakakris\", this card can be treated as \"Awangan, Sun of Sakakris\". This card cannot be changed to Defense Position (including by effects that change it to face-down Defense Position). If this card is Erosion ARISA: It gains all Corruption Counters from the material \"Awansari, Daughter of Sakakris\", and moves all other Corruption Counters on the field (except from your own \"Awangan, Sun of Sakakris\") to itself. At the end of Main Phase 2: Return this card to the Extra deck, then Special ARISE 1 \"Awansari, Daughter of Sakakris\" from your hand, Deck, PAST, or banished cards; transfer all Corruption Counters from this card to it, and permanently increase its ATK and DEF by this card's Aura Accumulation. After each attack this card makes, remove all Corruption Counters from it; it cannot attack again this Battle Phase unless it has more Corruption Counters than the number of attacks it has already made.",
+        "CMC": "EROSION ARISA Cost: 1 \"Awansari, Daughter of Sakakris\" as material. This card is always treated as \"Awansari, Daughter of Sakakris\" (max 3 total in Deck). While on the field, when a card would equip to \"Awangan, Sun of Sakakris\", this card can be treated as \"Awangan, Sun of Sakakris\". This card cannot be changed to Defense Position (including by effects that change it to face-down Defense Position). If this card is Erosion ARISA: It gains all Corruption Counters from the material \"Awansari, Daughter of Sakakris\", and moves all other Corruption Counters on the field (except from your own \"Awangan, Sun of Sakakris\") to itself. At the end of Main Phase 2: Return this card to the Extra deck, then Special ARISE 1 \"Awansari, Daughter of Sakakris\" from your hand, Deck, PAST, or banished cards; transfer all Corruption Counters from this card to it, and permanently increase its ATK and DEF by this card's Aura Accumulation. After each attack this card makes, remove all Corruption Counters from it; it cannot attack again this Battle Phase unless it has more Corruption Counters than the number of attacks it has already made."
+      },
+      "lore": "Unleashing the full splendor of her celestial form, Awansari strides into battle wrapped in shimmering solar radiance, drawing the impurities of the world into an incandescent halo.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/awansari-body-aura-sakakris/"
+    },
+    {
+      "id": "runisia-rais-blade-soul",
+      "name": "Runisia: Rais Blade Soul",
+      "category": "entity",
+      "kind": "normal",
+      "faction": "runisia",
+      "level": 4,
+      "atk": 1250,
+      "def": 966,
+      "maxCircle": "CMC",
+      "effect": "This card can make a second attack during each Battle Phase.\nQuick Effect (once per turn, by name), if you have 1 or more free support zones → equip this card to 1 \"Runisia\" entity you control\nIf this card is sent to the PAST (once per turn, by name) → add 1 \"Rais\", \"Enheduanna\" or \"Aisya\" card (except this card’s name) from your Deck or PAST to your hand",
+      "profiles": {
+        "CC": "If this card is sent to the PAST (once per turn, by name) → add 1 \"Rais\", \"Enheduanna\" or \"Aisya\" card (except this card’s name) from your Deck or PAST to your hand",
+        "BC": "This card can make a second attack during each Battle Phase.\nIf this card is sent to the PAST (once per turn, by name) → add 1 \"Rais\", \"Enheduanna\" or \"Aisya\" card (except this card’s name) from your Deck or PAST to your hand",
+        "CMC": "This card can make a second attack during each Battle Phase.\nQuick Effect (once per turn, by name), if you have 1 or more free support zones → equip this card to 1 \"Runisia\" entity you control\nIf this card is sent to the PAST (once per turn, by name) → add 1 \"Rais\", \"Enheduanna\" or \"Aisya\" card (except this card’s name) from your Deck or PAST to your hand"
+      },
+      "lore": "Turned into a rune weapon upon his mortal wounds, Rais's soul was promised to his son Rais the Second, yet kept by his deceitful wife Aisya. Forced to witness her unfaithfulness day after day, his once-unshakable righteousness turned into bitter curses.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/runisia-rais-blade-soul/"
+    },
+    {
+      "id": "runisia-rais-the-second-son-of-aisya-the-unfaithful",
+      "name": "Runisia: Rais the Second, Son of Aisya the Unfaithful",
+      "category": "entity",
+      "kind": "normal",
+      "faction": "runisia",
+      "level": 4,
+      "atk": 1035,
+      "def": 1035,
+      "maxCircle": "CMC",
+      "effect": "If you control a \"Runisia\" entity or an equipped card: You can Special ARISE this card from your hand. When this card is ARISEd or Special ARISEd: You can send 1 \"Runisia\" card from your Deck to the PAST; then you can equip 1 card from your PAST to this card. Once per turn (Quick Effect): You can return 1 card equipped to this card to the hand; shuffle 1 card from your opponent's PAST into their Deck. You can only use each effect of \"Runisia: Rais the Second, Son of Aisya the Unfaithful\" once per turn.",
+      "profiles": {
+        "CC": "If you control a \"Runisia\" entity or an equipped card: You can Special ARISE this card from your hand. You can only use each effect of \"Runisia: Rais the Second, Son of Aisya the Unfaithful\" once per turn.",
+        "BC": "If you control a \"Runisia\" entity or an equipped card: You can Special ARISE this card from your hand. When this card is ARISEd or Special ARISEd: You can send 1 \"Runisia\" card from your Deck to the PAST; then you can equip 1 card from your PAST to this card. You can only use each effect of \"Runisia: Rais the Second, Son of Aisya the Unfaithful\" once per turn.",
+        "CMC": "If you control a \"Runisia\" entity or an equipped card: You can Special ARISE this card from your hand. When this card is ARISEd or Special ARISEd: You can send 1 \"Runisia\" card from your Deck to the PAST; then you can equip 1 card from your PAST to this card. Once per turn (Quick Effect): You can return 1 card equipped to this card to the hand; shuffle 1 card from your opponent's PAST into their Deck. You can only use each effect of \"Runisia: Rais the Second, Son of Aisya the Unfaithful\" once per turn."
+      },
+      "lore": "Abandoned by his mother after the hero's fall, the young boy endured the loneliness of the neglected temple halls with an unyielding smile, clinging to the memory of a father he barely knew.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/runisia-rais-the-second-son-of-aisya-the-unfaithful/"
+    },
+    {
+      "id": "runisia-rais-the-second-son-of-the-righteous",
+      "name": "Runisia: Rais the Second, Son of the Righteous",
+      "category": "entity",
+      "kind": "normal",
+      "faction": "runisia",
+      "level": 4,
+      "atk": 1300,
+      "def": 966,
+      "maxCircle": "CMC",
+      "effect": "This card is also treated as \"Rais, the Runisia Enuba Prodigy\" while on the field or in the PAST. While this card has an equipped card, it can attack twice during each Battle Phase. Each time a card is equipped to this card or a card is shuffled into your Deck: You can draw 1 card. If this card is sent to the PAST: You can add 1 \"Runisia\" card from your PAST or Deck to your hand, except \"Runisia: Rais the Second, Son of the Righteous\". You can only use each effect of this card once per turn. This card can make a second attack during each Battle Phase.",
+      "profiles": {
+        "CC": "This card is also treated as \"Rais, the Runisia Enuba Prodigy\" while on the field or in the PAST. While this card has an equipped card, it can attack twice during each Battle Phase. You can only use each effect of this card once per turn. This card can make a second attack during each Battle Phase.",
+        "BC": "This card is also treated as \"Rais, the Runisia Enuba Prodigy\" while on the field or in the PAST. While this card has an equipped card, it can attack twice during each Battle Phase. Each time a card is equipped to this card or a card is shuffled into your Deck: You can draw 1 card. You can only use each effect of this card once per turn. This card can make a second attack during each Battle Phase.",
+        "CMC": "This card is also treated as \"Rais, the Runisia Enuba Prodigy\" while on the field or in the PAST. While this card has an equipped card, it can attack twice during each Battle Phase. Each time a card is equipped to this card or a card is shuffled into your Deck: You can draw 1 card. If this card is sent to the PAST: You can add 1 \"Runisia\" card from your PAST or Deck to your hand, except \"Runisia: Rais the Second, Son of the Righteous\". You can only use each effect of this card once per turn. This card can make a second attack during each Battle Phase."
+      },
+      "lore": "Practicing through hardship with an old wooden sword, Rais the Second showed the same brilliant grace and unyielding spirit as his father, proving himself the true successor to the righteous legacy.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/runisia-rais-the-second-son-of-the-righteous/"
+    },
+    {
+      "id": "runisia-rais-the-second-righteous-wanderer",
+      "name": "Runisia: Rais the Second, Righteous Wanderer",
+      "category": "entity",
+      "kind": "sacrificial",
+      "faction": "runisia",
+      "level": 6,
+      "atk": 725,
+      "def": 625,
+      "maxCircle": "BC",
+      "effect": "You can only control 1 \"Runisia: Rais the Second, Righteous Wanderer\". This card can make a second attack during each Battle Phase.\nIf a card is sent to the PAST (once per turn, by name) → negate the effects of 1 entity your opponent controls until the End Phase, and if you do, you can equip 1 \"Rais\" card from your PAST to this card",
+      "profiles": {
+        "CC": "You can only control 1 \"Runisia: Rais the Second, Righteous Wanderer\". This card can make a second attack during each Battle Phase.",
+        "BC": "You can only control 1 \"Runisia: Rais the Second, Righteous Wanderer\". This card can make a second attack during each Battle Phase.\nIf a card is sent to the PAST (once per turn, by name) → negate the effects of 1 entity your opponent controls until the End Phase, and if you do, you can equip 1 \"Rais\" card from your PAST to this card",
+        "CMC": "You can only control 1 \"Runisia: Rais the Second, Righteous Wanderer\". This card can make a second attack during each Battle Phase.\nIf a card is sent to the PAST (once per turn, by name) → negate the effects of 1 entity your opponent controls until the End Phase, and if you do, you can equip 1 \"Rais\" card from your PAST to this card"
+      },
+      "lore": "Leaving the fallen temple behind at Enheduanna's side, Rais the Second embarked upon a boundless wandering journey across the world, bringing light and justice wherever his footsteps fell.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/runisia-rais-the-second-righteous-wanderer/"
+    },
+    {
+      "id": "awansari-enduring-runisia-rais-blade-soul",
+      "name": "Awansari: Enduring Runisia Rais Blade Soul",
+      "category": "caster",
+      "kind": "culture",
+      "faction": "runisia",
+      "level": 0,
+      "atk": 0,
+      "def": 0,
+      "maxCircle": "BC",
+      "effect": "While this card is active on the field: If \"Awansari, Body Aura Sakakris\" would send a \"Stance Sakakris\" card from your Deck to the PAST, you can send 1 \"Rais\" entity from your Deck to the PAST instead. Each time a \"Rais\" entity is sent to the PAST (except by this card's own effect), once per turn: You can equip that sent \"Rais\" entity to an \"Awansari\" entity you control; while equipped, it is treated as a Green Stance Sakakris, and increase \"Awansari, Body Aura Sakakris\"'s Aura Accumulation by 50% of its ATK and DEF (1000).",
+      "profiles": {
+        "CC": "Each time a \"Rais\" entity is sent to the PAST (except by this card's own effect), once per turn: You can equip that sent \"Rais\" entity to an \"Awansari\" entity you control; while equipped, it is treated as a Green Stance Sakakris, and increase \"Awansari, Body Aura Sakakris\"'s Aura Accumulation by 50% of its ATK and DEF (1000).",
+        "BC": "While this card is active on the field: If \"Awansari, Body Aura Sakakris\" would send a \"Stance Sakakris\" card from your Deck to the PAST, you can send 1 \"Rais\" entity from your Deck to the PAST instead. Each time a \"Rais\" entity is sent to the PAST (except by this card's own effect), once per turn: You can equip that sent \"Rais\" entity to an \"Awansari\" entity you control; while equipped, it is treated as a Green Stance Sakakris, and increase \"Awansari, Body Aura Sakakris\"'s Aura Accumulation by 50% of its ATK and DEF (1000).",
+        "CMC": "While this card is active on the field: If \"Awansari, Body Aura Sakakris\" would send a \"Stance Sakakris\" card from your Deck to the PAST, you can send 1 \"Rais\" entity from your Deck to the PAST instead. Each time a \"Rais\" entity is sent to the PAST (except by this card's own effect), once per turn: You can equip that sent \"Rais\" entity to an \"Awansari\" entity you control; while equipped, it is treated as a Green Stance Sakakris, and increase \"Awansari, Body Aura Sakakris\"'s Aura Accumulation by 50% of its ATK and DEF (1000)."
+      },
+      "lore": "Decades after their duel, the nomadic maiden wandered past the raided temple of Runisia and heard a voice mourning from a solitary blade. Recognizing Rais's proud soul sealed within the rune weapon, she smiled through the tragedy of his unfaithful home: \"You should have chosen me back then, my righteous friend.\"",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/awansari-enduring-runisia-rais-blade-soul/"
+    },
+    {
+      "id": "runisia-rais-sacrificed-to-make-rune-weapon",
+      "name": "Runisia: Rais Sacrificed to Make Rune Weapon",
+      "category": "caster",
+      "kind": "normal",
+      "faction": "runisia",
+      "level": 0,
+      "atk": 0,
+      "def": 0,
+      "maxCircle": "BC",
+      "effect": "If you control a \"Runisia\" entity, you can activate this card from your hand. Send 1 \"Runisia\" entity from your hand or field to the PAST; equip 1 \"Rais\" entity or ARMORY from your Deck or PAST to a face-up entity you control. If this card is in your PAST: You can banish this card, then target up to 3 cards in your PAST; shuffle them into the Deck, and if you shuffled at least 1 \"Rais\" or \"Enheduanna\" card, you can add 1 \"Runisia\" card from your Deck to your hand. You can only use each effect of this card once per turn.",
+      "profiles": {
+        "CC": "If you control a \"Runisia\" entity, you can activate this card from your hand. Send 1 \"Runisia\" entity from your hand or field to the PAST; equip 1 \"Rais\" entity or ARMORY from your Deck or PAST to a face-up entity you control. You can only use each effect of this card once per turn.",
+        "BC": "If you control a \"Runisia\" entity, you can activate this card from your hand. Send 1 \"Runisia\" entity from your hand or field to the PAST; equip 1 \"Rais\" entity or ARMORY from your Deck or PAST to a face-up entity you control. If this card is in your PAST: You can banish this card, then target up to 3 cards in your PAST; shuffle them into the Deck, and if you shuffled at least 1 \"Rais\" or \"Enheduanna\" card, you can add 1 \"Runisia\" card from your Deck to your hand. You can only use each effect of this card once per turn.",
+        "CMC": "If you control a \"Runisia\" entity, you can activate this card from your hand. Send 1 \"Runisia\" entity from your hand or field to the PAST; equip 1 \"Rais\" entity or ARMORY from your Deck or PAST to a face-up entity you control. If this card is in your PAST: You can banish this card, then target up to 3 cards in your PAST; shuffle them into the Deck, and if you shuffled at least 1 \"Rais\" or \"Enheduanna\" card, you can add 1 \"Runisia\" card from your Deck to your hand. You can only use each effect of this card once per turn."
+      },
+      "lore": "Mortally wounded, Rais asked to become a blade for his son. Before the shamans could try to heal him, Aisya hastened the rite and sealed the prodigy into cold rune steel.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/runisia-rais-sacrificed-to-make-rune-weapon/"
+    },
+    {
+      "id": "runisia-failed-prevention-rais-demise-by-enheduanna",
+      "name": "Runisia: Enheduanna Fails to Save Rais",
+      "category": "restrain",
+      "kind": "continuous",
+      "faction": "runisia",
+      "level": 0,
+      "atk": 0,
+      "def": 0,
+      "maxCircle": "BC",
+      "effect": "If you control a \"Runisia\" entity, you can activate this card from your hand. While this card is face-up on the field, once per turn (Quick Effect): When your opponent declares an attack or activates a card or effect: You can send 1 card equipped to a card you control to the PAST; negate that attack or activation, then you can shuffle up to 2 cards from your PAST into your Deck. If this card is sent to the PAST: You can Special ARISE 1 \"Enheduanna\" or \"Rais\" entity from your hand or PAST, and if you do, equip 1 card from your PAST to it. You can only use each effect of this card once per turn.",
+      "profiles": {
+        "CC": "If you control a \"Runisia\" entity, you can activate this card from your hand. While this card is face-up on the field, once per turn (Quick Effect): When your opponent declares an attack or activates a card or effect: You can send 1 card equipped to a card you control to the PAST; negate that attack or activation, then you can shuffle up to 2 cards from your PAST into your Deck. You can only use each effect of this card once per turn.",
+        "BC": "If you control a \"Runisia\" entity, you can activate this card from your hand. While this card is face-up on the field, once per turn (Quick Effect): When your opponent declares an attack or activates a card or effect: You can send 1 card equipped to a card you control to the PAST; negate that attack or activation, then you can shuffle up to 2 cards from your PAST into your Deck. If this card is sent to the PAST: You can Special ARISE 1 \"Enheduanna\" or \"Rais\" entity from your hand or PAST, and if you do, equip 1 card from your PAST to it. You can only use each effect of this card once per turn.",
+        "CMC": "If you control a \"Runisia\" entity, you can activate this card from your hand. While this card is face-up on the field, once per turn (Quick Effect): When your opponent declares an attack or activates a card or effect: You can send 1 card equipped to a card you control to the PAST; negate that attack or activation, then you can shuffle up to 2 cards from your PAST into your Deck. If this card is sent to the PAST: You can Special ARISE 1 \"Enheduanna\" or \"Rais\" entity from your hand or PAST, and if you do, equip 1 card from your PAST to it. You can only use each effect of this card once per turn."
+      },
+      "lore": "Aisya urged Enheduanna to the front line under the pretext that the nation was falling. Believing her childhood friend, Enheduanna departed, only to return and find the irreversible rune conversion already complete. Her grief tore the temple air in vain.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/runisia-failed-prevention-rais-demise-by-enheduanna/"
+    },
+    {
+      "id": "asmiya-the-malphas-berserker-cult-former-leader",
+      "name": "Asmiya The Malphas Berserker Cult Former Leader",
+      "category": "entity",
+      "kind": "arisaErosion",
+      "faction": "floranette",
+      "level": 4,
+      "atk": 1301,
+      "def": 141,
+      "maxCircle": "CMC",
+      "effect": "When a card you control battles (once per turn), if you control 1 or more \"Malphas\" card → Special ARISE 1 \"Berserker Cult\" entity from your hand, PAST or banished cards\nIf this card is targeted by an opponent's card effect (once per turn) → banish this card, then Special ARISE 1 \"Sentinel of Disapproval\" entity at random from your Deck, PAST or banished cards\nOn the field and in the PAST, this card is also treated as \"Doubtful Eyes of Detective\"",
+      "profiles": {
+        "CC": "When a card you control battles (once per turn), if you control 1 or more \"Malphas\" card → Special ARISE 1 \"Berserker Cult\" entity from your hand, PAST or banished cards",
+        "BC": "When a card you control battles (once per turn), if you control 1 or more \"Malphas\" card → Special ARISE 1 \"Berserker Cult\" entity from your hand, PAST or banished cards\nIf this card is targeted by an opponent's card effect (once per turn) → banish this card, then Special ARISE 1 \"Sentinel of Disapproval\" entity at random from your Deck, PAST or banished cards",
+        "CMC": "When a card you control battles (once per turn), if you control 1 or more \"Malphas\" card → Special ARISE 1 \"Berserker Cult\" entity from your hand, PAST or banished cards\nIf this card is targeted by an opponent's card effect (once per turn) → banish this card, then Special ARISE 1 \"Sentinel of Disapproval\" entity at random from your Deck, PAST or banished cards\nOn the field and in the PAST, this card is also treated as \"Doubtful Eyes of Detective\""
+      },
+      "lore": "The Silverheart incident is the proof that this monarch should fall. Asmiya believe by leaving Berserker Cult to Malphas she can continue her guerrilla warfare from outside Floranette",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/asmiya-the-malphas-berserker-cult-former-leader/"
+    },
+    {
+      "id": "argon-copper-salt-plasma",
+      "name": "Argon & Copper-Salt Plasma",
+      "category": "caster",
+      "kind": "armory",
+      "faction": "generic",
+      "level": 0,
+      "atk": 0,
+      "def": 0,
+      "maxCircle": "CC",
+      "effect": "If it is Chain Link 3 or higher, you can activate this card from your hand\nOn the field and in the PAST, this card is also treated as \"Erosion Caller\"\nIf this card is sent to the PAST (once per turn) → shuffle 2 \"Erosion Caller\" entities at random from your PAST into the Deck, then ERISE 1 \"Erosion Caller\" ERISE at random from your Erise Deck, ignoring its summoning conditions",
+      "profiles": {
+        "CC": "If it is Chain Link 3 or higher, you can activate this card from your hand\nOn the field and in the PAST, this card is also treated as \"Erosion Caller\"\nIf this card is sent to the PAST (once per turn) → shuffle 2 \"Erosion Caller\" entities at random from your PAST into the Deck, then ERISE 1 \"Erosion Caller\" ERISE at random from your Erise Deck, ignoring its summoning conditions",
+        "BC": "If it is Chain Link 3 or higher, you can activate this card from your hand\nOn the field and in the PAST, this card is also treated as \"Erosion Caller\"\nIf this card is sent to the PAST (once per turn) → shuffle 2 \"Erosion Caller\" entities at random from your PAST into the Deck, then ERISE 1 \"Erosion Caller\" ERISE at random from your Erise Deck, ignoring its summoning conditions",
+        "CMC": "If it is Chain Link 3 or higher, you can activate this card from your hand\nOn the field and in the PAST, this card is also treated as \"Erosion Caller\"\nIf this card is sent to the PAST (once per turn) → shuffle 2 \"Erosion Caller\" entities at random from your PAST into the Deck, then ERISE 1 \"Erosion Caller\" ERISE at random from your Erise Deck, ignoring its summoning conditions"
+      },
+      "lore": "",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/argon-copper-salt-plasma/"
+    },
+    {
+      "id": "emmeth-cinder-of-erosion-caller",
+      "name": "Emmeth Cinder of Erosion Caller",
+      "category": "entity",
+      "kind": "blessedErise",
+      "faction": "generic",
+      "level": 2,
+      "atk": 1300,
+      "def": 122,
+      "maxCircle": "CC",
+      "effect": "BLESSED ERISE Cost: 1 \"Darkmagia\".\nIf this card is sent to the PAST (once per turn) → shuffle up to 3 cards at random from your PAST or banished cards into the Deck, then send 1 random entity your opponent controls to the PAST, and if you do, for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities",
+      "profiles": {
+        "CC": "BLESSED ERISE Cost: 1 \"Darkmagia\".\nIf this card is sent to the PAST (once per turn) → shuffle up to 3 cards at random from your PAST or banished cards into the Deck, then send 1 random entity your opponent controls to the PAST, and if you do, for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities",
+        "BC": "BLESSED ERISE Cost: 1 \"Darkmagia\".\nIf this card is sent to the PAST (once per turn) → shuffle up to 3 cards at random from your PAST or banished cards into the Deck, then send 1 random entity your opponent controls to the PAST, and if you do, for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities",
+        "CMC": "BLESSED ERISE Cost: 1 \"Darkmagia\".\nIf this card is sent to the PAST (once per turn) → shuffle up to 3 cards at random from your PAST or banished cards into the Deck, then send 1 random entity your opponent controls to the PAST, and if you do, for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities"
+      },
+      "lore": "",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/emmeth-cinder-of-erosion-caller/"
+    },
+    {
+      "id": "olivia-merrli-of-erosion-caller",
+      "name": "Olivia Maya of Erosion Caller",
+      "category": "entity",
+      "kind": "blessedErise",
+      "faction": "generic",
+      "level": 3,
+      "atk": 1670,
+      "def": 60,
+      "maxCircle": "CC",
+      "effect": "BLESSED ERISE Cost: 1 \"Maya\".\nIf this card is sent to the PAST (once per turn) → shuffle 3 cards at random from either player's PAST or banished cards into the Deck, and if you do, equip 1 ARMORY from your PAST to 1 entity you control\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities",
+      "profiles": {
+        "CC": "BLESSED ERISE Cost: 1 \"Maya\".\nIf this card is sent to the PAST (once per turn) → shuffle 3 cards at random from either player's PAST or banished cards into the Deck, and if you do, equip 1 ARMORY from your PAST to 1 entity you control\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities",
+        "BC": "BLESSED ERISE Cost: 1 \"Maya\".\nIf this card is sent to the PAST (once per turn) → shuffle 3 cards at random from either player's PAST or banished cards into the Deck, and if you do, equip 1 ARMORY from your PAST to 1 entity you control\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities",
+        "CMC": "BLESSED ERISE Cost: 1 \"Maya\".\nIf this card is sent to the PAST (once per turn) → shuffle 3 cards at random from either player's PAST or banished cards into the Deck, and if you do, equip 1 ARMORY from your PAST to 1 entity you control\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities"
+      },
+      "lore": "",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/olivia-merrli-of-erosion-caller/"
+    }
+  ]
+}

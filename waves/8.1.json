@@ -1,0 +1,273 @@
+{
+  "id": "8.1",
+  "title": "Darkmagia Friendship",
+  "released": "2026-12-11",
+  "cards": [
+    {
+      "id": "selene-owned-vodoo-business-halo-desired-by-every-darkmagia-oligarchs",
+      "name": "Selene Owned Vodoo Business: Darkmagia Halo",
+      "category": "caster",
+      "kind": "culture",
+      "faction": "darkmagia",
+      "level": 0,
+      "atk": 0,
+      "def": 0,
+      "maxCircle": "CMC",
+      "effect": "You can only activate this card while \"Darkmagia Vodoo Business\" is in your Culture Zone. This card is also treated as \"Darkmagia Vodoo Business\" (Darkmagia entities you control gain 500 ATK and inflict piercing battle damage). While this card is face-up in your Culture Zone: each time an Autonomous ARISA you control gains Aura Accumulation, it gains triple that amount instead, and the Autonomous Pulses of Autonomous ARISA entities you control stack from Chain Link 1: each can trigger once per chain instead of once per turn from Chain Link 3. At Chain Link 3, if this card is in your PAST (automatic Quick Effect, without a prompt): remove 5 logged effects from Autonomous ARISA entities you control, and if you do, place this card in your Culture Zone.",
+      "profiles": {
+        "CC": "You can only activate this card while \"Darkmagia Vodoo Business\" is in your Culture Zone. While this card is face-up in your Culture Zone: each time an Autonomous ARISA you control gains Aura Accumulation, it gains triple that amount instead, and the Autonomous Pulses of Autonomous ARISA entities you control stack from Chain Link 1: each can trigger once per chain instead of once per turn from Chain Link 3.",
+        "BC": "You can only activate this card while \"Darkmagia Vodoo Business\" is in your Culture Zone. This card is also treated as \"Darkmagia Vodoo Business\" (Darkmagia entities you control gain 500 ATK and inflict piercing battle damage). While this card is face-up in your Culture Zone: each time an Autonomous ARISA you control gains Aura Accumulation, it gains triple that amount instead, and the Autonomous Pulses of Autonomous ARISA entities you control stack from Chain Link 1: each can trigger once per chain instead of once per turn from Chain Link 3.",
+        "CMC": "You can only activate this card while \"Darkmagia Vodoo Business\" is in your Culture Zone. This card is also treated as \"Darkmagia Vodoo Business\" (Darkmagia entities you control gain 500 ATK and inflict piercing battle damage). While this card is face-up in your Culture Zone: each time an Autonomous ARISA you control gains Aura Accumulation, it gains triple that amount instead, and the Autonomous Pulses of Autonomous ARISA entities you control stack from Chain Link 1: each can trigger once per chain instead of once per turn from Chain Link 3. At Chain Link 3, if this card is in your PAST (automatic Quick Effect, without a prompt): remove 5 logged effects from Autonomous ARISA entities you control, and if you do, place this card in your Culture Zone."
+      },
+      "lore": "Every oligarch in the frozen neon capital wants the halo Selene sells. None of them can make it: the moonlit craft behind it is hers alone.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/selene-owned-vodoo-business-halo-desired-by-every-darkmagia-oligarchs/"
+    },
+    {
+      "id": "gizmo-teach-selene-how-to-make-blue-halo-the-foundation-to-vodoo-business-completion",
+      "name": "Gizmo Teaches Selene the Darkmagia Blue Halo",
+      "category": "caster",
+      "kind": "normal",
+      "faction": "darkmagia",
+      "level": 0,
+      "atk": 0,
+      "def": 0,
+      "maxCircle": "BC",
+      "effect": "Activate 1 \"Darkmagia Vodoo Business\" from your Deck or PAST in your Culture Zone, or, if it is already there, activate 1 \"Selene Owned Vodoo Business\" Culture from your Deck or PAST over it instead. Then each Autonomous ARISA you control gains 200 Aura Accumulation. You can only activate 1 card with this name per turn.",
+      "profiles": {
+        "CC": "Activate 1 \"Darkmagia Vodoo Business\" from your Deck or PAST in your Culture Zone, or, if it is already there, activate 1 \"Selene Owned Vodoo Business\" Culture from your Deck or PAST over it instead. You can only activate 1 card with this name per turn.",
+        "BC": "Activate 1 \"Darkmagia Vodoo Business\" from your Deck or PAST in your Culture Zone, or, if it is already there, activate 1 \"Selene Owned Vodoo Business\" Culture from your Deck or PAST over it instead. Then each Autonomous ARISA you control gains 200 Aura Accumulation. You can only activate 1 card with this name per turn.",
+        "CMC": "Activate 1 \"Darkmagia Vodoo Business\" from your Deck or PAST in your Culture Zone, or, if it is already there, activate 1 \"Selene Owned Vodoo Business\" Culture from your Deck or PAST over it instead. Then each Autonomous ARISA you control gains 200 Aura Accumulation. You can only activate 1 card with this name per turn."
+      },
+      "lore": "At a forge lit by blue halo-fire, Gizmo turns a rune ring in his hands while Selene takes notes. Her first Vodoo Business was a trick; his blue halo makes it a craft.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/gizmo-teach-selene-how-to-make-blue-halo-the-foundation-to-vodoo-business-completion/"
+    },
+    {
+      "id": "gizmo-brother-of-aisya-the-unfaithful-husband-of-selene-of-darkmagia",
+      "name": "Gizmo of Darkmagia, Aisya's Brother, Selene's Husband",
+      "category": "entity",
+      "kind": "normal",
+      "faction": "darkmagia",
+      "level": 3,
+      "atk": 750,
+      "def": 750,
+      "maxCircle": "CMC",
+      "effect": "If an Autonomous ARISA you control gains Aura Accumulation: You can Special ARISE this card from your hand. If this card is Normal or Special ARISE: You can add 1 \"Gizmo Teaches Selene the Darkmagia Blue Halo\" from your Deck to your hand. If this card is sent to the PAST: 1 Autonomous ARISA you control gains 400 Aura Accumulation, then it executes 1 of its logged effects at random. You can only use each effect of this card name once per turn.",
+      "profiles": {
+        "CC": "If an Autonomous ARISA you control gains Aura Accumulation: You can Special ARISE this card from your hand. You can only use each effect of this card name once per turn.",
+        "BC": "If an Autonomous ARISA you control gains Aura Accumulation: You can Special ARISE this card from your hand. If this card is Normal or Special ARISE: You can add 1 \"Gizmo Teaches Selene the Darkmagia Blue Halo\" from your Deck to your hand. You can only use each effect of this card name once per turn.",
+        "CMC": "If an Autonomous ARISA you control gains Aura Accumulation: You can Special ARISE this card from your hand. If this card is Normal or Special ARISE: You can add 1 \"Gizmo Teaches Selene the Darkmagia Blue Halo\" from your Deck to your hand. If this card is sent to the PAST: 1 Autonomous ARISA you control gains 400 Aura Accumulation, then it executes 1 of its logged effects at random. You can only use each effect of this card name once per turn."
+      },
+      "lore": "Aisya the Unfaithful's brother wears a crown of lightning and a purple rune ring. He taught Selene the blue halo, then married her.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/gizmo-brother-of-aisya-the-unfaithful-husband-of-selene-of-darkmagia/"
+    },
+    {
+      "id": "selene-gizmo-darkmagia-oligarch-love-story",
+      "name": "Selene and Gizmo, Darkmagia Oligarch Love Story",
+      "category": "caster",
+      "kind": "continuous",
+      "faction": "darkmagia",
+      "level": 0,
+      "atk": 0,
+      "def": 0,
+      "maxCircle": "BC",
+      "effect": "Once per turn (Quick Effect): You can have each Autonomous ARISA you control execute 1 of its logged effects at random. Once per turn, when an Autonomous ARISA you control executes a logged effect: You can draw 1 card.",
+      "profiles": {
+        "CC": "Once per turn (Quick Effect): You can have each Autonomous ARISA you control execute 1 of its logged effects at random.",
+        "BC": "Once per turn (Quick Effect): You can have each Autonomous ARISA you control execute 1 of its logged effects at random. Once per turn, when an Autonomous ARISA you control executes a logged effect: You can draw 1 card.",
+        "CMC": "Once per turn (Quick Effect): You can have each Autonomous ARISA you control execute 1 of its logged effects at random. Once per turn, when an Autonomous ARISA you control executes a logged effect: You can draw 1 card."
+      },
+      "lore": "Two young oligarchs in a ballroom of gold light: the trickster with the blue fur collar and the craftsman she could not out-think.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/selene-gizmo-darkmagia-oligarch-love-story/"
+    },
+    {
+      "id": "kael-of-darkmagia-the-second-best-halocraft-jealous-of-selene",
+      "name": "Kael of Darkmagia, Second-Best Halo, Envies Selene",
+      "category": "entity",
+      "kind": "normal",
+      "faction": "darkmagia",
+      "level": 4,
+      "atk": 1400,
+      "def": 1500,
+      "maxCircle": "BC",
+      "effect": "If an Autonomous ARISA you control executes a logged effect: You can Special ARISE this card from your hand. (Quick Effect): You can remove 100 Aura Accumulation from an Autonomous ARISA you control; it executes 1 of its logged effects at random. You can only use each effect of this card name once per turn. This card can make a second attack during each Battle Phase.",
+      "profiles": {
+        "CC": "If an Autonomous ARISA you control executes a logged effect: You can Special ARISE this card from your hand. You can only use each effect of this card name once per turn. This card can make a second attack during each Battle Phase.",
+        "BC": "If an Autonomous ARISA you control executes a logged effect: You can Special ARISE this card from your hand. (Quick Effect): You can remove 100 Aura Accumulation from an Autonomous ARISA you control; it executes 1 of its logged effects at random. You can only use each effect of this card name once per turn. This card can make a second attack during each Battle Phase.",
+        "CMC": "If an Autonomous ARISA you control executes a logged effect: You can Special ARISE this card from your hand. (Quick Effect): You can remove 100 Aura Accumulation from an Autonomous ARISA you control; it executes 1 of its logged effects at random. You can only use each effect of this card name once per turn. This card can make a second attack during each Battle Phase."
+      },
+      "lore": "From a judge's tower above the neon city, Kael studies a halo she can copy but never equal. Second best is a sentence she means to overturn.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/kael-of-darkmagia-the-second-best-halocraft-jealous-of-selene/"
+    },
+    {
+      "id": "leon-selene-darkmagia-family-photo",
+      "name": "Leon Selene, Darkmagia Family Photo",
+      "category": "caster",
+      "kind": "normal",
+      "faction": "darkmagia",
+      "level": 0,
+      "atk": 0,
+      "def": 0,
+      "maxCircle": "CC",
+      "effect": "Special ARISE 1 Autonomous ARISA from your PAST in Defense Position; it regains the Aura Accumulation and logged effects it had when it left the field. You can only activate 1 card with this name per turn.",
+      "profiles": {
+        "CC": "Special ARISE 1 Autonomous ARISA from your PAST in Defense Position; it regains the Aura Accumulation and logged effects it had when it left the field. You can only activate 1 card with this name per turn.",
+        "BC": "Special ARISE 1 Autonomous ARISA from your PAST in Defense Position; it regains the Aura Accumulation and logged effects it had when it left the field. You can only activate 1 card with this name per turn.",
+        "CMC": "Special ARISE 1 Autonomous ARISA from your PAST in Defense Position; it regains the Aura Accumulation and logged effects it had when it left the field. You can only activate 1 card with this name per turn."
+      },
+      "lore": "Grey-bearded Gizmo, smiling Selene and little Leon in purple, posed beneath a cathedral window. The halos in the photo are the ones Leon will rebuild.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/leon-selene-darkmagia-family-photo/"
+    },
+    {
+      "id": "jax-transformation-due-to-sentinel-of-mistake-injected-serum",
+      "name": "Jax of Darkmagia, Serum of the Sentinel of Mistake",
+      "category": "entity",
+      "kind": "sacrificial",
+      "faction": "darkmagia",
+      "level": 6,
+      "atk": 1750,
+      "def": 1150,
+      "maxCircle": "CC",
+      "effect": "(Quick Effect): You can remove 200 Aura Accumulation from an Autonomous ARISA you control; Special ARISE this card from your hand or PAST. You can only use this effect of this card name once per turn.",
+      "profiles": {
+        "CC": "(Quick Effect): You can remove 200 Aura Accumulation from an Autonomous ARISA you control; Special ARISE this card from your hand or PAST. You can only use this effect of this card name once per turn.",
+        "BC": "(Quick Effect): You can remove 200 Aura Accumulation from an Autonomous ARISA you control; Special ARISE this card from your hand or PAST. You can only use this effect of this card name once per turn.",
+        "CMC": "(Quick Effect): You can remove 200 Aura Accumulation from an Autonomous ARISA you control; Special ARISE this card from your hand or PAST. You can only use this effect of this card name once per turn."
+      },
+      "lore": "Silverheart's stolen blood burns in Jax's veins. Her fox ears catch fire; behind her, Vex and the Sentinel of Mistake watch the serum take.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/jax-transformation-due-to-sentinel-of-mistake-injected-serum/"
+    },
+    {
+      "id": "jax-transformation-burst-flames-and-burn-darkmagia-nation",
+      "name": "Jax Transformation: Darkmagia Burns",
+      "category": "caster",
+      "kind": "normal",
+      "faction": "darkmagia",
+      "level": 0,
+      "atk": 0,
+      "def": 0,
+      "maxCircle": "BC",
+      "effect": "Remove 300 Aura Accumulation from an Autonomous ARISA you control: destroy 1 card your opponent controls. If you control a \"Jax\" entity, you can destroy 1 more card your opponent controls. You can only activate 1 card with this name per turn.",
+      "profiles": {
+        "CC": "Remove 300 Aura Accumulation from an Autonomous ARISA you control: destroy 1 card your opponent controls. You can only activate 1 card with this name per turn.",
+        "BC": "Remove 300 Aura Accumulation from an Autonomous ARISA you control: destroy 1 card your opponent controls. If you control a \"Jax\" entity, you can destroy 1 more card your opponent controls. You can only activate 1 card with this name per turn.",
+        "CMC": "Remove 300 Aura Accumulation from an Autonomous ARISA you control: destroy 1 card your opponent controls. If you control a \"Jax\" entity, you can destroy 1 more card your opponent controls. You can only activate 1 card with this name per turn."
+      },
+      "lore": "The yellow fire: Jax bursts into flame and the streets of Darkmagia burn with her.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/jax-transformation-burst-flames-and-burn-darkmagia-nation/"
+    },
+    {
+      "id": "darkmagia-the-anarchy-project-vex-exposed",
+      "name": "Vex Exposed, Darkmagia: The Anarchy Project",
+      "category": "entity",
+      "kind": "normal",
+      "faction": "darkmagia",
+      "level": 4,
+      "atk": 700,
+      "def": 700,
+      "maxCircle": "BC",
+      "effect": "If an Autonomous ARISA you control logs your opponent's effect: You can Special ARISE this card from your hand. If this card is Normal or Special ARISE: 1 Autonomous ARISA you control gains 200 Aura Accumulation (400 instead if it is \"Darkmagia: The Anarchy Project\"). You can only use each effect of this card name once per turn. This card can make a second attack during each Battle Phase.",
+      "profiles": {
+        "CC": "If an Autonomous ARISA you control logs your opponent's effect: You can Special ARISE this card from your hand. You can only use each effect of this card name once per turn. This card can make a second attack during each Battle Phase.",
+        "BC": "If an Autonomous ARISA you control logs your opponent's effect: You can Special ARISE this card from your hand. If this card is Normal or Special ARISE: 1 Autonomous ARISA you control gains 200 Aura Accumulation (400 instead if it is \"Darkmagia: The Anarchy Project\"). You can only use each effect of this card name once per turn. This card can make a second attack during each Battle Phase.",
+        "CMC": "If an Autonomous ARISA you control logs your opponent's effect: You can Special ARISE this card from your hand. If this card is Normal or Special ARISE: 1 Autonomous ARISA you control gains 200 Aura Accumulation (400 instead if it is \"Darkmagia: The Anarchy Project\"). You can only use each effect of this card name once per turn. This card can make a second attack during each Battle Phase."
+      },
+      "lore": "The purple fire: the Anarchy Project's agent in Darkmagia burns with the same stolen blood, and her treason is out.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/darkmagia-the-anarchy-project-vex-exposed/"
+    },
+    {
+      "id": "selene-preventing-kael-judge-call",
+      "name": "Selene of Darkmagia Prevents Kael's Judge Call",
+      "category": "restrain",
+      "kind": "normal",
+      "faction": "darkmagia",
+      "level": 0,
+      "atk": 0,
+      "def": 0,
+      "maxCircle": "CC",
+      "effect": "When your opponent activates a card or effect that targets a card you control: Remove 300 Aura Accumulation from an Autonomous ARISA you control; negate that activation.",
+      "profiles": {
+        "CC": "When your opponent activates a card or effect that targets a card you control: Remove 300 Aura Accumulation from an Autonomous ARISA you control; negate that activation.",
+        "BC": "When your opponent activates a card or effect that targets a card you control: Remove 300 Aura Accumulation from an Autonomous ARISA you control; negate that activation.",
+        "CMC": "When your opponent activates a card or effect that targets a card you control: Remove 300 Aura Accumulation from an Autonomous ARISA you control; negate that activation."
+      },
+      "lore": "Kael sentences Jax and Vex to death. Selene steps between the court and her friends, and the sentence is not carried out.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/selene-preventing-kael-judge-call/"
+    },
+    {
+      "id": "darkmagia-selene-the-retired-empress-vs-kael-the-new-empress",
+      "name": "Darkmagia Empresses: Selene vs Kael",
+      "category": "restrain",
+      "kind": "normal",
+      "faction": "darkmagia",
+      "level": 0,
+      "atk": 0,
+      "def": 0,
+      "maxCircle": "CC",
+      "effect": "When your opponent activates a card or effect: Target 1 face-up entity your opponent controls whose ATK is less than or equal to the Aura Accumulation of an Autonomous ARISA you control; destroy it, then remove 300 Aura Accumulation from that Autonomous ARISA.",
+      "profiles": {
+        "CC": "When your opponent activates a card or effect: Target 1 face-up entity your opponent controls whose ATK is less than or equal to the Aura Accumulation of an Autonomous ARISA you control; destroy it, then remove 300 Aura Accumulation from that Autonomous ARISA.",
+        "BC": "When your opponent activates a card or effect: Target 1 face-up entity your opponent controls whose ATK is less than or equal to the Aura Accumulation of an Autonomous ARISA you control; destroy it, then remove 300 Aura Accumulation from that Autonomous ARISA.",
+        "CMC": "When your opponent activates a card or effect: Target 1 face-up entity your opponent controls whose ATK is less than or equal to the Aura Accumulation of an Autonomous ARISA you control; destroy it, then remove 300 Aura Accumulation from that Autonomous ARISA."
+      },
+      "lore": "The fires came back, again and again, until the two empresses fought. Selene lost.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/darkmagia-selene-the-retired-empress-vs-kael-the-new-empress/"
+    },
+    {
+      "id": "selene-of-darkmagia-flee-to-floranette",
+      "name": "Selene of Darkmagia Flees to Floranette",
+      "category": "restrain",
+      "kind": "normal",
+      "faction": "darkmagia",
+      "level": 0,
+      "atk": 0,
+      "def": 0,
+      "maxCircle": "CC",
+      "effect": "Target 1 Autonomous ARISA you control: it cannot be destroyed by card effects this turn, then it gains 200 Aura Accumulation.",
+      "profiles": {
+        "CC": "Target 1 Autonomous ARISA you control: it cannot be destroyed by card effects this turn, then it gains 200 Aura Accumulation.",
+        "BC": "Target 1 Autonomous ARISA you control: it cannot be destroyed by card effects this turn, then it gains 200 Aura Accumulation.",
+        "CMC": "Target 1 Autonomous ARISA you control: it cannot be destroyed by card effects this turn, then it gains 200 Aura Accumulation."
+      },
+      "lore": "Exiled, the retired empress walks into the Floranette woods with Jax and Vex at her side, torn and bruised and still smiling.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/selene-of-darkmagia-flee-to-floranette/"
+    },
+    {
+      "id": "selene-vex-jax-the-darkmagia-young-triple-trouble",
+      "name": "Selene Vex Jax: The Darkmagia Young Triple Trouble",
+      "category": "caster",
+      "kind": "normal",
+      "faction": "darkmagia",
+      "level": 0,
+      "atk": 0,
+      "def": 0,
+      "maxCircle": "CC",
+      "effect": "Execute up to 3 logged effects at random from among Autonomous ARISA entities you control, then purge them. You can only activate 1 card with this name per turn.",
+      "profiles": {
+        "CC": "Execute up to 3 logged effects at random from among Autonomous ARISA entities you control, then purge them. You can only activate 1 card with this name per turn.",
+        "BC": "Execute up to 3 logged effects at random from among Autonomous ARISA entities you control, then purge them. You can only activate 1 card with this name per turn.",
+        "CMC": "Execute up to 3 logged effects at random from among Autonomous ARISA entities you control, then purge them. You can only activate 1 card with this name per turn."
+      },
+      "lore": "Three young oligarchs run laughing through the market with an angry merchant on their heels.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/selene-vex-jax-the-darkmagia-young-triple-trouble/"
+    },
+    {
+      "id": "selene-vex-the-darkmagia-scams-people-using-the-first-iteration-of-vodoo-business",
+      "name": "Selene and Vex of Darkmagia Run the First Vodoo Scam",
+      "category": "caster",
+      "kind": "normal",
+      "faction": "darkmagia",
+      "level": 0,
+      "atk": 0,
+      "def": 0,
+      "maxCircle": "CC",
+      "effect": "Remove up to 4 logged effects from Autonomous ARISA entities you control, in pairs; draw 1 card for each pair removed. You can only activate 1 card with this name per turn.",
+      "profiles": {
+        "CC": "Remove up to 4 logged effects from Autonomous ARISA entities you control, in pairs; draw 1 card for each pair removed. You can only activate 1 card with this name per turn.",
+        "BC": "Remove up to 4 logged effects from Autonomous ARISA entities you control, in pairs; draw 1 card for each pair removed. You can only activate 1 card with this name per turn.",
+        "CMC": "Remove up to 4 logged effects from Autonomous ARISA entities you control, in pairs; draw 1 card for each pair removed. You can only activate 1 card with this name per turn."
+      },
+      "lore": "Glowing equations, flushed customers, and two girls selling halos that do not work yet: the first Vodoo Business.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/selene-vex-the-darkmagia-scams-people-using-the-first-iteration-of-vodoo-business/"
+    }
+  ]
+}

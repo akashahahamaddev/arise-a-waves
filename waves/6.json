@@ -1,0 +1,235 @@
+{
+  "id": "6",
+  "title": "Syndica: Inside Mob Justice",
+  "released": "2026-12-11",
+  "cards": [
+    {
+      "id": "rais-the-second-syndica-mob-justice-boss",
+      "name": "Rais the Second, Syndica Mob Justice Boss",
+      "category": "entity",
+      "kind": "arisaErosion",
+      "faction": "syndica",
+      "level": 8,
+      "atk": 1150,
+      "def": 1102,
+      "maxCircle": "CMC",
+      "effect": "EROSION ARISA Cost: 3 Syndica cards from your hand or field to the PAST. You can only summon \"Rais the Second, Syndica Mob Justice Boss\" once per turn. While you control 2 or more face-up Mob Justice entities, this card gains 200 ATK. If this card is ARISA: Gain 600 Memories, then Special ARISE 1 non-ARISA Syndica entity at random from your PAST and/or face-up banishment, except Mob Justice entities (you can only use this Special ARISE effect of a \"Mob Justice\" card once per turn), then, if you control 2 or more face-up Mob Justice entities, you can destroy 1 face-up entity your opponent controls. If this card is sent to the PAST or banished from the field: You can send Syndica cards from your hand or field to the PAST equal to the incoming card’s printed cost; immediately after this effect resolves, ARISA 1 other Mob Justice entity from your Extra Deck, PAST, or face-up banishment, except this card. Its ARISA type is unchanged. You can only use each effect of \"Rais the Second, Syndica Mob Justice Boss\" once per turn.",
+      "profiles": {
+        "CC": "EROSION ARISA Cost: 3 Syndica cards from your hand or field to the PAST. You can only summon \"Rais the Second, Syndica Mob Justice Boss\" once per turn. While you control 2 or more face-up Mob Justice entities, this card gains 200 ATK. If this card is ARISA: Gain 600 Memories, then Special ARISE 1 non-ARISA Syndica entity at random from your PAST and/or face-up banishment, except Mob Justice entities (you can only use this Special ARISE effect of a \"Mob Justice\" card once per turn), then, if you control 2 or more face-up Mob Justice entities, you can destroy 1 face-up entity your opponent controls. Its ARISA type is unchanged. You can only use each effect of \"Rais the Second, Syndica Mob Justice Boss\" once per turn.",
+        "BC": "EROSION ARISA Cost: 3 Syndica cards from your hand or field to the PAST. You can only summon \"Rais the Second, Syndica Mob Justice Boss\" once per turn. While you control 2 or more face-up Mob Justice entities, this card gains 200 ATK. If this card is ARISA: Gain 600 Memories, then Special ARISE 1 non-ARISA Syndica entity at random from your PAST and/or face-up banishment, except Mob Justice entities (you can only use this Special ARISE effect of a \"Mob Justice\" card once per turn), then, if you control 2 or more face-up Mob Justice entities, you can destroy 1 face-up entity your opponent controls. If this card is sent to the PAST or banished from the field: You can send Syndica cards from your hand or field to the PAST equal to the incoming card’s printed cost; immediately after this effect resolves, ARISA 1 other Mob Justice entity from your Extra Deck, PAST, or face-up banishment, except this card. Its ARISA type is unchanged. You can only use each effect of \"Rais the Second, Syndica Mob Justice Boss\" once per turn.",
+        "CMC": "EROSION ARISA Cost: 3 Syndica cards from your hand or field to the PAST. You can only summon \"Rais the Second, Syndica Mob Justice Boss\" once per turn. While you control 2 or more face-up Mob Justice entities, this card gains 200 ATK. If this card is ARISA: Gain 600 Memories, then Special ARISE 1 non-ARISA Syndica entity at random from your PAST and/or face-up banishment, except Mob Justice entities (you can only use this Special ARISE effect of a \"Mob Justice\" card once per turn), then, if you control 2 or more face-up Mob Justice entities, you can destroy 1 face-up entity your opponent controls. If this card is sent to the PAST or banished from the field: You can send Syndica cards from your hand or field to the PAST equal to the incoming card’s printed cost; immediately after this effect resolves, ARISA 1 other Mob Justice entity from your Extra Deck, PAST, or face-up banishment, except this card. Its ARISA type is unchanged. You can only use each effect of \"Rais the Second, Syndica Mob Justice Boss\" once per turn."
+      },
+      "lore": "In the boardroom, his word is contract; on the asphalt, his judgment is absolute. Rais II rebuilt Syndica from an anarchic brawl into an orderly empire where every favor carries compound interest.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/rais-the-second-syndica-mob-justice-boss/"
+    },
+    {
+      "id": "syndica-mob-justice-boss-one-sided-forever-crush",
+      "name": "Syndica Mob Justice: One-Sided Forever Crush",
+      "category": "entity",
+      "kind": "arisaPossessed",
+      "faction": "syndica",
+      "level": 4,
+      "atk": 850,
+      "def": 881,
+      "maxCircle": "CMC",
+      "effect": "POSSESSED ARISA Cost: 2 Syndica cards from your hand or field to the PAST.\nIts ARISA type is unchanged.\nWhile you control 2 or more \"Mob Justice\" entities, this card gains 200 ATK\nWhile you control 1 or more \"Awansari\" entity, this card gains 600 ATK",
+      "profiles": {
+        "CC": "POSSESSED ARISA Cost: 2 Syndica cards from your hand or field to the PAST.\nIts ARISA type is unchanged.\nWhile you control 2 or more \"Mob Justice\" entities, this card gains 200 ATK\nWhile you control 1 or more \"Awansari\" entity, this card gains 600 ATK",
+        "BC": "POSSESSED ARISA Cost: 2 Syndica cards from your hand or field to the PAST.\nIts ARISA type is unchanged.\nWhile you control 2 or more \"Mob Justice\" entities, this card gains 200 ATK\nWhile you control 1 or more \"Awansari\" entity, this card gains 600 ATK",
+        "CMC": "POSSESSED ARISA Cost: 2 Syndica cards from your hand or field to the PAST.\nIts ARISA type is unchanged.\nWhile you control 2 or more \"Mob Justice\" entities, this card gains 200 ATK\nWhile you control 1 or more \"Awansari\" entity, this card gains 600 ATK"
+      },
+      "lore": "He conquered every syndicate from the harbor to the high district, yet kept an untouchable sanctuary in his heart. Some stars guide your journey; others are simply meant to be watched from afar.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/syndica-mob-justice-boss-one-sided-forever-crush/"
+    },
+    {
+      "id": "syndica-mob-justice-boss-trendy-halo",
+      "name": "Syndica Mob Justice: Trendy Halo",
+      "category": "entity",
+      "kind": "arisaPossessed",
+      "faction": "syndica",
+      "level": 4,
+      "atk": 850,
+      "def": 881,
+      "maxCircle": "CMC",
+      "effect": "POSSESSED ARISA Cost: 2 Syndica cards from your hand or field to the PAST.\nIts ARISA type is unchanged.\nIf this card is ARISA (once per turn, by name) → gain 400 Memories, then Special ARISE 1 \"Syndica\" entity (except \"Mob Justice\" cards, face-up, except ARISA) at random from your PAST or banished cards (you can only use this Special ARISE effect of a \"Mob Justice\" card once per turn), then if you control 2 or more \"Mob Justice\" entities, you can add 1 \"Syndica\" card (except ARISA) from your PAST to your hand",
+      "profiles": {
+        "CC": "POSSESSED ARISA Cost: 2 Syndica cards from your hand or field to the PAST.\nIts ARISA type is unchanged.\nIf this card is ARISA (once per turn, by name) → gain 400 Memories, then Special ARISE 1 \"Syndica\" entity (except \"Mob Justice\" cards, face-up, except ARISA) at random from your PAST or banished cards (you can only use this Special ARISE effect of a \"Mob Justice\" card once per turn), then if you control 2 or more \"Mob Justice\" entities, you can add 1 \"Syndica\" card (except ARISA) from your PAST to your hand",
+        "BC": "POSSESSED ARISA Cost: 2 Syndica cards from your hand or field to the PAST.\nIts ARISA type is unchanged.\nIf this card is ARISA (once per turn, by name) → gain 400 Memories, then Special ARISE 1 \"Syndica\" entity (except \"Mob Justice\" cards, face-up, except ARISA) at random from your PAST or banished cards (you can only use this Special ARISE effect of a \"Mob Justice\" card once per turn), then if you control 2 or more \"Mob Justice\" entities, you can add 1 \"Syndica\" card (except ARISA) from your PAST to your hand",
+        "CMC": "POSSESSED ARISA Cost: 2 Syndica cards from your hand or field to the PAST.\nIts ARISA type is unchanged.\nIf this card is ARISA (once per turn, by name) → gain 400 Memories, then Special ARISE 1 \"Syndica\" entity (except \"Mob Justice\" cards, face-up, except ARISA) at random from your PAST or banished cards (you can only use this Special ARISE effect of a \"Mob Justice\" card once per turn), then if you control 2 or more \"Mob Justice\" entities, you can add 1 \"Syndica\" card (except ARISA) from your PAST to your hand"
+      },
+      "lore": "What began as Leon’s desperate underground survival craft had become Syndica’s supreme status symbol. If your halo doesn’t hum with genuine Runisian quartz, you aren’t seated in the inner ring.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/syndica-mob-justice-boss-trendy-halo/"
+    },
+    {
+      "id": "syndica-mob-justice-boss-daughters-the-poor-silverhearts",
+      "name": "Syndica Mob Justice: The Poor Silverhearts",
+      "category": "entity",
+      "kind": "arisaErosion",
+      "faction": "syndica",
+      "level": 5,
+      "atk": 800,
+      "def": 771,
+      "maxCircle": "CMC",
+      "effect": "EROSION ARISA Cost: 2 Syndica cards from your hand or field to the PAST.\nIts ARISA type is unchanged.\nWhile you control 2 or more \"Mob Justice\" entities, this card gains 200 ATK\nIf this card is sent to the PAST from the field, or if this card is banished (once per turn, by name): send cards from your hand or field to the PAST equal to the printed cost of 1 other \"Mob Justice\" card in your Extra Deck, PAST or face-up banishment → ARISA that entity",
+      "profiles": {
+        "CC": "EROSION ARISA Cost: 2 Syndica cards from your hand or field to the PAST.\nIts ARISA type is unchanged.\nWhile you control 2 or more \"Mob Justice\" entities, this card gains 200 ATK",
+        "BC": "EROSION ARISA Cost: 2 Syndica cards from your hand or field to the PAST.\nIts ARISA type is unchanged.\nWhile you control 2 or more \"Mob Justice\" entities, this card gains 200 ATK\nIf this card is sent to the PAST from the field, or if this card is banished (once per turn, by name): send cards from your hand or field to the PAST equal to the printed cost of 1 other \"Mob Justice\" card in your Extra Deck, PAST or face-up banishment → ARISA that entity",
+        "CMC": "EROSION ARISA Cost: 2 Syndica cards from your hand or field to the PAST.\nIts ARISA type is unchanged.\nWhile you control 2 or more \"Mob Justice\" entities, this card gains 200 ATK\nIf this card is sent to the PAST from the field, or if this card is banished (once per turn, by name): send cards from your hand or field to the PAST equal to the printed cost of 1 other \"Mob Justice\" card in your Extra Deck, PAST or face-up banishment → ARISA that entity"
+      },
+      "lore": "The Mob provides safety, but safety has a steep price tag. While the Boss’s lineage walks on imported marble, the Silverhearts sweep the glass from yesterday’s enforcement collections.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/syndica-mob-justice-boss-daughters-the-poor-silverhearts/"
+    },
+    {
+      "id": "syndica-mob-justice-boss-wives-and-daughter-in-law",
+      "name": "Syndica Mob Justice: Wives and Daughter-in-Law",
+      "category": "entity",
+      "kind": "arisaPossessed",
+      "faction": "syndica",
+      "level": 6,
+      "atk": 1000,
+      "def": 992,
+      "maxCircle": "CMC",
+      "effect": "POSSESSED ARISA Cost: 2 Syndica cards from your hand or field to the PAST.\nIts ARISA type is unchanged.\nWhile you control 2 or more \"Mob Justice\" entities, this card gains 200 ATK\nIf this card is sent to the PAST from the field, or if this card is banished (once per turn, by name): send cards from your hand or field to the PAST equal to the printed cost of 1 other \"Mob Justice\" card in your Extra Deck, PAST or face-up banishment → ARISA that entity",
+      "profiles": {
+        "CC": "POSSESSED ARISA Cost: 2 Syndica cards from your hand or field to the PAST.\nIts ARISA type is unchanged.\nWhile you control 2 or more \"Mob Justice\" entities, this card gains 200 ATK",
+        "BC": "POSSESSED ARISA Cost: 2 Syndica cards from your hand or field to the PAST.\nIts ARISA type is unchanged.\nWhile you control 2 or more \"Mob Justice\" entities, this card gains 200 ATK",
+        "CMC": "POSSESSED ARISA Cost: 2 Syndica cards from your hand or field to the PAST.\nIts ARISA type is unchanged.\nWhile you control 2 or more \"Mob Justice\" entities, this card gains 200 ATK\nIf this card is sent to the PAST from the field, or if this card is banished (once per turn, by name): send cards from your hand or field to the PAST equal to the printed cost of 1 other \"Mob Justice\" card in your Extra Deck, PAST or face-up banishment → ARISA that entity"
+      },
+      "lore": "Rais II commands the muscle, but the women balance the ledgers and seal the treaties. Mich’s wife never needed a halo to wield power—just a ledger, a fountain pen, and unwavering resolve.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/syndica-mob-justice-boss-wives-and-daughter-in-law/"
+    },
+    {
+      "id": "syndica-mob-justice-boss-spoiled-daughters-and-grandchild",
+      "name": "Syndica Mob Justice: Spoiled Daughters and Grandchild",
+      "category": "entity",
+      "kind": "arisaErosion",
+      "faction": "syndica",
+      "level": 6,
+      "atk": 992,
+      "def": 881,
+      "maxCircle": "CMC",
+      "effect": "EROSION ARISA Cost: 2 Syndica cards from your hand or field to the PAST.\nIts ARISA type is unchanged.\nWhile you control 2 or more \"Mob Justice\" entities, this card gains 200 ATK\nIf this card is ARISA (once per turn, by name) → gain 400 Memories, then Special ARISE 1 \"Syndica\" entity (except \"Mob Justice\" cards, face-up, except ARISA) at random from your PAST or banished cards (you can only use this Special ARISE effect of a \"Mob Justice\" card once per turn), then if you control 2 or more \"Mob Justice\" entities, you can Special ARISE 1 \"Syndica\" entity (Level 4 or lower) from your PAST in Defense Position",
+      "profiles": {
+        "CC": "EROSION ARISA Cost: 2 Syndica cards from your hand or field to the PAST.\nIts ARISA type is unchanged.\nWhile you control 2 or more \"Mob Justice\" entities, this card gains 200 ATK\nIf this card is ARISA (once per turn, by name) → gain 400 Memories, then Special ARISE 1 \"Syndica\" entity (except \"Mob Justice\" cards, face-up, except ARISA) at random from your PAST or banished cards (you can only use this Special ARISE effect of a \"Mob Justice\" card once per turn), then if you control 2 or more \"Mob Justice\" entities, you can Special ARISE 1 \"Syndica\" entity (Level 4 or lower) from your PAST in Defense Position",
+        "BC": "EROSION ARISA Cost: 2 Syndica cards from your hand or field to the PAST.\nIts ARISA type is unchanged.\nWhile you control 2 or more \"Mob Justice\" entities, this card gains 200 ATK\nIf this card is ARISA (once per turn, by name) → gain 400 Memories, then Special ARISE 1 \"Syndica\" entity (except \"Mob Justice\" cards, face-up, except ARISA) at random from your PAST or banished cards (you can only use this Special ARISE effect of a \"Mob Justice\" card once per turn), then if you control 2 or more \"Mob Justice\" entities, you can Special ARISE 1 \"Syndica\" entity (Level 4 or lower) from your PAST in Defense Position",
+        "CMC": "EROSION ARISA Cost: 2 Syndica cards from your hand or field to the PAST.\nIts ARISA type is unchanged.\nWhile you control 2 or more \"Mob Justice\" entities, this card gains 200 ATK\nIf this card is ARISA (once per turn, by name) → gain 400 Memories, then Special ARISE 1 \"Syndica\" entity (except \"Mob Justice\" cards, face-up, except ARISA) at random from your PAST or banished cards (you can only use this Special ARISE effect of a \"Mob Justice\" card once per turn), then if you control 2 or more \"Mob Justice\" entities, you can Special ARISE 1 \"Syndica\" entity (Level 4 or lower) from your PAST in Defense Position"
+      },
+      "lore": "Rival syndicate leaders trembled before his gavel. But when his daughters pout and little Tristana tugs at his velvet lapels with puppy-dog eyes, the most feared godfather in Arise signs the cheque every single time.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/syndica-mob-justice-boss-spoiled-daughters-and-grandchild/"
+    },
+    {
+      "id": "teen-malphas-of-berserker-cult",
+      "name": "Teen Malphas of Berserker Cult",
+      "category": "entity",
+      "kind": "sacrificial",
+      "faction": "floranette",
+      "level": 5,
+      "atk": 777,
+      "def": 120,
+      "maxCircle": "BC",
+      "effect": "When a card battles (once per turn) → Special ARISE this card, then add 1 \"Berserker Cult\" Caster from your Deck to your hand\nWhen this card battles (once per turn) → send 1 random \"Berserker Cult\" Caster you control to the PAST, then 1 random entity you control gains 300 ATK",
+      "profiles": {
+        "CC": "When a card battles (once per turn) → Special ARISE this card, then add 1 \"Berserker Cult\" Caster from your Deck to your hand",
+        "BC": "When a card battles (once per turn) → Special ARISE this card, then add 1 \"Berserker Cult\" Caster from your Deck to your hand\nWhen this card battles (once per turn) → send 1 random \"Berserker Cult\" Caster you control to the PAST, then 1 random entity you control gains 300 ATK",
+        "CMC": "When a card battles (once per turn) → Special ARISE this card, then add 1 \"Berserker Cult\" Caster from your Deck to your hand\nWhen this card battles (once per turn) → send 1 random \"Berserker Cult\" Caster you control to the PAST, then 1 random entity you control gains 300 ATK"
+      },
+      "lore": "As Asmiya popularity keeps on going up, Malphas refuse to lose to her best friend in gathering more follower (fans)",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/teen-malphas-of-berserker-cult/"
+    },
+    {
+      "id": "malphas-of-berserker-cult-first-white-flame",
+      "name": "Malphas of Berserker Cult FIrst White Flame",
+      "category": "entity",
+      "kind": "normal",
+      "faction": "floranette",
+      "level": 4,
+      "atk": 1296,
+      "def": 234,
+      "maxCircle": "BC",
+      "effect": "When a card battles (once per turn) → Special ARISE this card\nQuick Effect, as Chain Link 3 or higher (once per turn) → send 1 random \"Berserker Cult\" Caster you control to the PAST, then send 1 random entity your opponent controls to the PAST",
+      "profiles": {
+        "CC": "When a card battles (once per turn) → Special ARISE this card",
+        "BC": "When a card battles (once per turn) → Special ARISE this card\nQuick Effect, as Chain Link 3 or higher (once per turn) → send 1 random \"Berserker Cult\" Caster you control to the PAST, then send 1 random entity your opponent controls to the PAST",
+        "CMC": "When a card battles (once per turn) → Special ARISE this card\nQuick Effect, as Chain Link 3 or higher (once per turn) → send 1 random \"Berserker Cult\" Caster you control to the PAST, then send 1 random entity your opponent controls to the PAST"
+      },
+      "lore": "She no longer can persist the corruption that converted her energy into pure white. Might as well embrace it.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/malphas-of-berserker-cult-first-white-flame/"
+    },
+    {
+      "id": "malphas-style-berserker-cult-white-stance",
+      "name": "Malphas Style Berserker Cult White Stance",
+      "category": "restrain",
+      "kind": "normal",
+      "faction": "generic",
+      "level": 0,
+      "atk": 0,
+      "def": 0,
+      "maxCircle": "CC",
+      "effect": "Activate, if you control 1 or more \"Berserker Cult\" Restrain (other than this card) → each entity you control gains 100 ATK\nIf this card is negated (once per turn) → Set 1 \"Berserker Cult\" Restrain from your PAST to your field",
+      "profiles": {
+        "CC": "Activate, if you control 1 or more \"Berserker Cult\" Restrain (other than this card) → each entity you control gains 100 ATK\nIf this card is negated (once per turn) → Set 1 \"Berserker Cult\" Restrain from your PAST to your field",
+        "BC": "Activate, if you control 1 or more \"Berserker Cult\" Restrain (other than this card) → each entity you control gains 100 ATK\nIf this card is negated (once per turn) → Set 1 \"Berserker Cult\" Restrain from your PAST to your field",
+        "CMC": "Activate, if you control 1 or more \"Berserker Cult\" Restrain (other than this card) → each entity you control gains 100 ATK\nIf this card is negated (once per turn) → Set 1 \"Berserker Cult\" Restrain from your PAST to your field"
+      },
+      "lore": "Absolute white acceptance. She care no more.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/malphas-style-berserker-cult-white-stance/"
+    },
+    {
+      "id": "berserker-cult-fans",
+      "name": "Berserker Cult Fans",
+      "category": "caster",
+      "kind": "culture",
+      "faction": "generic",
+      "level": 0,
+      "atk": 0,
+      "def": 0,
+      "maxCircle": "BC",
+      "effect": "Activate, as Chain Link 3 or higher (once per turn), if \"Berserker Cult Class Period\" Culture is not on the field → shuffle 1 \"Berserker Cult\" card from your opponent's PAST or banished cards into the Deck, then inflict 300 damage to your opponent\nIf this card is sent to the PAST (once per turn) → each entity you control gains 300 ATK",
+      "profiles": {
+        "CC": "Activate, as Chain Link 3 or higher (once per turn), if \"Berserker Cult Class Period\" Culture is not on the field → shuffle 1 \"Berserker Cult\" card from your opponent's PAST or banished cards into the Deck, then inflict 300 damage to your opponent",
+        "BC": "Activate, as Chain Link 3 or higher (once per turn), if \"Berserker Cult Class Period\" Culture is not on the field → shuffle 1 \"Berserker Cult\" card from your opponent's PAST or banished cards into the Deck, then inflict 300 damage to your opponent\nIf this card is sent to the PAST (once per turn) → each entity you control gains 300 ATK",
+        "CMC": "Activate, as Chain Link 3 or higher (once per turn), if \"Berserker Cult Class Period\" Culture is not on the field → shuffle 1 \"Berserker Cult\" card from your opponent's PAST or banished cards into the Deck, then inflict 300 damage to your opponent\nIf this card is sent to the PAST (once per turn) → each entity you control gains 300 ATK"
+      },
+      "lore": "The fans proving to their oshis that they are worthy of the teachings.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/berserker-cult-fans/"
+    },
+    {
+      "id": "cobalt-equilibrium",
+      "name": "Cobalt Equilibrium",
+      "category": "caster",
+      "kind": "armory",
+      "faction": "generic",
+      "level": 0,
+      "atk": 0,
+      "def": 0,
+      "maxCircle": "CC",
+      "effect": "If it is Chain Link 3 or higher, you can activate this card from your hand\nOn the field and in the PAST, this card is also treated as \"Erosion Caller\"\nIf this card is sent to the PAST (once per turn) → shuffle 2 \"Erosion Caller\" Dark entities at random from your PAST or banished cards into the Deck, and if you do, Set 1 \"Erosion Caller\" Caster or Restrain from your PAST or banished cards to your field",
+      "profiles": {
+        "CC": "If it is Chain Link 3 or higher, you can activate this card from your hand\nOn the field and in the PAST, this card is also treated as \"Erosion Caller\"\nIf this card is sent to the PAST (once per turn) → shuffle 2 \"Erosion Caller\" Dark entities at random from your PAST or banished cards into the Deck, and if you do, Set 1 \"Erosion Caller\" Caster or Restrain from your PAST or banished cards to your field",
+        "BC": "If it is Chain Link 3 or higher, you can activate this card from your hand\nOn the field and in the PAST, this card is also treated as \"Erosion Caller\"\nIf this card is sent to the PAST (once per turn) → shuffle 2 \"Erosion Caller\" Dark entities at random from your PAST or banished cards into the Deck, and if you do, Set 1 \"Erosion Caller\" Caster or Restrain from your PAST or banished cards to your field",
+        "CMC": "If it is Chain Link 3 or higher, you can activate this card from your hand\nOn the field and in the PAST, this card is also treated as \"Erosion Caller\"\nIf this card is sent to the PAST (once per turn) → shuffle 2 \"Erosion Caller\" Dark entities at random from your PAST or banished cards into the Deck, and if you do, Set 1 \"Erosion Caller\" Caster or Restrain from your PAST or banished cards to your field"
+      },
+      "lore": "",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/cobalt-equilibrium/"
+    },
+    {
+      "id": "equivalence-point",
+      "name": "Equivalence Point",
+      "category": "restrain",
+      "kind": "normal",
+      "faction": "generic",
+      "level": 0,
+      "atk": 0,
+      "def": 0,
+      "maxCircle": "CC",
+      "effect": "On the field and in the PAST, this card is also treated as \"Erosion Caller\"\nIf a card is Special ARISEd by your opponent (once per turn) → each player sends the top 2 cards of their Deck to the PAST",
+      "profiles": {
+        "CC": "On the field and in the PAST, this card is also treated as \"Erosion Caller\"\nIf a card is Special ARISEd by your opponent (once per turn) → each player sends the top 2 cards of their Deck to the PAST",
+        "BC": "On the field and in the PAST, this card is also treated as \"Erosion Caller\"\nIf a card is Special ARISEd by your opponent (once per turn) → each player sends the top 2 cards of their Deck to the PAST",
+        "CMC": "On the field and in the PAST, this card is also treated as \"Erosion Caller\"\nIf a card is Special ARISEd by your opponent (once per turn) → each player sends the top 2 cards of their Deck to the PAST"
+      },
+      "lore": "",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/equivalence-point/"
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "id": "11.7",
+  "title": "Tommy Gun Upgrade",
+  "released": "2026-12-11",
+  "cards": [
+    {
+      "id": "gloria-janet-of-the-tommy-gun-star-advance",
+      "name": "Gloria Janet of the Tommy Gun Star Advance",
+      "category": "entity",
+      "kind": "blessedErise",
+      "faction": "floranette",
+      "level": 7,
+      "atk": 1220,
+      "def": 0,
+      "maxCircle": "BC",
+      "effect": "BLESSED ERISE Cost: 1 \"Tommy Gun: Blue Aura of Sakakris\" + 1 \"Gloria Janet\" + 1 \"Blue Aura of Sakakris\".\nMain Phase, as Chain Link 3 or higher (once per chain): pay 1000 Memories, shuffle 2 \"Blue Aura of Sakakris\" cards at random from your field, PAST or banished cards into the Deck → banish 1 entity at random from your opponent's field\nIf this card is sent to the PAST → Special ARISE 1 \"Gloria Janet\" Star Fate ERISE at random from your PAST or banished cards, then gain 1000 Memories",
+      "profiles": {
+        "CC": "BLESSED ERISE Cost: 1 \"Tommy Gun: Blue Aura of Sakakris\" + 1 \"Gloria Janet\" + 1 \"Blue Aura of Sakakris\".\nIf this card is sent to the PAST → Special ARISE 1 \"Gloria Janet\" Star Fate ERISE at random from your PAST or banished cards, then gain 1000 Memories",
+        "BC": "BLESSED ERISE Cost: 1 \"Tommy Gun: Blue Aura of Sakakris\" + 1 \"Gloria Janet\" + 1 \"Blue Aura of Sakakris\".\nMain Phase, as Chain Link 3 or higher (once per chain): pay 1000 Memories, shuffle 2 \"Blue Aura of Sakakris\" cards at random from your field, PAST or banished cards into the Deck → banish 1 entity at random from your opponent's field\nIf this card is sent to the PAST → Special ARISE 1 \"Gloria Janet\" Star Fate ERISE at random from your PAST or banished cards, then gain 1000 Memories",
+        "CMC": "BLESSED ERISE Cost: 1 \"Tommy Gun: Blue Aura of Sakakris\" + 1 \"Gloria Janet\" + 1 \"Blue Aura of Sakakris\".\nMain Phase, as Chain Link 3 or higher (once per chain): pay 1000 Memories, shuffle 2 \"Blue Aura of Sakakris\" cards at random from your field, PAST or banished cards into the Deck → banish 1 entity at random from your opponent's field\nIf this card is sent to the PAST → Special ARISE 1 \"Gloria Janet\" Star Fate ERISE at random from your PAST or banished cards, then gain 1000 Memories"
+      },
+      "lore": "Beneath the neon glare of the lower districts, Gloria Janet refined what the city sought to bury. Bearing the inherited stigma of Merrli’s Blue Blood lineage, her workshop bench became an altar of defiance fusing stolen Sakakris Blue Aura into self-stabilizing halo chambers to command ballistics with surgical calm. In Star Mode, the blue flame dancing above her brow is no longer an echo of ancient sin, but the cold, steady hum of an innovator who measures survival one chambered round at a time.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/gloria-janet-of-the-tommy-gun-star-advance/"
+    },
+    {
+      "id": "haymish-ragoth-of-the-tommy-gun-star-advance",
+      "name": "Haymish Ragoth of the Tommy Gun, Star Advance",
+      "category": "entity",
+      "kind": "blessedErise",
+      "faction": "floranette",
+      "level": 7,
+      "atk": 2100,
+      "def": 0,
+      "maxCircle": "BC",
+      "effect": "BLESSED ERISE Cost: 1 \"Tommy Gun: Red Aura of Sakakris\" + 1 \"Red Aura of Sakakris\" + 1 \"Haymish Ragoth\".\nIf this card is sent to the PAST → Special ARISE 1 \"Haymish Ragoth\" Star Fate ERISE at random from your PAST or banished cards, then gain 1000 Memories\nMain Phase, as Chain Link 3 or higher (once per chain): pay 1000 Memories → shuffle 2 \"Red Aura of Sakakris\" cards at random from your field, PAST or banished cards into the Deck, then remove 6 Corruption Counters from the field",
+      "profiles": {
+        "CC": "BLESSED ERISE Cost: 1 \"Tommy Gun: Red Aura of Sakakris\" + 1 \"Red Aura of Sakakris\" + 1 \"Haymish Ragoth\".\nIf this card is sent to the PAST → Special ARISE 1 \"Haymish Ragoth\" Star Fate ERISE at random from your PAST or banished cards, then gain 1000 Memories",
+        "BC": "BLESSED ERISE Cost: 1 \"Tommy Gun: Red Aura of Sakakris\" + 1 \"Red Aura of Sakakris\" + 1 \"Haymish Ragoth\".\nIf this card is sent to the PAST → Special ARISE 1 \"Haymish Ragoth\" Star Fate ERISE at random from your PAST or banished cards, then gain 1000 Memories\nMain Phase, as Chain Link 3 or higher (once per chain): pay 1000 Memories → shuffle 2 \"Red Aura of Sakakris\" cards at random from your field, PAST or banished cards into the Deck, then remove 6 Corruption Counters from the field",
+        "CMC": "BLESSED ERISE Cost: 1 \"Tommy Gun: Red Aura of Sakakris\" + 1 \"Red Aura of Sakakris\" + 1 \"Haymish Ragoth\".\nIf this card is sent to the PAST → Special ARISE 1 \"Haymish Ragoth\" Star Fate ERISE at random from your PAST or banished cards, then gain 1000 Memories\nMain Phase, as Chain Link 3 or higher (once per chain): pay 1000 Memories → shuffle 2 \"Red Aura of Sakakris\" cards at random from your field, PAST or banished cards into the Deck, then remove 6 Corruption Counters from the field"
+      },
+      "lore": "Slandered in street whispers as \"Floranette’s snake,\" Haymish leaned into the city’s contempt while quietly financing its fiercest sanctuary. Behind his theatrical squabbles over delivery ledgers and inflated payouts lay an unyielding commitment to the outcast workshop. Channeling stolen Red Aura into heavy-caliber halo drives, his Star Advance turns every erratic whim into blistering kinetic cover fire proving to any critic in the line of fire that a borrowed name defines neither a man's courage nor his ledger.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/haymish-ragoth-of-the-tommy-gun-star-advance/"
+    },
+    {
+      "id": "hayley-gulotone-of-the-tommy-gun-star-advance",
+      "name": "Hayley Gulotone of the Tommy Gun Star Advance",
+      "category": "entity",
+      "kind": "blessedErise",
+      "faction": "floranette",
+      "level": 7,
+      "atk": 1770,
+      "def": 0,
+      "maxCircle": "BC",
+      "effect": "BLESSED ERISE Cost: 1 \"Tommy Gun: Red Aura of Sakakris\" + 1 \"Red Aura of Sakakris\" + 1 \"Hayley Gulotone\".\nIf this card is sent to the PAST → gain 1000 Memories, then Special ARISE 1 \"Hayley Gulotone\" Star Fate ERISE at random from your PAST or banished cards\nQuick Effect, as Chain Link 3 or higher (once per turn): pay 1000 Memories → shuffle 2 \"Red Aura of Sakakris\" cards at random from your field, PAST or banished cards into the Deck, then draw 2, then negate that activation and banish that card",
+      "profiles": {
+        "CC": "BLESSED ERISE Cost: 1 \"Tommy Gun: Red Aura of Sakakris\" + 1 \"Red Aura of Sakakris\" + 1 \"Hayley Gulotone\".\nIf this card is sent to the PAST → gain 1000 Memories, then Special ARISE 1 \"Hayley Gulotone\" Star Fate ERISE at random from your PAST or banished cards",
+        "BC": "BLESSED ERISE Cost: 1 \"Tommy Gun: Red Aura of Sakakris\" + 1 \"Red Aura of Sakakris\" + 1 \"Hayley Gulotone\".\nIf this card is sent to the PAST → gain 1000 Memories, then Special ARISE 1 \"Hayley Gulotone\" Star Fate ERISE at random from your PAST or banished cards\nQuick Effect, as Chain Link 3 or higher (once per turn): pay 1000 Memories → shuffle 2 \"Red Aura of Sakakris\" cards at random from your field, PAST or banished cards into the Deck, then draw 2, then negate that activation and banish that card",
+        "CMC": "BLESSED ERISE Cost: 1 \"Tommy Gun: Red Aura of Sakakris\" + 1 \"Red Aura of Sakakris\" + 1 \"Hayley Gulotone\".\nIf this card is sent to the PAST → gain 1000 Memories, then Special ARISE 1 \"Hayley Gulotone\" Star Fate ERISE at random from your PAST or banished cards\nQuick Effect, as Chain Link 3 or higher (once per turn): pay 1000 Memories → shuffle 2 \"Red Aura of Sakakris\" cards at random from your field, PAST or banished cards into the Deck, then draw 2, then negate that activation and banish that card"
+      },
+      "lore": "Where others saw ideological rebellion, Hayley saw crates, manifests, and the blunt reality of hungry mouths. As Tommy Gun’s supplier, she shielded the organization’s illicit pipeline from corporate syndicates and municipal patrols alike, measuring every shipment by the exact weight of blood it prevented. Infused with vibrant Sakakris Red Aura, her Star Advance converts supply crates into tactical barricades and suppression batteries, ensuring that every family gathered under the workshop roof lives to see another dawn.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/hayley-gulotone-of-the-tommy-gun-star-advance/"
+    },
+    {
+      "id": "gulotone-the-first-havnis-of-the-tommy-gun-star-advance",
+      "name": "Gulotone the First Havnis, Tommy Gun Floranette Star",
+      "category": "entity",
+      "kind": "blessedErise",
+      "faction": "floranette",
+      "level": 7,
+      "atk": 1999,
+      "def": 0,
+      "maxCircle": "CMC",
+      "effect": "BLESSED ERISE Cost: 1 \"Gulotone the First Havnis\" + 1 \"Tommy Gun: Red Aura of Sakakris\" + 1 \"Tommy Gun: Blue Aura of Sakakris\".\nIf this card is sent to the PAST → gain 1000 Memories, then Special ARISE 1 \"Gulotone the First Havnis\" Star Fate ERISE from your PAST or banished cards\nQuick Effect, as Chain Link 3 or higher (once per chain) → shuffle 1 \"Red Aura of Sakakris\" card at random from your field, PAST or banished cards into the Deck, then Set 1 \"Floranette\" Culture from your Deck, PAST or banished cards to your field, then pay 1000 Memories\nIf a \"Tommy Gun\" entity you control is sent to the PAST, as Chain Link 3 or higher (once per chain) → shuffle 1 \"Blue Aura of Sakakris\" card at random from your field into the Deck, then pay 1000 Memories, then Special ARISE 1 \"Tommy Gun\" entity from your PAST or banished cards, then equip 1 \"Tommy Gun\" ARMORY from your PAST or banished cards to it",
+      "profiles": {
+        "CC": "BLESSED ERISE Cost: 1 \"Gulotone the First Havnis\" + 1 \"Tommy Gun: Red Aura of Sakakris\" + 1 \"Tommy Gun: Blue Aura of Sakakris\".\nIf this card is sent to the PAST → gain 1000 Memories, then Special ARISE 1 \"Gulotone the First Havnis\" Star Fate ERISE from your PAST or banished cards",
+        "BC": "BLESSED ERISE Cost: 1 \"Gulotone the First Havnis\" + 1 \"Tommy Gun: Red Aura of Sakakris\" + 1 \"Tommy Gun: Blue Aura of Sakakris\".\nIf this card is sent to the PAST → gain 1000 Memories, then Special ARISE 1 \"Gulotone the First Havnis\" Star Fate ERISE from your PAST or banished cards\nQuick Effect, as Chain Link 3 or higher (once per chain) → shuffle 1 \"Red Aura of Sakakris\" card at random from your field, PAST or banished cards into the Deck, then Set 1 \"Floranette\" Culture from your Deck, PAST or banished cards to your field, then pay 1000 Memories",
+        "CMC": "BLESSED ERISE Cost: 1 \"Gulotone the First Havnis\" + 1 \"Tommy Gun: Red Aura of Sakakris\" + 1 \"Tommy Gun: Blue Aura of Sakakris\".\nIf this card is sent to the PAST → gain 1000 Memories, then Special ARISE 1 \"Gulotone the First Havnis\" Star Fate ERISE from your PAST or banished cards\nQuick Effect, as Chain Link 3 or higher (once per chain) → shuffle 1 \"Red Aura of Sakakris\" card at random from your field, PAST or banished cards into the Deck, then Set 1 \"Floranette\" Culture from your Deck, PAST or banished cards to your field, then pay 1000 Memories\nIf a \"Tommy Gun\" entity you control is sent to the PAST, as Chain Link 3 or higher (once per chain) → shuffle 1 \"Blue Aura of Sakakris\" card at random from your field into the Deck, then pay 1000 Memories, then Special ARISE 1 \"Tommy Gun\" entity from your PAST or banished cards, then equip 1 \"Tommy Gun\" ARMORY from your PAST or banished cards to it"
+      },
+      "lore": "Cursed by strangers with the collective sins of King Gulotone, Empress Merrli, and Havnis, the workshop’s operator refused to let the past dictate his people's sanctuary. Guided by the Silverheart children and black-market craft, he fused both Red and Blue Sakakris auras into a dual-cylinder halo core that bends recoil and atmospheric ether to his will. Standing tall against the asphalt empire, Gulotone the First commands the firing line with the simple conviction that bloodline is mere trivia survival and family are absolute.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/gulotone-the-first-havnis-of-the-tommy-gun-star-advance/"
+    },
+    {
+      "id": "tommy-gun",
+      "name": "Tommy Gun the Floranette Symbol",
+      "category": "caster",
+      "kind": "armory",
+      "faction": "floranette",
+      "level": 0,
+      "atk": 0,
+      "def": 0,
+      "maxCircle": "CMC",
+      "effect": "Each \"Floranette\" entity you control gains 50 ATK\nQuick Effect (once per turn) → gain 1000 Memories\nIf a card your opponent controls is banished → gain 50 Memories, then send the top 2 cards of your Deck to the PAST, then equip 1 ARMORY from your PAST to 1 \"Floranette\" entity you control",
+      "profiles": {
+        "CC": "Each \"Floranette\" entity you control gains 50 ATK",
+        "BC": "Each \"Floranette\" entity you control gains 50 ATK\nQuick Effect (once per turn) → gain 1000 Memories",
+        "CMC": "Each \"Floranette\" entity you control gains 50 ATK\nQuick Effect (once per turn) → gain 1000 Memories\nIf a card your opponent controls is banished → gain 50 Memories, then send the top 2 cards of your Deck to the PAST, then equip 1 ARMORY from your PAST to 1 \"Floranette\" entity you control"
+      },
+      "lore": "Etched into cold alloy and tempered by stolen starlight, the crest of Tommy Gun stands as an unbroken promise across the rainy asphalt of Syndica. Kingdoms have turned to cinder and thrones have been smashed into dust, but the living flame of Floranette endures wherever its dispossessed children gather. Bearing this insignia is not an apology for history, but a defiant declaration: no law, syndicate, or council will ever snuff out the fire of those who refuse to hide.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/tommy-gun/"
+    },
+    {
+      "id": "cinder-umbra-the-erosion-caller",
+      "name": "CInder & Umbra The Erosion Caller",
+      "category": "entity",
+      "kind": "starFateErise",
+      "faction": "generic",
+      "level": 5,
+      "atk": 1673,
+      "def": 762,
+      "maxCircle": "CC",
+      "effect": "STAR FATE ERISE Cost: 1 \"Cinder\" + 1 \"Umbra\".\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities\nWhen your opponent activates a card or effect, as Chain Link 2 or higher (once per turn) → shuffle 3 \"Erosion Caller\" Caster or Restrains at random from your hand, PAST or banished cards into the Deck, then ERISE 1 ERISE from your Erise Deck, ignoring its summoning conditions",
+      "profiles": {
+        "CC": "STAR FATE ERISE Cost: 1 \"Cinder\" + 1 \"Umbra\".\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities\nWhen your opponent activates a card or effect, as Chain Link 2 or higher (once per turn) → shuffle 3 \"Erosion Caller\" Caster or Restrains at random from your hand, PAST or banished cards into the Deck, then ERISE 1 ERISE from your Erise Deck, ignoring its summoning conditions",
+        "BC": "STAR FATE ERISE Cost: 1 \"Cinder\" + 1 \"Umbra\".\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities\nWhen your opponent activates a card or effect, as Chain Link 2 or higher (once per turn) → shuffle 3 \"Erosion Caller\" Caster or Restrains at random from your hand, PAST or banished cards into the Deck, then ERISE 1 ERISE from your Erise Deck, ignoring its summoning conditions",
+        "CMC": "STAR FATE ERISE Cost: 1 \"Cinder\" + 1 \"Umbra\".\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities\nWhen your opponent activates a card or effect, as Chain Link 2 or higher (once per turn) → shuffle 3 \"Erosion Caller\" Caster or Restrains at random from your hand, PAST or banished cards into the Deck, then ERISE 1 ERISE from your Erise Deck, ignoring its summoning conditions"
+      },
+      "lore": "An oxidizer is useless without a reducer, and a riot is just noise without an architect. Standing shoulder-to-shoulder amid collapsing archives, Cinder brings the volatile spark while Umbra balances the charge turning every raid into a flawless electrochemical proof.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/cinder-umbra-the-erosion-caller/"
+    },
+    {
+      "id": "umbra-the-erosion-caller-dragon",
+      "name": "Umbra The Erosion Caller Dragon",
+      "category": "entity",
+      "kind": "blessedErise",
+      "faction": "darkmagia",
+      "level": 3,
+      "atk": 1300,
+      "def": 200,
+      "maxCircle": "CC",
+      "effect": "BLESSED ERISE Cost: 1 \"Umbra\".\nIf a card your opponent controls is sent to the PAST by a card effect (once per chain) → send that many cards from the top of your Deck to the PAST, then this card gains 300 Aura Accumulation\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities",
+      "profiles": {
+        "CC": "BLESSED ERISE Cost: 1 \"Umbra\".\nIf a card your opponent controls is sent to the PAST by a card effect (once per chain) → send that many cards from the top of your Deck to the PAST, then this card gains 300 Aura Accumulation\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities",
+        "BC": "BLESSED ERISE Cost: 1 \"Umbra\".\nIf a card your opponent controls is sent to the PAST by a card effect (once per chain) → send that many cards from the top of your Deck to the PAST, then this card gains 300 Aura Accumulation\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities",
+        "CMC": "BLESSED ERISE Cost: 1 \"Umbra\".\nIf a card your opponent controls is sent to the PAST by a card effect (once per chain) → send that many cards from the top of your Deck to the PAST, then this card gains 300 Aura Accumulation\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities"
+      },
+      "lore": "When the chain reaction crosses its tipping point, the diplomat vanishes and the apex dipole awakens. Drawing every stray charge and drop of ambient corruption into her scales, Umbra becomes a living plasma arc capable of reducing reinforced citadels to conductive ash.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/umbra-the-erosion-caller-dragon/"
+    },
+    {
+      "id": "erosion-caller-lightning-catalyst",
+      "name": "Erosion Caller Origin",
+      "category": "caster",
+      "kind": "armory",
+      "faction": "generic",
+      "level": 0,
+      "atk": 0,
+      "def": 0,
+      "maxCircle": "CC",
+      "effect": "If it is Chain Link 3 or higher, you can activate this card from your hand\nIf a card your opponent controls is sent to the PAST from your opponent's Deck by a card effect (once per turn) → each player sends cards from the top of their Deck to the PAST equal to half the cards on the field (rounded down), then ARISA 1 \"Erosion Caller\" ARISA at random from your Extra Deck",
+      "profiles": {
+        "CC": "If it is Chain Link 3 or higher, you can activate this card from your hand\nIf a card your opponent controls is sent to the PAST from your opponent's Deck by a card effect (once per turn) → each player sends cards from the top of their Deck to the PAST equal to half the cards on the field (rounded down), then ARISA 1 \"Erosion Caller\" ARISA at random from your Extra Deck",
+        "BC": "If it is Chain Link 3 or higher, you can activate this card from your hand\nIf a card your opponent controls is sent to the PAST from your opponent's Deck by a card effect (once per turn) → each player sends cards from the top of their Deck to the PAST equal to half the cards on the field (rounded down), then ARISA 1 \"Erosion Caller\" ARISA at random from your Extra Deck",
+        "CMC": "If it is Chain Link 3 or higher, you can activate this card from your hand\nIf a card your opponent controls is sent to the PAST from your opponent's Deck by a card effect (once per turn) → each player sends cards from the top of their Deck to the PAST equal to half the cards on the field (rounded down), then ARISA 1 \"Erosion Caller\" ARISA at random from your Extra Deck"
+      },
+      "lore": "Before the manifesto, before the charred lecture halls, there was only a stolen pair of vials and a question the faculty refused to answer: what happens when two opposing reagents refuse to wait for contact? The first spark didn't just burn down Lab Wing IV, it proved the academy's foundations were flammable.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/erosion-caller-lightning-catalyst/"
+    },
+    {
+      "id": "umbra-the-erosion-caller-investor",
+      "name": "Umbra The Erosion Caller Investor",
+      "category": "entity",
+      "kind": "arisaErosion",
+      "faction": "darkmagia",
+      "level": 1,
+      "atk": 1666,
+      "def": 1666,
+      "maxCircle": "CMC",
+      "effect": "When your opponent declares an attack on Turn 3 or later, you must remove 1 Corruption Counters from your field to Erosion ARISA this card from your Extra Deck. Once per turn for this card.\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities",
+      "profiles": {
+        "CC": "When your opponent declares an attack on Turn 3 or later, you must remove 1 Corruption Counters from your field to Erosion ARISA this card from your Extra Deck. Once per turn for this card.\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities",
+        "BC": "When your opponent declares an attack on Turn 3 or later, you must remove 1 Corruption Counters from your field to Erosion ARISA this card from your Extra Deck. Once per turn for this card.\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities",
+        "CMC": "When your opponent declares an attack on Turn 3 or later, you must remove 1 Corruption Counters from your field to Erosion ARISA this card from your Extra Deck. Once per turn for this card.\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities"
+      },
+      "lore": "Revolutions burn through glassware fast. Stepping out of the shadows in a tailored uniform, Umbra began quietly financing disgruntled scholars and contraband labs treating every ruined institution not as a tragedy, but as a high-yield return on thermodynamic entropy.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/umbra-the-erosion-caller-investor/"
+    },
+    {
+      "id": "cinder-of-erosion-caller-rioter",
+      "name": "CInder of Erosion Caller Rioter",
+      "category": "entity",
+      "kind": "arisaPossessed",
+      "faction": "generic",
+      "level": 10,
+      "atk": 1437,
+      "def": 864,
+      "maxCircle": "CMC",
+      "effect": "If a card your opponent controls is sent to the PAST from your opponent's Deck by a card effect (once per turn) → shuffle 1 \"Erosion Caller\" Caster or Restrain at random from your PAST or banished cards into the Deck, then each player sends that many cards from the top of their Deck to the PAST\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities",
+      "profiles": {
+        "CC": "If a card your opponent controls is sent to the PAST from your opponent's Deck by a card effect (once per turn) → shuffle 1 \"Erosion Caller\" Caster or Restrain at random from your PAST or banished cards into the Deck, then each player sends that many cards from the top of their Deck to the PAST\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities",
+        "BC": "If a card your opponent controls is sent to the PAST from your opponent's Deck by a card effect (once per turn) → shuffle 1 \"Erosion Caller\" Caster or Restrain at random from your PAST or banished cards into the Deck, then each player sends that many cards from the top of their Deck to the PAST\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities",
+        "CMC": "If a card your opponent controls is sent to the PAST from your opponent's Deck by a card effect (once per turn) → shuffle 1 \"Erosion Caller\" Caster or Restrain at random from your PAST or banished cards into the Deck, then each player sends that many cards from the top of their Deck to the PAST\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities"
+      },
+      "lore": "Once a top honors student in physical chemistry, Cinder grew sick of watching rigid tenure boards bury inconvenient data. Armed with volatile permanganate flasks and zero patience for bureaucracy, she turned academic peer-review into an open-air arson campaign.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/cinder-of-erosion-caller-rioter/"
+    },
+    {
+      "id": "garcia-the-erosion-caller-eyes-of-detective",
+      "name": "Garcia The Erosion Caller Eyes of Detective",
+      "category": "entity",
+      "kind": "arisaResonant",
+      "faction": "generic",
+      "level": 2,
+      "atk": 1100,
+      "def": 100,
+      "maxCircle": "CC",
+      "effect": "RESONANT ARISA Cost: 1 \"Cinder\" + 1 Dark entity.\nIf a \"Erosion Caller\" entity you control is sent to the PAST by a card effect (once per chain) → each player sends that many cards from the top of their Deck to the PAST, then add 1 card at random from your PAST or banished cards to your hand, and if you do, this card gains 300 ATK\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities",
+      "profiles": {
+        "CC": "RESONANT ARISA Cost: 1 \"Cinder\" + 1 Dark entity.\nIf a \"Erosion Caller\" entity you control is sent to the PAST by a card effect (once per chain) → each player sends that many cards from the top of their Deck to the PAST, then add 1 card at random from your PAST or banished cards to your hand, and if you do, this card gains 300 ATK\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities",
+        "BC": "RESONANT ARISA Cost: 1 \"Cinder\" + 1 Dark entity.\nIf a \"Erosion Caller\" entity you control is sent to the PAST by a card effect (once per chain) → each player sends that many cards from the top of their Deck to the PAST, then add 1 card at random from your PAST or banished cards to your hand, and if you do, this card gains 300 ATK\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities",
+        "CMC": "RESONANT ARISA Cost: 1 \"Cinder\" + 1 Dark entity.\nIf a \"Erosion Caller\" entity you control is sent to the PAST by a card effect (once per chain) → each player sends that many cards from the top of their Deck to the PAST, then add 1 card at random from your PAST or banished cards to your hand, and if you do, this card gains 300 ATK\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities"
+      },
+      "lore": "Fast forward to the era where Syndica rose as a melting pot of races and buried histories. Though Garcia of Cinder earns her keep as a private investigator for the \"Eyes of Detective,\" the twin-color static dancing behind her smile proves that the Erosion Callers' old formulas never truly went extinct.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/garcia-the-erosion-caller-eyes-of-detective/"
+    }
+  ]
+}

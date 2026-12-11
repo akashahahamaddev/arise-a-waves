@@ -1,0 +1,216 @@
+{
+  "id": "11.8",
+  "title": "The Repented Zephiras",
+  "released": "2026-12-11",
+  "cards": [
+    {
+      "id": "caelum-zephira-the-blessed-decision",
+      "name": "Caelum Zephira the Blessed Decision",
+      "category": "entity",
+      "kind": "blessedErise",
+      "faction": "sunken",
+      "level": 5,
+      "atk": 300,
+      "def": 100,
+      "maxCircle": "CMC",
+      "effect": "BLESSED ERISE Cost: 1 \"Caelum\".\nWhen your opponent declares an attack (up to 3 times per turn): shuffle 1 card at random from your PAST into the Deck → draw 1\nIf a card your opponent controls is sent to the PAST (up to 3 times per turn) → Special ARISE 1 \"Sunken\" entity from your PAST\nIf a card your opponent controls is shuffled into the Deck (once per turn), if during the Battle Phase → shuffle 5 \"Sunken\" cards at random from your field into the Deck, then this card gains 500 ATK and 500 DEF",
+      "profiles": {
+        "CC": "BLESSED ERISE Cost: 1 \"Caelum\".\nWhen your opponent declares an attack (up to 3 times per turn): shuffle 1 card at random from your PAST into the Deck → draw 1",
+        "BC": "BLESSED ERISE Cost: 1 \"Caelum\".\nWhen your opponent declares an attack (up to 3 times per turn): shuffle 1 card at random from your PAST into the Deck → draw 1\nIf a card your opponent controls is shuffled into the Deck (once per turn), if during the Battle Phase → shuffle 5 \"Sunken\" cards at random from your field into the Deck, then this card gains 500 ATK and 500 DEF",
+        "CMC": "BLESSED ERISE Cost: 1 \"Caelum\".\nWhen your opponent declares an attack (up to 3 times per turn): shuffle 1 card at random from your PAST into the Deck → draw 1\nIf a card your opponent controls is sent to the PAST (up to 3 times per turn) → Special ARISE 1 \"Sunken\" entity from your PAST\nIf a card your opponent controls is shuffled into the Deck (once per turn), if during the Battle Phase → shuffle 5 \"Sunken\" cards at random from your field into the Deck, then this card gains 500 ATK and 500 DEF"
+      },
+      "lore": "Embarrassed by the fact that an outsider like Awansari decided to help the monstrous Zephira's descendants while him the very bloodline of Zephiras did nothing to change ",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/caelum-zephira-the-blessed-decision/"
+    },
+    {
+      "id": "chef-kaliph-zephira-in-the-house",
+      "name": "Chef Kaliph Zephira in the house",
+      "category": "caster",
+      "kind": "armory",
+      "faction": "sunken",
+      "level": 0,
+      "atk": 0,
+      "def": 0,
+      "maxCircle": "CMC",
+      "effect": "Activate → ARISA 1 \"Kaliph\" entity from your PAST, banished cards, Extra Deck or Erise Deck, then send 2 entities (other than this card) you control to the PAST\nEach \"Kaliph\" entity you control gains 300 ATK\nIf a card is shuffled into the Deck (up to 3 times per turn) → add 1 \"Sunken\" card from your Deck to your hand, then discard 1 card (other than this card)",
+      "profiles": {
+        "CC": "Activate → ARISA 1 \"Kaliph\" entity from your PAST, banished cards, Extra Deck or Erise Deck, then send 2 entities (other than this card) you control to the PAST",
+        "BC": "Activate → ARISA 1 \"Kaliph\" entity from your PAST, banished cards, Extra Deck or Erise Deck, then send 2 entities (other than this card) you control to the PAST\nEach \"Kaliph\" entity you control gains 300 ATK",
+        "CMC": "Activate → ARISA 1 \"Kaliph\" entity from your PAST, banished cards, Extra Deck or Erise Deck, then send 2 entities (other than this card) you control to the PAST\nEach \"Kaliph\" entity you control gains 300 ATK\nIf a card is shuffled into the Deck (up to 3 times per turn) → add 1 \"Sunken\" card from your Deck to your hand, then discard 1 card (other than this card)"
+      },
+      "lore": "An important meeting is happening, not that matters to Kaliph. But as a chef, no matter how serious the details are, his job is to ensure that he serve nothing but the best a chef could serve.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/chef-kaliph-zephira-in-the-house/"
+    },
+    {
+      "id": "kaliph-and-juggerna-zephira-buying-groceries-in-floranette-market",
+      "name": "Kaliph and Juggerna Zephira at Floranette Market",
+      "category": "entity",
+      "kind": "sacrificial",
+      "faction": "floranette",
+      "level": 7,
+      "atk": 1300,
+      "def": 1200,
+      "maxCircle": "BC",
+      "effect": "If this card is sent to the PAST → shuffle 4 entities at random from either player's field into the Deck, then place 4 Corruption Counters on 1 random entity you control\nAfter this card battles → shuffle 1 \"Sunken\" entity (Level 4 or lower, other than this card) at random from your entity zones, PAST or banished cards into the Deck, then shuffle 1 \"Kaliph\" sacrificial entity at random from your field into the Deck, then ARISA 1 \"Zephira\" entity from your Extra Deck",
+      "profiles": {
+        "CC": "If this card is sent to the PAST → shuffle 4 entities at random from either player's field into the Deck, then place 4 Corruption Counters on 1 random entity you control",
+        "BC": "If this card is sent to the PAST → shuffle 4 entities at random from either player's field into the Deck, then place 4 Corruption Counters on 1 random entity you control\nAfter this card battles → shuffle 1 \"Sunken\" entity (Level 4 or lower, other than this card) at random from your entity zones, PAST or banished cards into the Deck, then shuffle 1 \"Kaliph\" sacrificial entity at random from your field into the Deck, then ARISA 1 \"Zephira\" entity from your Extra Deck",
+        "CMC": "If this card is sent to the PAST → shuffle 4 entities at random from either player's field into the Deck, then place 4 Corruption Counters on 1 random entity you control\nAfter this card battles → shuffle 1 \"Sunken\" entity (Level 4 or lower, other than this card) at random from your entity zones, PAST or banished cards into the Deck, then shuffle 1 \"Kaliph\" sacrificial entity at random from your field into the Deck, then ARISA 1 \"Zephira\" entity from your Extra Deck"
+      },
+      "lore": "\"Believe me Juggerna, this market sells the best vegetables. I do not know why but it will always have this roasted flavor in it\" - Kaplih",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/kaliph-and-juggerna-zephira-buying-groceries-in-floranette-market/"
+    },
+    {
+      "id": "kaliph-zephira-the-star-blessed-repent",
+      "name": "Kaliph Zephira the Star Blessed Repent",
+      "category": "entity",
+      "kind": "starFateErise",
+      "faction": "sunken",
+      "level": 8,
+      "atk": 600,
+      "def": 200,
+      "maxCircle": "CMC",
+      "effect": "STAR FATE ERISE Cost: 1 \"Kaliph\" + 1 \"Sunken\".\nQuick Effect (once per turn) → destroy 1 entity your opponent controls (every choice at random)\nEach \"Sunken\" card you control gains 300 ATK\nIf this card is sent to the PAST: pay 3000 Memories → Special ARISE 1 \"Kaliph\" entity from your PAST or banished cards",
+      "profiles": {
+        "CC": "STAR FATE ERISE Cost: 1 \"Kaliph\" + 1 \"Sunken\".\nEach \"Sunken\" card you control gains 300 ATK",
+        "BC": "STAR FATE ERISE Cost: 1 \"Kaliph\" + 1 \"Sunken\".\nQuick Effect (once per turn) → destroy 1 entity your opponent controls (every choice at random)\nEach \"Sunken\" card you control gains 300 ATK",
+        "CMC": "STAR FATE ERISE Cost: 1 \"Kaliph\" + 1 \"Sunken\".\nQuick Effect (once per turn) → destroy 1 entity your opponent controls (every choice at random)\nEach \"Sunken\" card you control gains 300 ATK\nIf this card is sent to the PAST: pay 3000 Memories → Special ARISE 1 \"Kaliph\" entity from your PAST or banished cards"
+      },
+      "lore": "\"I will no longer despise the past. The future Sunken is all that matter\"",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/kaliph-zephira-the-star-blessed-repent/"
+    },
+    {
+      "id": "mordor-zephira-the-gizmo-savior",
+      "name": "Mordor Zephira the Gizmo savior",
+      "category": "entity",
+      "kind": "starFateErise",
+      "faction": "sunken",
+      "level": 8,
+      "atk": 400,
+      "def": 1100,
+      "maxCircle": "CMC",
+      "effect": "STAR FATE ERISE Cost: 1 \"Gizmo\" + 1 \"mordor\".\nIf a \"Gizmo\" entity you control is sent to the PAST, if your PAST holds 1 or more \"Mordor\" entity → shuffle 1 \"Gizmo\" entity at random from your PAST into the Deck, then shuffle 1 \"Mordor\" entity from your opponent's entity zones into the Deck, then Special ARISE this card\nEach \"Gizmo\" entity you control gains 300 ATK\nWhen your opponent activates an entity effect → shuffle 1 entity at random from either player's field into the Deck, then this card gains 100 Aura Accumulation",
+      "profiles": {
+        "CC": "STAR FATE ERISE Cost: 1 \"Gizmo\" + 1 \"mordor\".\nEach \"Gizmo\" entity you control gains 300 ATK",
+        "BC": "STAR FATE ERISE Cost: 1 \"Gizmo\" + 1 \"mordor\".\nIf a \"Gizmo\" entity you control is sent to the PAST, if your PAST holds 1 or more \"Mordor\" entity → shuffle 1 \"Gizmo\" entity at random from your PAST into the Deck, then shuffle 1 \"Mordor\" entity from your opponent's entity zones into the Deck, then Special ARISE this card\nEach \"Gizmo\" entity you control gains 300 ATK",
+        "CMC": "STAR FATE ERISE Cost: 1 \"Gizmo\" + 1 \"mordor\".\nIf a \"Gizmo\" entity you control is sent to the PAST, if your PAST holds 1 or more \"Mordor\" entity → shuffle 1 \"Gizmo\" entity at random from your PAST into the Deck, then shuffle 1 \"Mordor\" entity from your opponent's entity zones into the Deck, then Special ARISE this card\nEach \"Gizmo\" entity you control gains 300 ATK\nWhen your opponent activates an entity effect → shuffle 1 entity at random from either player's field into the Deck, then this card gains 100 Aura Accumulation"
+      },
+      "lore": "The foolish Mordor decided to save whoever he heard in need. His immortal body is best to tank any harshness.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/mordor-zephira-the-gizmo-savior/"
+    },
+    {
+      "id": "mordor-zephira-the-blessed-sunken",
+      "name": "Mordor Zephira the Blessed Sunken",
+      "category": "entity",
+      "kind": "blessedErise",
+      "faction": "sunken",
+      "level": 9,
+      "atk": 300,
+      "def": 200,
+      "maxCircle": "BC",
+      "effect": "BLESSED ERISE Cost: 1 \"Mordor\".\nIf a \"Sunken\" card you control is shuffled into the Deck (once per turn): pay 1000 Memories → Set 1 \"Sunken\" Restrain from your Deck to your field\nIf a \"Sunken\" card you control is added to the hand (once per turn) → discard 1 card, then add 1 \"Sunken\" Caster from your Deck to your hand",
+      "profiles": {
+        "CC": "BLESSED ERISE Cost: 1 \"Mordor\".\nIf a \"Sunken\" card you control is shuffled into the Deck (once per turn): pay 1000 Memories → Set 1 \"Sunken\" Restrain from your Deck to your field",
+        "BC": "BLESSED ERISE Cost: 1 \"Mordor\".\nIf a \"Sunken\" card you control is shuffled into the Deck (once per turn): pay 1000 Memories → Set 1 \"Sunken\" Restrain from your Deck to your field\nIf a \"Sunken\" card you control is added to the hand (once per turn) → discard 1 card, then add 1 \"Sunken\" Caster from your Deck to your hand",
+        "CMC": "BLESSED ERISE Cost: 1 \"Mordor\".\nIf a \"Sunken\" card you control is shuffled into the Deck (once per turn): pay 1000 Memories → Set 1 \"Sunken\" Restrain from your Deck to your field\nIf a \"Sunken\" card you control is added to the hand (once per turn) → discard 1 card, then add 1 \"Sunken\" Caster from your Deck to your hand"
+      },
+      "lore": "Forever he has been mocked as a fool and despise the title. But after the cleansing, he realize how foolish he is to be bothered by such mockery.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/mordor-zephira-the-blessed-sunken/"
+    },
+    {
+      "id": "tophir-zephira-the-blessed-repent",
+      "name": "Tophir Zephira the Blessed Sunken",
+      "category": "entity",
+      "kind": "blessedErise",
+      "faction": "sunken",
+      "level": 5,
+      "atk": 400,
+      "def": 2000,
+      "maxCircle": "CMC",
+      "effect": "BLESSED ERISE Cost: 1 \"Tophir\".\nIf a \"Awansari\" entity you control becomes equipped (once per chain) → shuffle 1 \"Sakakris\" card from your opponent's field into the Deck\nIf a \"Sakakris\" card your opponent controls is sent to the PAST (once per chain) → this card gains 50 ATK\nIf this card is sent to the PAST (once per turn) → shuffle 1 \"Tophir\" Blessed ERISE at random from your PAST into the Deck, then Special ARISE 1 \"Tophir\" entity from your PAST or banished cards, then shuffle 1 entity at random from your opponent's field into the Deck",
+      "profiles": {
+        "CC": "BLESSED ERISE Cost: 1 \"Tophir\".\nIf a \"Sakakris\" card your opponent controls is sent to the PAST (once per chain) → this card gains 50 ATK",
+        "BC": "BLESSED ERISE Cost: 1 \"Tophir\".\nIf a \"Awansari\" entity you control becomes equipped (once per chain) → shuffle 1 \"Sakakris\" card from your opponent's field into the Deck\nIf a \"Sakakris\" card your opponent controls is sent to the PAST (once per chain) → this card gains 50 ATK",
+        "CMC": "BLESSED ERISE Cost: 1 \"Tophir\".\nIf a \"Awansari\" entity you control becomes equipped (once per chain) → shuffle 1 \"Sakakris\" card from your opponent's field into the Deck\nIf a \"Sakakris\" card your opponent controls is sent to the PAST (once per chain) → this card gains 50 ATK\nIf this card is sent to the PAST (once per turn) → shuffle 1 \"Tophir\" Blessed ERISE at random from your PAST into the Deck, then Special ARISE 1 \"Tophir\" entity from your PAST or banished cards, then shuffle 1 entity at random from your opponent's field into the Deck"
+      },
+      "lore": "",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/tophir-zephira-the-blessed-repent/"
+    },
+    {
+      "id": "tophir-zephira-is-always-in-love-with-awansari",
+      "name": "Tophir Zephira is always in love with Awansari",
+      "category": "entity",
+      "kind": "sacrificial",
+      "faction": "sunken",
+      "level": 7,
+      "atk": 650,
+      "def": 50,
+      "maxCircle": "CMC",
+      "effect": "If a card you control is shuffled into the Deck (once per turn) → Special ARISE this card\nIf a card you control gains Corruption Counters (up to 3 times per turn), if you control 1 or more \"Sakakris\" Caster and you control 1 or more \"Awansari\" normal entity → place 2 Corruption Counters on this card, then pay 2000 Memories\nIf this card is sent to the PAST (once per turn) → Special ARISE 1 \"Awansari\" entity from your PAST or banished cards, then pay 3000 Memories, then place 50 Corruption Counters on it",
+      "profiles": {
+        "CC": "If a card you control is shuffled into the Deck (once per turn) → Special ARISE this card",
+        "BC": "If a card you control is shuffled into the Deck (once per turn) → Special ARISE this card\nIf a card you control gains Corruption Counters (up to 3 times per turn), if you control 1 or more \"Sakakris\" Caster and you control 1 or more \"Awansari\" normal entity → place 2 Corruption Counters on this card, then pay 2000 Memories",
+        "CMC": "If a card you control is shuffled into the Deck (once per turn) → Special ARISE this card\nIf a card you control gains Corruption Counters (up to 3 times per turn), if you control 1 or more \"Sakakris\" Caster and you control 1 or more \"Awansari\" normal entity → place 2 Corruption Counters on this card, then pay 2000 Memories\nIf this card is sent to the PAST (once per turn) → Special ARISE 1 \"Awansari\" entity from your PAST or banished cards, then pay 3000 Memories, then place 50 Corruption Counters on it"
+      },
+      "lore": "",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/tophir-zephira-is-always-in-love-with-awansari/"
+    },
+    {
+      "id": "margaret-umbra-of-erosion-caller",
+      "name": "Margaret Umbra of Erosion Caller",
+      "category": "entity",
+      "kind": "arisaResonant",
+      "faction": "darkmagia",
+      "level": 2,
+      "atk": 1240,
+      "def": 800,
+      "maxCircle": "CC",
+      "effect": "RESONANT ARISA Cost: 1 \"Umbra\" + 1 Dark entity.\nIf a card your opponent controls is sent to the PAST by a card effect (once per turn) → reveal the top 3 cards of your Deck: your opponent chooses 1 of them for you to add to your hand, and the rest are shuffled into the Deck\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities",
+      "profiles": {
+        "CC": "RESONANT ARISA Cost: 1 \"Umbra\" + 1 Dark entity.\nIf a card your opponent controls is sent to the PAST by a card effect (once per turn) → reveal the top 3 cards of your Deck: your opponent chooses 1 of them for you to add to your hand, and the rest are shuffled into the Deck\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities",
+        "BC": "RESONANT ARISA Cost: 1 \"Umbra\" + 1 Dark entity.\nIf a card your opponent controls is sent to the PAST by a card effect (once per turn) → reveal the top 3 cards of your Deck: your opponent chooses 1 of them for you to add to your hand, and the rest are shuffled into the Deck\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities",
+        "CMC": "RESONANT ARISA Cost: 1 \"Umbra\" + 1 Dark entity.\nIf a card your opponent controls is sent to the PAST by a card effect (once per turn) → reveal the top 3 cards of your Deck: your opponent chooses 1 of them for you to add to your hand, and the rest are shuffled into the Deck\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities"
+      },
+      "lore": "Decades after the academy fires cooled, the Umbra bloodline resurfaced on the neon-lit streets of Syndica trading soot-stained uniforms for a tailored magenta blazer. Sharp-tongued and playfully reckless, Margaret treats every standoff like a rigged experiment, laying three volatile variables on the table and daring her opponents to pick which one blows up in their face.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/margaret-umbra-of-erosion-caller/"
+    },
+    {
+      "id": "margaret-umbra-of-erosion-caller-dragon",
+      "name": "Margaret Umbra of Erosion Caller Dragon",
+      "category": "entity",
+      "kind": "arisaResonant",
+      "faction": "darkmagia",
+      "level": 2,
+      "atk": 1700,
+      "def": 1800,
+      "maxCircle": "CC",
+      "effect": "RESONANT ARISA Cost: 1 \"Umbra\" + 1 Dark entity.\nIf a card your opponent controls is sent to the PAST from your opponent's Deck by a card effect (once per turn) → equip 1 \"Erosion Caller\" ARMORY from your PAST or banished cards to this card, then each player sends the top 2 cards of their Deck to the PAST\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities",
+      "profiles": {
+        "CC": "RESONANT ARISA Cost: 1 \"Umbra\" + 1 Dark entity.\nIf a card your opponent controls is sent to the PAST from your opponent's Deck by a card effect (once per turn) → equip 1 \"Erosion Caller\" ARMORY from your PAST or banished cards to this card, then each player sends the top 2 cards of their Deck to the PAST\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities",
+        "BC": "RESONANT ARISA Cost: 1 \"Umbra\" + 1 Dark entity.\nIf a card your opponent controls is sent to the PAST from your opponent's Deck by a card effect (once per turn) → equip 1 \"Erosion Caller\" ARMORY from your PAST or banished cards to this card, then each player sends the top 2 cards of their Deck to the PAST\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities",
+        "CMC": "RESONANT ARISA Cost: 1 \"Umbra\" + 1 Dark entity.\nIf a card your opponent controls is sent to the PAST from your opponent's Deck by a card effect (once per turn) → equip 1 \"Erosion Caller\" ARMORY from your PAST or banished cards to this card, then each player sends the top 2 cards of their Deck to the PAST\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities"
+      },
+      "lore": "Push a modern dipole past her thermal limit and the polished Syndica facade shreds right through the seams. Erupting in azure scales and psychic current, Margaret's unleashed draconic form acts like a living electromagnet ripping forgotten Erosion Caller hardware straight out of the past to supercharge her strike.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/margaret-umbra-of-erosion-caller-dragon/"
+    },
+    {
+      "id": "garcia-margaret-of-erosion-caller",
+      "name": "Garcia & Margaret of Erosion Caller",
+      "category": "entity",
+      "kind": "starFateErise",
+      "faction": "generic",
+      "level": 7,
+      "atk": 1990,
+      "def": 2200,
+      "maxCircle": "CC",
+      "effect": "STAR FATE ERISE Cost: 1 \"Margaret Umbra\" + 1 \"Garcia\".\nIf a card your opponent controls is sent to the PAST from your opponent's Deck by a card effect (once per turn) → for the rest of this turn, your opponent cannot attack directly with ERISEs, then send the top 2 cards of your Deck to the PAST\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities",
+      "profiles": {
+        "CC": "STAR FATE ERISE Cost: 1 \"Margaret Umbra\" + 1 \"Garcia\".\nIf a card your opponent controls is sent to the PAST from your opponent's Deck by a card effect (once per turn) → for the rest of this turn, your opponent cannot attack directly with ERISEs, then send the top 2 cards of your Deck to the PAST\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities",
+        "BC": "STAR FATE ERISE Cost: 1 \"Margaret Umbra\" + 1 \"Garcia\".\nIf a card your opponent controls is sent to the PAST from your opponent's Deck by a card effect (once per turn) → for the rest of this turn, your opponent cannot attack directly with ERISEs, then send the top 2 cards of your Deck to the PAST\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities",
+        "CMC": "STAR FATE ERISE Cost: 1 \"Margaret Umbra\" + 1 \"Garcia\".\nIf a card your opponent controls is sent to the PAST from your opponent's Deck by a card effect (once per turn) → for the rest of this turn, your opponent cannot attack directly with ERISEs, then send the top 2 cards of your Deck to the PAST\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities"
+      },
+      "lore": "Where Cinder and Umbra once burned institutions to ash, their successors in Syndica turned the twin-colored discharge into a sharper kind of disruption. Pairing Garcia's razor-sharp investigative instincts with Margaret's high-voltage flair, the duo weaves a blinding pink-and-blue dielectric wall across the battlefield stopping even apex ERISE threats dead in their tracks before the next spark hits.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/garcia-margaret-of-erosion-caller/"
+    }
+  ]
+}
