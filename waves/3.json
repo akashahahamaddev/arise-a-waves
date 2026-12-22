@@ -10,14 +10,13 @@
       "kind": "normal",
       "faction": "runisia",
       "level": 0,
-      "atk": 0,
-      "def": 0,
+      "power": 0,
       "maxCircle": "BC",
-      "effect": "If it is counter 2 or higher, or if you control a \"Runisia\" or \"Darkmagia\" entity, you can activate this card from your hand. (Quick Effect): When your opponent activates a card or effect: Place 2 Corruption Counters on an entity you control, then you can equip 1 ARMORY from your Deck or PAST to a \"Runisia\" or \"Darkmagia\" entity you control. If this card is sent to the PAST: You can add 1 \"Runisia\" or \"Darkmagia\" card from your Deck or PAST to your hand, except \"Runisia Darkmagia: Awansari Defeats Rais the Righteous\". You can only use each effect of \"Runisia Darkmagia: Awansari Defeats Rais the Righteous\" once per turn.",
+      "effect": "If it is Chain Link 2 or higher, you can activate this card from your hand\nWhen your opponent activates a card or effect (once per turn, by name) → place 2 Corruption Counters on 1 entity you control, then you can equip 1 ARMORY from your Deck or PAST to 1 \"Runisia\" or \"Darkmagia\" entity you control\nIf this card is sent to the PAST (once per turn, by name) → add 1 \"Runisia\" or \"Darkmagia\" card (except this card’s name) from your Deck or PAST to your hand",
       "profiles": {
-        "CC": "If it is counter 2 or higher, or if you control a \"Runisia\" or \"Darkmagia\" entity, you can activate this card from your hand. (Quick Effect): When your opponent activates a card or effect: Place 2 Corruption Counters on an entity you control, then you can equip 1 ARMORY from your Deck or PAST to a \"Runisia\" or \"Darkmagia\" entity you control. You can only use each effect of \"Runisia Darkmagia: Awansari Defeats Rais the Righteous\" once per turn.",
-        "BC": "If it is counter 2 or higher, or if you control a \"Runisia\" or \"Darkmagia\" entity, you can activate this card from your hand. (Quick Effect): When your opponent activates a card or effect: Place 2 Corruption Counters on an entity you control, then you can equip 1 ARMORY from your Deck or PAST to a \"Runisia\" or \"Darkmagia\" entity you control. If this card is sent to the PAST: You can add 1 \"Runisia\" or \"Darkmagia\" card from your Deck or PAST to your hand, except \"Runisia Darkmagia: Awansari Defeats Rais the Righteous\". You can only use each effect of \"Runisia Darkmagia: Awansari Defeats Rais the Righteous\" once per turn.",
-        "CMC": "If it is counter 2 or higher, or if you control a \"Runisia\" or \"Darkmagia\" entity, you can activate this card from your hand. (Quick Effect): When your opponent activates a card or effect: Place 2 Corruption Counters on an entity you control, then you can equip 1 ARMORY from your Deck or PAST to a \"Runisia\" or \"Darkmagia\" entity you control. If this card is sent to the PAST: You can add 1 \"Runisia\" or \"Darkmagia\" card from your Deck or PAST to your hand, except \"Runisia Darkmagia: Awansari Defeats Rais the Righteous\". You can only use each effect of \"Runisia Darkmagia: Awansari Defeats Rais the Righteous\" once per turn."
+        "CC": "If it is Chain Link 2 or higher, you can activate this card from your hand\nWhen your opponent activates a card or effect (once per turn, by name) → place 2 Corruption Counters on 1 entity you control, then you can equip 1 ARMORY from your Deck or PAST to 1 \"Runisia\" or \"Darkmagia\" entity you control",
+        "BC": "If it is Chain Link 2 or higher, you can activate this card from your hand\nWhen your opponent activates a card or effect (once per turn, by name) → place 2 Corruption Counters on 1 entity you control, then you can equip 1 ARMORY from your Deck or PAST to 1 \"Runisia\" or \"Darkmagia\" entity you control\nIf this card is sent to the PAST (once per turn, by name) → add 1 \"Runisia\" or \"Darkmagia\" card (except this card’s name) from your Deck or PAST to your hand",
+        "CMC": "If it is Chain Link 2 or higher, you can activate this card from your hand\nWhen your opponent activates a card or effect (once per turn, by name) → place 2 Corruption Counters on 1 entity you control, then you can equip 1 ARMORY from your Deck or PAST to 1 \"Runisia\" or \"Darkmagia\" entity you control\nIf this card is sent to the PAST (once per turn, by name) → add 1 \"Runisia\" or \"Darkmagia\" card (except this card’s name) from your Deck or PAST to your hand"
       },
       "lore": "\"Duel me; I can sense your stoic character with my nose,\" Awansari challenged Rais as he marched to war. She defeated him decisively: \"Marry me, dear Rais the Righteous One.\" But Rais refused: \"I am a loving husband and will not betray my wife.\" Awansari warned him: \"Your wife hungers for corruption; your temple reeks of it and stains you.\" Yet he still turned away.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/runisia-darkmagia-awansari-defeats-rais/"
@@ -29,14 +28,13 @@
       "kind": "continuous",
       "faction": "darkmagia",
       "level": 0,
-      "atk": 0,
-      "def": 0,
+      "power": 0,
       "maxCircle": "CMC",
-      "effect": "If you control a \"Runisia\" or \"Darkmagia\" entity, you can activate this card from your hand. While this card is face-up on the field, each time an ARMORY is equipped or a card is sent to the PAST: Place 1 Corruption Counter on an entity you control. Once per turn (Quick Effect): When your opponent activates a card or effect: You can remove 2 Corruption Counters from your field; negate that activation, and if you do, draw 1 card. If this card is sent to the PAST: You can Special ARISE 1 \"Runisia\" or \"Darkmagia\" entity from your PAST in Defense Position, and if you do, place 2 Corruption Counters on it. You can only use each effect of this card once per turn.",
+      "effect": "Activate (stays face-up)\nIf a card (other than this card) is sent to the PAST, or if a card (other than this card) becomes equipped (once per turn, by name) → place 1 Corruption Counter on 1 entity you control\nWhen your opponent activates a card or effect (once per turn, by name): remove 2 Corruption Counters from entities you control → negate that activation, and if you do, draw 1\nIf this card is sent to the PAST (once per turn, by name) → Special ARISE 1 \"Runisia\" or \"Darkmagia\" entity from your PAST in Defense Position, and if you do, place 2 Corruption Counters on it",
       "profiles": {
-        "CC": "If you control a \"Runisia\" or \"Darkmagia\" entity, you can activate this card from your hand. You can only use each effect of this card once per turn.",
-        "BC": "If you control a \"Runisia\" or \"Darkmagia\" entity, you can activate this card from your hand. While this card is face-up on the field, each time an ARMORY is equipped or a card is sent to the PAST: Place 1 Corruption Counter on an entity you control. Once per turn (Quick Effect): When your opponent activates a card or effect: You can remove 2 Corruption Counters from your field; negate that activation, and if you do, draw 1 card. You can only use each effect of this card once per turn.",
-        "CMC": "If you control a \"Runisia\" or \"Darkmagia\" entity, you can activate this card from your hand. While this card is face-up on the field, each time an ARMORY is equipped or a card is sent to the PAST: Place 1 Corruption Counter on an entity you control. Once per turn (Quick Effect): When your opponent activates a card or effect: You can remove 2 Corruption Counters from your field; negate that activation, and if you do, draw 1 card. If this card is sent to the PAST: You can Special ARISE 1 \"Runisia\" or \"Darkmagia\" entity from your PAST in Defense Position, and if you do, place 2 Corruption Counters on it. You can only use each effect of this card once per turn."
+        "CC": "Activate (stays face-up)",
+        "BC": "Activate (stays face-up)\nIf a card (other than this card) is sent to the PAST, or if a card (other than this card) becomes equipped (once per turn, by name) → place 1 Corruption Counter on 1 entity you control\nWhen your opponent activates a card or effect (once per turn, by name): remove 2 Corruption Counters from entities you control → negate that activation, and if you do, draw 1",
+        "CMC": "Activate (stays face-up)\nIf a card (other than this card) is sent to the PAST, or if a card (other than this card) becomes equipped (once per turn, by name) → place 1 Corruption Counter on 1 entity you control\nWhen your opponent activates a card or effect (once per turn, by name): remove 2 Corruption Counters from entities you control → negate that activation, and if you do, draw 1\nIf this card is sent to the PAST (once per turn, by name) → Special ARISE 1 \"Runisia\" or \"Darkmagia\" entity from your PAST in Defense Position, and if you do, place 2 Corruption Counters on it"
       },
       "lore": "Lounging by the sunlit pool centuries later, Awansari eyed the three lovely maidens of the Rais bloodline. Gazing appreciatively at their stunning figures—their chests especially—she gave an amused sigh: \"I knew it. Rais had magnificent genes, yet he rejected me. What a foolish righteous man he was.\"",
       "wiki": "https://arise-a.akashahahamad.cc/cards/darkmagia-runisia-awansari-and-rais-heritage/"
@@ -48,14 +46,13 @@
       "kind": "continuous",
       "faction": "sunken",
       "level": 0,
-      "atk": 0,
-      "def": 0,
+      "power": 0,
       "maxCircle": "BC",
-      "effect": "While this card is face-up on the field, once per turn (Quick Effect): When your opponent activates a card or effect, or declares an attack: You can shuffle 2 \"Sunken\" or \"Zephira\" cards from your PAST into your Deck; negate that activation or attack. If this card is sent to the PAST: You can add 1 \"Sunken\" or \"Zephira\" card from your Deck or PAST to your hand, except \"Sunken Zephira: Awansari is Tophir's Friend\". You can only use each effect of this card once per turn.",
+      "effect": "Activate (stays face-up)\nWhen your opponent activates a card or effect (once per turn, by name): shuffle 2 \"Sunken\" or \"Zephira\" cards from your PAST into the Deck → negate that activation\nIf this card is sent to the PAST (once per turn, by name) → add 1 \"Sunken\" or \"Zephira\" card (except this card’s name) from your Deck or PAST to your hand",
       "profiles": {
-        "CC": "While this card is face-up on the field, once per turn (Quick Effect): When your opponent activates a card or effect, or declares an attack: You can shuffle 2 \"Sunken\" or \"Zephira\" cards from your PAST into your Deck; negate that activation or attack. You can only use each effect of this card once per turn.",
-        "BC": "While this card is face-up on the field, once per turn (Quick Effect): When your opponent activates a card or effect, or declares an attack: You can shuffle 2 \"Sunken\" or \"Zephira\" cards from your PAST into your Deck; negate that activation or attack. If this card is sent to the PAST: You can add 1 \"Sunken\" or \"Zephira\" card from your Deck or PAST to your hand, except \"Sunken Zephira: Awansari is Tophir's Friend\". You can only use each effect of this card once per turn.",
-        "CMC": "While this card is face-up on the field, once per turn (Quick Effect): When your opponent activates a card or effect, or declares an attack: You can shuffle 2 \"Sunken\" or \"Zephira\" cards from your PAST into your Deck; negate that activation or attack. If this card is sent to the PAST: You can add 1 \"Sunken\" or \"Zephira\" card from your Deck or PAST to your hand, except \"Sunken Zephira: Awansari is Tophir's Friend\". You can only use each effect of this card once per turn."
+        "CC": "Activate (stays face-up)\nWhen your opponent activates a card or effect (once per turn, by name): shuffle 2 \"Sunken\" or \"Zephira\" cards from your PAST into the Deck → negate that activation",
+        "BC": "Activate (stays face-up)\nWhen your opponent activates a card or effect (once per turn, by name): shuffle 2 \"Sunken\" or \"Zephira\" cards from your PAST into the Deck → negate that activation\nIf this card is sent to the PAST (once per turn, by name) → add 1 \"Sunken\" or \"Zephira\" card (except this card’s name) from your Deck or PAST to your hand",
+        "CMC": "Activate (stays face-up)\nWhen your opponent activates a card or effect (once per turn, by name): shuffle 2 \"Sunken\" or \"Zephira\" cards from your PAST into the Deck → negate that activation\nIf this card is sent to the PAST (once per turn, by name) → add 1 \"Sunken\" or \"Zephira\" card (except this card’s name) from your Deck or PAST to your hand"
       },
       "lore": "Among the silent reefs and drowned ruins of the deep, the nomadic wanderer sat beside young Tophir. \"They call your bloodline cursed,\" she said softly, splashing the pale blue water, \"but to me, you will always be Tophir, my dearest friend.\"",
       "wiki": "https://arise-a.akashahahamad.cc/cards/sunken-zephira-awansari-is-tophirs-friend/"
@@ -67,14 +64,13 @@
       "kind": "normal",
       "faction": "runisia",
       "level": 0,
-      "atk": 0,
-      "def": 0,
+      "power": 0,
       "maxCircle": "BC",
-      "effect": "Activate only if you control a \"Runisia\" entity. Send 1 card from your hand to the PAST; Reveal the top 3 cards of your Deck: your opponent chooses 1 of them for you to add to your hand (if you control an \"Aisya\" entity, you choose instead), and the rest are shuffled into the Deck. If this card is sent to the PAST: You can equip 1 \"Rais\" entity from your PAST to an \"Aisya\" entity you control. You can only use each effect of \"Runisia: The True Fate Never Granted\" once per turn.",
+      "effect": "Activate (once per turn, by name), if you control 1 or more \"Runisia\" entity: send 1 card (other than this card) from your hand to the PAST → reveal the top 3 cards of your Deck: your opponent chooses 1 of them for you to add to your hand (if you control a \"Aisya\" entity, you choose instead), and the rest are shuffled into the Deck\nIf this card is sent to the PAST (once per turn, by name), if you have 1 or more free support zones → equip 1 \"Rais\" entity from your PAST to 1 \"Aisya\" entity you control",
       "profiles": {
-        "CC": "Activate only if you control a \"Runisia\" entity. Send 1 card from your hand to the PAST; Reveal the top 3 cards of your Deck: your opponent chooses 1 of them for you to add to your hand (if you control an \"Aisya\" entity, you choose instead), and the rest are shuffled into the Deck. You can only use each effect of \"Runisia: The True Fate Never Granted\" once per turn.",
-        "BC": "Activate only if you control a \"Runisia\" entity. Send 1 card from your hand to the PAST; Reveal the top 3 cards of your Deck: your opponent chooses 1 of them for you to add to your hand (if you control an \"Aisya\" entity, you choose instead), and the rest are shuffled into the Deck. If this card is sent to the PAST: You can equip 1 \"Rais\" entity from your PAST to an \"Aisya\" entity you control. You can only use each effect of \"Runisia: The True Fate Never Granted\" once per turn.",
-        "CMC": "Activate only if you control a \"Runisia\" entity. Send 1 card from your hand to the PAST; Reveal the top 3 cards of your Deck: your opponent chooses 1 of them for you to add to your hand (if you control an \"Aisya\" entity, you choose instead), and the rest are shuffled into the Deck. If this card is sent to the PAST: You can equip 1 \"Rais\" entity from your PAST to an \"Aisya\" entity you control. You can only use each effect of \"Runisia: The True Fate Never Granted\" once per turn."
+        "CC": "Activate (once per turn, by name), if you control 1 or more \"Runisia\" entity: send 1 card (other than this card) from your hand to the PAST → reveal the top 3 cards of your Deck: your opponent chooses 1 of them for you to add to your hand (if you control a \"Aisya\" entity, you choose instead), and the rest are shuffled into the Deck",
+        "BC": "Activate (once per turn, by name), if you control 1 or more \"Runisia\" entity: send 1 card (other than this card) from your hand to the PAST → reveal the top 3 cards of your Deck: your opponent chooses 1 of them for you to add to your hand (if you control a \"Aisya\" entity, you choose instead), and the rest are shuffled into the Deck\nIf this card is sent to the PAST (once per turn, by name), if you have 1 or more free support zones → equip 1 \"Rais\" entity from your PAST to 1 \"Aisya\" entity you control",
+        "CMC": "Activate (once per turn, by name), if you control 1 or more \"Runisia\" entity: send 1 card (other than this card) from your hand to the PAST → reveal the top 3 cards of your Deck: your opponent chooses 1 of them for you to add to your hand (if you control a \"Aisya\" entity, you choose instead), and the rest are shuffled into the Deck\nIf this card is sent to the PAST (once per turn, by name), if you have 1 or more free support zones → equip 1 \"Rais\" entity from your PAST to 1 \"Aisya\" entity you control"
       },
       "lore": "A priestess of Runisia may not read the fate cast for her; another must tell her the choices. Young Aisya read Enheduanna's: Rais, holding her hands before the altar. Aisya wanted that fate, so she named someone else.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/runisia-the-true-fate-never-granted/"
@@ -86,14 +82,13 @@
       "kind": "normal",
       "faction": "floranette",
       "level": 0,
-      "atk": 0,
-      "def": 0,
+      "power": 0,
       "maxCircle": "BC",
-      "effect": "When your opponent activates a card or effect while you control a \"Silverheart\" entity: Negate that activation, and if you do, send 1 \"Silverheart\" card from your Deck to the PAST. If a \"Silverheart\" card(s) you control is sent to the PAST or banished by your opponent: You can activate this card from your hand; Special ARISE 1 \"Silverheart\" entity from your PAST or banished cards in Defense Position. You can only use each effect of \"Floranette: Awansari and the Weak Soul\" once per turn.",
+      "effect": "When your opponent activates a card or effect (once per turn, by name), if you control 1 or more \"Silverheart\" entity → negate that activation, and if you do, send 1 \"Silverheart\" card from your Deck to the PAST\nIf a \"Silverheart\" card you control is sent to the PAST from the field by your opponent, or if a \"Silverheart\" card you control is banished by your opponent (once per turn, by name) → Special ARISE 1 \"Silverheart\" entity from your PAST or banished cards in Defense Position",
       "profiles": {
-        "CC": "When your opponent activates a card or effect while you control a \"Silverheart\" entity: Negate that activation, and if you do, send 1 \"Silverheart\" card from your Deck to the PAST. You can only use each effect of \"Floranette: Awansari and the Weak Soul\" once per turn.",
-        "BC": "When your opponent activates a card or effect while you control a \"Silverheart\" entity: Negate that activation, and if you do, send 1 \"Silverheart\" card from your Deck to the PAST. If a \"Silverheart\" card(s) you control is sent to the PAST or banished by your opponent: You can activate this card from your hand; Special ARISE 1 \"Silverheart\" entity from your PAST or banished cards in Defense Position. You can only use each effect of \"Floranette: Awansari and the Weak Soul\" once per turn.",
-        "CMC": "When your opponent activates a card or effect while you control a \"Silverheart\" entity: Negate that activation, and if you do, send 1 \"Silverheart\" card from your Deck to the PAST. If a \"Silverheart\" card(s) you control is sent to the PAST or banished by your opponent: You can activate this card from your hand; Special ARISE 1 \"Silverheart\" entity from your PAST or banished cards in Defense Position. You can only use each effect of \"Floranette: Awansari and the Weak Soul\" once per turn."
+        "CC": "When your opponent activates a card or effect (once per turn, by name), if you control 1 or more \"Silverheart\" entity → negate that activation, and if you do, send 1 \"Silverheart\" card from your Deck to the PAST",
+        "BC": "When your opponent activates a card or effect (once per turn, by name), if you control 1 or more \"Silverheart\" entity → negate that activation, and if you do, send 1 \"Silverheart\" card from your Deck to the PAST\nIf a \"Silverheart\" card you control is sent to the PAST from the field by your opponent, or if a \"Silverheart\" card you control is banished by your opponent (once per turn, by name) → Special ARISE 1 \"Silverheart\" entity from your PAST or banished cards in Defense Position",
+        "CMC": "When your opponent activates a card or effect (once per turn, by name), if you control 1 or more \"Silverheart\" entity → negate that activation, and if you do, send 1 \"Silverheart\" card from your Deck to the PAST\nIf a \"Silverheart\" card you control is sent to the PAST from the field by your opponent, or if a \"Silverheart\" card you control is banished by your opponent (once per turn, by name) → Special ARISE 1 \"Silverheart\" entity from your PAST or banished cards in Defense Position"
       },
       "lore": "From the edge of the burning slum, the shoeless nomad watched the red-haired knight laugh as the flames consumed her. \"A weak soul,\" Awansari thought, \"who breaks beneath the corruption instead of forging it into her own life force.\"",
       "wiki": "https://arise-a.akashahahamad.cc/cards/floranette-awansari-and-the-weak-soul/"
@@ -105,14 +100,13 @@
       "kind": "continuous",
       "faction": "floranette",
       "level": 0,
-      "atk": 0,
-      "def": 0,
+      "power": 0,
       "maxCircle": "BC",
-      "effect": "If you control a \"Silverheart\" entity, you can activate this card from your hand. While this card is face-up on the field, once per turn (Quick Effect): When your opponent declares an attack or activates a card or effect: You can return 1 \"Silverheart\" entity you control to the hand; negate that attack or activation, then you can add 1 \"Silverheart\" card from your Deck or PAST to your hand. If this card is in your PAST: You can banish this card; add 1 \"Silverheart\" card from your PAST or banished cards to your hand. You can only use each effect of \"Floranette: Awansari and the Happier Heirs\" once per turn.",
+      "effect": "Activate (stays face-up)\nIf you control 1 or more \"Silverheart\" entity, you can activate this card from your hand\nWhen your opponent declares an attack (once per turn, by name): return 1 \"Silverheart\" entity (face-up) you control to the hand → negate the attack, then you can add 1 \"Silverheart\" card from your Deck or PAST to your hand\nFrom your PAST (once per turn, by name): banish this card → add 1 \"Silverheart\" card (other than this card) from your PAST or banished cards to your hand",
       "profiles": {
-        "CC": "If you control a \"Silverheart\" entity, you can activate this card from your hand. While this card is face-up on the field, once per turn (Quick Effect): When your opponent declares an attack or activates a card or effect: You can return 1 \"Silverheart\" entity you control to the hand; negate that attack or activation, then you can add 1 \"Silverheart\" card from your Deck or PAST to your hand. You can only use each effect of \"Floranette: Awansari and the Happier Heirs\" once per turn.",
-        "BC": "If you control a \"Silverheart\" entity, you can activate this card from your hand. While this card is face-up on the field, once per turn (Quick Effect): When your opponent declares an attack or activates a card or effect: You can return 1 \"Silverheart\" entity you control to the hand; negate that attack or activation, then you can add 1 \"Silverheart\" card from your Deck or PAST to your hand. If this card is in your PAST: You can banish this card; add 1 \"Silverheart\" card from your PAST or banished cards to your hand. You can only use each effect of \"Floranette: Awansari and the Happier Heirs\" once per turn.",
-        "CMC": "If you control a \"Silverheart\" entity, you can activate this card from your hand. While this card is face-up on the field, once per turn (Quick Effect): When your opponent declares an attack or activates a card or effect: You can return 1 \"Silverheart\" entity you control to the hand; negate that attack or activation, then you can add 1 \"Silverheart\" card from your Deck or PAST to your hand. If this card is in your PAST: You can banish this card; add 1 \"Silverheart\" card from your PAST or banished cards to your hand. You can only use each effect of \"Floranette: Awansari and the Happier Heirs\" once per turn."
+        "CC": "Activate (stays face-up)\nIf you control 1 or more \"Silverheart\" entity, you can activate this card from your hand\nWhen your opponent declares an attack (once per turn, by name): return 1 \"Silverheart\" entity (face-up) you control to the hand → negate the attack, then you can add 1 \"Silverheart\" card from your Deck or PAST to your hand",
+        "BC": "Activate (stays face-up)\nIf you control 1 or more \"Silverheart\" entity, you can activate this card from your hand\nWhen your opponent declares an attack (once per turn, by name): return 1 \"Silverheart\" entity (face-up) you control to the hand → negate the attack, then you can add 1 \"Silverheart\" card from your Deck or PAST to your hand\nFrom your PAST (once per turn, by name): banish this card → add 1 \"Silverheart\" card (other than this card) from your PAST or banished cards to your hand",
+        "CMC": "Activate (stays face-up)\nIf you control 1 or more \"Silverheart\" entity, you can activate this card from your hand\nWhen your opponent declares an attack (once per turn, by name): return 1 \"Silverheart\" entity (face-up) you control to the hand → negate the attack, then you can add 1 \"Silverheart\" card from your Deck or PAST to your hand\nFrom your PAST (once per turn, by name): banish this card → add 1 \"Silverheart\" card (other than this card) from your PAST or banished cards to your hand"
       },
       "lore": "Centuries later, Awansari strolled barefoot past three youths doing homework in a quiet park. \"You three are far happier than your ancestor Silverheart,\" she noted. Jack, Cloey and Kate sprang up, alarmed. \"How do you know?\" Cloey asked. Awansari smiled, \"I met her before, and I still remember the scent of her flame.\"",
       "wiki": "https://arise-a.akashahahamad.cc/cards/floranette-awansari-meets-the-happier-heirs/"
@@ -124,14 +118,13 @@
       "kind": "continuous",
       "faction": "sunken",
       "level": 0,
-      "atk": 0,
-      "def": 0,
+      "power": 0,
       "maxCircle": "CMC",
-      "effect": "If you control a \"Sunken\" or \"Zephira\" entity, you can activate this card from your hand. While this card is face-up on the field, once per turn (Quick Effect): When your opponent Special ARISEs an entity or activates an effect in the PAST: You can shuffle that card into the Deck. If a \"Zephira\" entity you control would be destroyed or banished, you can shuffle 1 \"Sunken\" card from your PAST into your Deck instead. If this card is sent to the PAST: You can Special ARISE 1 \"Zephira\" entity from your hand, Deck, or PAST. You can only use each effect of this card once per turn.",
+      "effect": "Activate (stays face-up)\nIf a card is Special ARISEd by your opponent (once per turn, by name) → shuffle that card into the Deck\nIf a \"Zephira\" entity you control would be destroyed or banished, you can shuffle 1 \"Sunken\" card from your PAST into your Deck instead\nIf this card is sent to the PAST (once per turn, by name) → Special ARISE 1 \"Zephira\" entity from your hand, Deck or PAST",
       "profiles": {
-        "CC": "If you control a \"Sunken\" or \"Zephira\" entity, you can activate this card from your hand. While this card is face-up on the field, once per turn (Quick Effect): When your opponent Special ARISEs an entity or activates an effect in the PAST: You can shuffle that card into the Deck. You can only use each effect of this card once per turn.",
-        "BC": "If you control a \"Sunken\" or \"Zephira\" entity, you can activate this card from your hand. While this card is face-up on the field, once per turn (Quick Effect): When your opponent Special ARISEs an entity or activates an effect in the PAST: You can shuffle that card into the Deck. If a \"Zephira\" entity you control would be destroyed or banished, you can shuffle 1 \"Sunken\" card from your PAST into your Deck instead. You can only use each effect of this card once per turn.",
-        "CMC": "If you control a \"Sunken\" or \"Zephira\" entity, you can activate this card from your hand. While this card is face-up on the field, once per turn (Quick Effect): When your opponent Special ARISEs an entity or activates an effect in the PAST: You can shuffle that card into the Deck. If a \"Zephira\" entity you control would be destroyed or banished, you can shuffle 1 \"Sunken\" card from your PAST into your Deck instead. If this card is sent to the PAST: You can Special ARISE 1 \"Zephira\" entity from your hand, Deck, or PAST. You can only use each effect of this card once per turn."
+        "CC": "Activate (stays face-up)\nIf a card is Special ARISEd by your opponent (once per turn, by name) → shuffle that card into the Deck",
+        "BC": "Activate (stays face-up)\nIf a card is Special ARISEd by your opponent (once per turn, by name) → shuffle that card into the Deck\nIf a \"Zephira\" entity you control would be destroyed or banished, you can shuffle 1 \"Sunken\" card from your PAST into your Deck instead",
+        "CMC": "Activate (stays face-up)\nIf a card is Special ARISEd by your opponent (once per turn, by name) → shuffle that card into the Deck\nIf a \"Zephira\" entity you control would be destroyed or banished, you can shuffle 1 \"Sunken\" card from your PAST into your Deck instead\nIf this card is sent to the PAST (once per turn, by name) → Special ARISE 1 \"Zephira\" entity from your hand, Deck or PAST"
       },
       "lore": "Decades wore on and the dark abyss took its toll, turning the boy into a bitter calamity. Yet when Awansari walked into the sunken depths once more, her warm hand reached out to grasp his. \"It doesn't matter what form you take or what you become,\" she whispered. \"You are still my friend.\"",
       "wiki": "https://arise-a.akashahahamad.cc/cards/sunken-zephira-friends-no-matter-what-he-becomes/"
@@ -143,14 +136,13 @@
       "kind": "normal",
       "faction": "runisia",
       "level": 0,
-      "atk": 0,
-      "def": 0,
+      "power": 0,
       "maxCircle": "BC",
-      "effect": "When your opponent Special ARISEs an entity while you control an \"Aisya\" entity: Place 2 Corruption Counters on an \"Aisya\" entity you control, then you can equip that opponent's entity to it. If an \"Aisya\" entity you control is sent to the PAST or banished by your opponent: You can activate this card from your hand; Special ARISE 1 \"Aisya\" entity from your PAST or banished cards, and if you do, place 2 Corruption Counters on it. You can only use each effect of \"Runisia Darkmagia: Awansari Scorns Aisya\" once per turn.",
+      "effect": "If a card is Special ARISEd by your opponent (once per turn, by name), if you control 1 or more \"Aisya\" entity → place 2 Corruption Counters on 1 \"Aisya\" entity you control, then you can if that card is entity, equip it to that entity\nIf a \"Aisya\" entity you control is sent to the PAST from the field by your opponent, or if a \"Aisya\" entity you control is banished by your opponent (once per turn, by name) → Special ARISE 1 \"Aisya\" entity from your PAST or banished cards, and if you do, place 2 Corruption Counters on it",
       "profiles": {
-        "CC": "When your opponent Special ARISEs an entity while you control an \"Aisya\" entity: Place 2 Corruption Counters on an \"Aisya\" entity you control, then you can equip that opponent's entity to it. You can only use each effect of \"Runisia Darkmagia: Awansari Scorns Aisya\" once per turn.",
-        "BC": "When your opponent Special ARISEs an entity while you control an \"Aisya\" entity: Place 2 Corruption Counters on an \"Aisya\" entity you control, then you can equip that opponent's entity to it. If an \"Aisya\" entity you control is sent to the PAST or banished by your opponent: You can activate this card from your hand; Special ARISE 1 \"Aisya\" entity from your PAST or banished cards, and if you do, place 2 Corruption Counters on it. You can only use each effect of \"Runisia Darkmagia: Awansari Scorns Aisya\" once per turn.",
-        "CMC": "When your opponent Special ARISEs an entity while you control an \"Aisya\" entity: Place 2 Corruption Counters on an \"Aisya\" entity you control, then you can equip that opponent's entity to it. If an \"Aisya\" entity you control is sent to the PAST or banished by your opponent: You can activate this card from your hand; Special ARISE 1 \"Aisya\" entity from your PAST or banished cards, and if you do, place 2 Corruption Counters on it. You can only use each effect of \"Runisia Darkmagia: Awansari Scorns Aisya\" once per turn."
+        "CC": "If a card is Special ARISEd by your opponent (once per turn, by name), if you control 1 or more \"Aisya\" entity → place 2 Corruption Counters on 1 \"Aisya\" entity you control, then you can if that card is entity, equip it to that entity",
+        "BC": "If a card is Special ARISEd by your opponent (once per turn, by name), if you control 1 or more \"Aisya\" entity → place 2 Corruption Counters on 1 \"Aisya\" entity you control, then you can if that card is entity, equip it to that entity\nIf a \"Aisya\" entity you control is sent to the PAST from the field by your opponent, or if a \"Aisya\" entity you control is banished by your opponent (once per turn, by name) → Special ARISE 1 \"Aisya\" entity from your PAST or banished cards, and if you do, place 2 Corruption Counters on it",
+        "CMC": "If a card is Special ARISEd by your opponent (once per turn, by name), if you control 1 or more \"Aisya\" entity → place 2 Corruption Counters on 1 \"Aisya\" entity you control, then you can if that card is entity, equip it to that entity\nIf a \"Aisya\" entity you control is sent to the PAST from the field by your opponent, or if a \"Aisya\" entity you control is banished by your opponent (once per turn, by name) → Special ARISE 1 \"Aisya\" entity from your PAST or banished cards, and if you do, place 2 Corruption Counters on it"
       },
       "lore": "Rais's temple reeked of the corruption Awansari had smelled on him. Behind its walls she found the cause: Aisya, the lowborn girl who had won the prodigy's heart, laughing among strangers. \"He refused me for this,\" Awansari muttered, and turned away in disgust.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/runisia-darkmagia-awansari-scorns-aisya-the-unfaithful/"
@@ -162,8 +154,7 @@
       "kind": "culture",
       "faction": "generic",
       "level": 0,
-      "atk": 0,
-      "def": 0,
+      "power": 0,
       "maxCircle": "CMC",
       "effect": "Activate, as Chain Link 3 or higher (once per turn) → Special ARISE 1 \"Berserker Cult\" entity from your Deck\nIf a \"Berserker Cult\" entity you control is Special ARISEd (once per turn) → draw 1\nIf this card is sent to the PAST (once per turn) → add 1 \"Berserker Cult\" Caster from your Deck to your hand",
       "profiles": {
@@ -181,8 +172,7 @@
       "kind": "armory",
       "faction": "generic",
       "level": 0,
-      "atk": 0,
-      "def": 0,
+      "power": 0,
       "maxCircle": "BC",
       "effect": "Activate, as Chain Link 3 or higher (once per turn) → add 1 \"Berserker Cult\" Caster from your Deck to your hand\nIf this card is sent to the PAST (once per turn) → add 1 \"Berserker Cult\" card from your PAST or banished cards to your hand",
       "profiles": {
@@ -200,8 +190,7 @@
       "kind": "arisaPossessed",
       "faction": "syndica",
       "level": 8,
-      "atk": 1050,
-      "def": 450,
+      "power": 104,
       "maxCircle": "CMC",
       "effect": "Quick Effect, as Chain Link 3 or higher (once per turn), if you control 1 or more \"Darkness Halo Kael The First\" entity → draw 1\nWhen an Autonomous on your field records or replays an effect (once per turn) → gain half of your Memories",
       "profiles": {
@@ -219,16 +208,15 @@
       "kind": "arisaResonant",
       "faction": "generic",
       "level": 2,
-      "atk": 1600,
-      "def": 1866,
-      "maxCircle": "CC",
+      "power": 40,
+      "maxCircle": "CMC",
       "effect": "When a card battles (once per turn) → send the top 2 cards of your Deck to the PAST, then ARISA 1 \"Erosion Caller\" card at random from your Extra Deck\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities",
       "profiles": {
         "CC": "When a card battles (once per turn) → send the top 2 cards of your Deck to the PAST, then ARISA 1 \"Erosion Caller\" card at random from your Extra Deck\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities",
         "BC": "When a card battles (once per turn) → send the top 2 cards of your Deck to the PAST, then ARISA 1 \"Erosion Caller\" card at random from your Extra Deck\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities",
         "CMC": "When a card battles (once per turn) → send the top 2 cards of your Deck to the PAST, then ARISA 1 \"Erosion Caller\" card at random from your Extra Deck\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities"
       },
-      "lore": "",
+      "lore": "My sister was born under the Rais halo. I was born with none, one eye blue and one pink, as if the Erosion Callers had claimed me first. I found them in Syndica's neon before she did, and I was the one who brought her in.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/enheduanna-the-second-of-erosion-caller/"
     }
   ]

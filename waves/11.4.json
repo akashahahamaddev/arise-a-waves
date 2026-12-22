@@ -9,15 +9,14 @@
       "category": "entity",
       "kind": "arisaPossessed",
       "faction": "floranette",
-      "level": 7,
-      "atk": 1500,
-      "def": 2000,
+      "level": 6,
+      "power": 78,
       "maxCircle": "CMC",
-      "effect": "When your opponent activates a card or effect, as Chain Link 3 or higher: send 1 Fire entity from your hand or entity zones to the PAST, pay 2000 Memories → Possessed ARISA this card from your Extra Deck, then absorb all Aura Accumulation on the field, converting every 100 Aura Accumulation into 1 Corruption Counter placed on this card (rounded down)\nOn the field and in the PAST, this card is also treated as \"Red Aura of Sakakris\"",
+      "effect": "When your opponent activates a card or effect, as Chain Link 3 or higher: send 1 Fire entity from your hand or entity zones to the PAST, pay 100 Memories → Possessed ARISA this card from your Extra Deck, then absorb all Aura Accumulation on the field, converting every 100 Aura Accumulation into 1 Corruption Counter placed on this card (rounded down)\nOn the field and in the PAST, this card is also treated as \"Red Aura of Sakakris\"",
       "profiles": {
-        "CC": "When your opponent activates a card or effect, as Chain Link 3 or higher: send 1 Fire entity from your hand or entity zones to the PAST, pay 2000 Memories → Possessed ARISA this card from your Extra Deck, then absorb all Aura Accumulation on the field, converting every 100 Aura Accumulation into 1 Corruption Counter placed on this card (rounded down)\nOn the field and in the PAST, this card is also treated as \"Red Aura of Sakakris\"",
-        "BC": "When your opponent activates a card or effect, as Chain Link 3 or higher: send 1 Fire entity from your hand or entity zones to the PAST, pay 2000 Memories → Possessed ARISA this card from your Extra Deck, then absorb all Aura Accumulation on the field, converting every 100 Aura Accumulation into 1 Corruption Counter placed on this card (rounded down)\nOn the field and in the PAST, this card is also treated as \"Red Aura of Sakakris\"",
-        "CMC": "When your opponent activates a card or effect, as Chain Link 3 or higher: send 1 Fire entity from your hand or entity zones to the PAST, pay 2000 Memories → Possessed ARISA this card from your Extra Deck, then absorb all Aura Accumulation on the field, converting every 100 Aura Accumulation into 1 Corruption Counter placed on this card (rounded down)\nOn the field and in the PAST, this card is also treated as \"Red Aura of Sakakris\""
+        "CC": "When your opponent activates a card or effect, as Chain Link 3 or higher: send 1 Fire entity from your hand or entity zones to the PAST, pay 100 Memories → Possessed ARISA this card from your Extra Deck, then absorb all Aura Accumulation on the field, converting every 100 Aura Accumulation into 1 Corruption Counter placed on this card (rounded down)\nOn the field and in the PAST, this card is also treated as \"Red Aura of Sakakris\"",
+        "BC": "When your opponent activates a card or effect, as Chain Link 3 or higher: send 1 Fire entity from your hand or entity zones to the PAST, pay 100 Memories → Possessed ARISA this card from your Extra Deck, then absorb all Aura Accumulation on the field, converting every 100 Aura Accumulation into 1 Corruption Counter placed on this card (rounded down)\nOn the field and in the PAST, this card is also treated as \"Red Aura of Sakakris\"",
+        "CMC": "When your opponent activates a card or effect, as Chain Link 3 or higher: send 1 Fire entity from your hand or entity zones to the PAST, pay 100 Memories → Possessed ARISA this card from your Extra Deck, then absorb all Aura Accumulation on the field, converting every 100 Aura Accumulation into 1 Corruption Counter placed on this card (rounded down)\nOn the field and in the PAST, this card is also treated as \"Red Aura of Sakakris\""
       },
       "lore": "Synthesised in the Tommy Gun secret workshop, the stolen Red Aura of Sakakris breaks solar radiance down into violent corruption counters.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/tommy-gun-red-aura-of-sakakris/"
@@ -28,15 +27,14 @@
       "category": "entity",
       "kind": "arisaPossessed",
       "faction": "sunken",
-      "level": 7,
-      "atk": 1863,
-      "def": 20,
+      "level": 6,
+      "power": 78,
       "maxCircle": "CMC",
-      "effect": "When your opponent activates a card or effect, as Chain Link 3 or higher: send 1 Water entity from your hand or entity zones to the PAST, pay 2000 Memories → Possessed ARISA this card from your Extra Deck, then absorb all Aura Accumulation on the field, converting every 100 Aura Accumulation into 1 Corruption Counter placed on this card (rounded down)\nOn the field and in the PAST, this card is also treated as \"Blue Aura of Sakakris\"",
+      "effect": "When your opponent activates a card or effect, as Chain Link 3 or higher: send 1 Water entity from your hand or entity zones to the PAST, pay 100 Memories → Possessed ARISA this card from your Extra Deck, then absorb all Aura Accumulation on the field, converting every 100 Aura Accumulation into 1 Corruption Counter placed on this card (rounded down)\nOn the field and in the PAST, this card is also treated as \"Blue Aura of Sakakris\"",
       "profiles": {
-        "CC": "When your opponent activates a card or effect, as Chain Link 3 or higher: send 1 Water entity from your hand or entity zones to the PAST, pay 2000 Memories → Possessed ARISA this card from your Extra Deck, then absorb all Aura Accumulation on the field, converting every 100 Aura Accumulation into 1 Corruption Counter placed on this card (rounded down)\nOn the field and in the PAST, this card is also treated as \"Blue Aura of Sakakris\"",
-        "BC": "When your opponent activates a card or effect, as Chain Link 3 or higher: send 1 Water entity from your hand or entity zones to the PAST, pay 2000 Memories → Possessed ARISA this card from your Extra Deck, then absorb all Aura Accumulation on the field, converting every 100 Aura Accumulation into 1 Corruption Counter placed on this card (rounded down)\nOn the field and in the PAST, this card is also treated as \"Blue Aura of Sakakris\"",
-        "CMC": "When your opponent activates a card or effect, as Chain Link 3 or higher: send 1 Water entity from your hand or entity zones to the PAST, pay 2000 Memories → Possessed ARISA this card from your Extra Deck, then absorb all Aura Accumulation on the field, converting every 100 Aura Accumulation into 1 Corruption Counter placed on this card (rounded down)\nOn the field and in the PAST, this card is also treated as \"Blue Aura of Sakakris\""
+        "CC": "When your opponent activates a card or effect, as Chain Link 3 or higher: send 1 Water entity from your hand or entity zones to the PAST, pay 100 Memories → Possessed ARISA this card from your Extra Deck, then absorb all Aura Accumulation on the field, converting every 100 Aura Accumulation into 1 Corruption Counter placed on this card (rounded down)\nOn the field and in the PAST, this card is also treated as \"Blue Aura of Sakakris\"",
+        "BC": "When your opponent activates a card or effect, as Chain Link 3 or higher: send 1 Water entity from your hand or entity zones to the PAST, pay 100 Memories → Possessed ARISA this card from your Extra Deck, then absorb all Aura Accumulation on the field, converting every 100 Aura Accumulation into 1 Corruption Counter placed on this card (rounded down)\nOn the field and in the PAST, this card is also treated as \"Blue Aura of Sakakris\"",
+        "CMC": "When your opponent activates a card or effect, as Chain Link 3 or higher: send 1 Water entity from your hand or entity zones to the PAST, pay 100 Memories → Possessed ARISA this card from your Extra Deck, then absorb all Aura Accumulation on the field, converting every 100 Aura Accumulation into 1 Corruption Counter placed on this card (rounded down)\nOn the field and in the PAST, this card is also treated as \"Blue Aura of Sakakris\""
       },
       "lore": "Syndica inventors bind the calm tide of the Blue Aura to heavy gun frames, absorbing boundless solar ether into dark mechanical charges.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/tommy-gun-blue-aura-of-sakakris/"
@@ -47,15 +45,14 @@
       "category": "entity",
       "kind": "arisaPossessed",
       "faction": "syndica",
-      "level": 7,
-      "atk": 1260,
-      "def": 2525,
+      "level": 6,
+      "power": 78,
       "maxCircle": "CMC",
-      "effect": "When your opponent activates a card or effect, as Chain Link 3 or higher: send 1 Wind entity from your hand or entity zones to the PAST, pay 2000 Memories → Possessed ARISA this card from your Extra Deck, then absorb all Aura Accumulation on the field, converting every 100 Aura Accumulation into 1 Corruption Counter placed on this card (rounded down)\nOn the field and in the PAST, this card is also treated as \"Green Aura of Sakakris\"",
+      "effect": "When your opponent activates a card or effect, as Chain Link 3 or higher: send 1 Wind entity from your hand or entity zones to the PAST, pay 100 Memories → Possessed ARISA this card from your Extra Deck, then absorb all Aura Accumulation on the field, converting every 100 Aura Accumulation into 1 Corruption Counter placed on this card (rounded down)\nOn the field and in the PAST, this card is also treated as \"Green Aura of Sakakris\"",
       "profiles": {
-        "CC": "When your opponent activates a card or effect, as Chain Link 3 or higher: send 1 Wind entity from your hand or entity zones to the PAST, pay 2000 Memories → Possessed ARISA this card from your Extra Deck, then absorb all Aura Accumulation on the field, converting every 100 Aura Accumulation into 1 Corruption Counter placed on this card (rounded down)\nOn the field and in the PAST, this card is also treated as \"Green Aura of Sakakris\"",
-        "BC": "When your opponent activates a card or effect, as Chain Link 3 or higher: send 1 Wind entity from your hand or entity zones to the PAST, pay 2000 Memories → Possessed ARISA this card from your Extra Deck, then absorb all Aura Accumulation on the field, converting every 100 Aura Accumulation into 1 Corruption Counter placed on this card (rounded down)\nOn the field and in the PAST, this card is also treated as \"Green Aura of Sakakris\"",
-        "CMC": "When your opponent activates a card or effect, as Chain Link 3 or higher: send 1 Wind entity from your hand or entity zones to the PAST, pay 2000 Memories → Possessed ARISA this card from your Extra Deck, then absorb all Aura Accumulation on the field, converting every 100 Aura Accumulation into 1 Corruption Counter placed on this card (rounded down)\nOn the field and in the PAST, this card is also treated as \"Green Aura of Sakakris\""
+        "CC": "When your opponent activates a card or effect, as Chain Link 3 or higher: send 1 Wind entity from your hand or entity zones to the PAST, pay 100 Memories → Possessed ARISA this card from your Extra Deck, then absorb all Aura Accumulation on the field, converting every 100 Aura Accumulation into 1 Corruption Counter placed on this card (rounded down)\nOn the field and in the PAST, this card is also treated as \"Green Aura of Sakakris\"",
+        "BC": "When your opponent activates a card or effect, as Chain Link 3 or higher: send 1 Wind entity from your hand or entity zones to the PAST, pay 100 Memories → Possessed ARISA this card from your Extra Deck, then absorb all Aura Accumulation on the field, converting every 100 Aura Accumulation into 1 Corruption Counter placed on this card (rounded down)\nOn the field and in the PAST, this card is also treated as \"Green Aura of Sakakris\"",
+        "CMC": "When your opponent activates a card or effect, as Chain Link 3 or higher: send 1 Wind entity from your hand or entity zones to the PAST, pay 100 Memories → Possessed ARISA this card from your Extra Deck, then absorb all Aura Accumulation on the field, converting every 100 Aura Accumulation into 1 Corruption Counter placed on this card (rounded down)\nOn the field and in the PAST, this card is also treated as \"Green Aura of Sakakris\""
       },
       "lore": "The desert gale of Sakakris meets industrial pressure chambers, converting untamed wind resonance into raw counter reserves.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/tommy-gun-green-aura-of-sakakris/"
@@ -66,15 +63,14 @@
       "category": "entity",
       "kind": "arisaPossessed",
       "faction": "sakakris",
-      "level": 7,
-      "atk": 1609,
-      "def": 200,
+      "level": 6,
+      "power": 78,
       "maxCircle": "CMC",
-      "effect": "When your opponent activates a card or effect, as Chain Link 3 or higher: send 1 Light entity from your hand or entity zones to the PAST, pay 2000 Memories → Possessed ARISA this card from your Extra Deck, then absorb all Aura Accumulation on the field, converting every 100 Aura Accumulation into 1 Corruption Counter placed on this card (rounded down)\nOn the field and in the PAST, this card is also treated as \"Silver Aura of Sakakris\"",
+      "effect": "When your opponent activates a card or effect, as Chain Link 3 or higher: send 1 Light entity from your hand or entity zones to the PAST, pay 100 Memories → Possessed ARISA this card from your Extra Deck, then absorb all Aura Accumulation on the field, converting every 100 Aura Accumulation into 1 Corruption Counter placed on this card (rounded down)\nOn the field and in the PAST, this card is also treated as \"Silver Aura of Sakakris\"",
       "profiles": {
-        "CC": "When your opponent activates a card or effect, as Chain Link 3 or higher: send 1 Light entity from your hand or entity zones to the PAST, pay 2000 Memories → Possessed ARISA this card from your Extra Deck, then absorb all Aura Accumulation on the field, converting every 100 Aura Accumulation into 1 Corruption Counter placed on this card (rounded down)\nOn the field and in the PAST, this card is also treated as \"Silver Aura of Sakakris\"",
-        "BC": "When your opponent activates a card or effect, as Chain Link 3 or higher: send 1 Light entity from your hand or entity zones to the PAST, pay 2000 Memories → Possessed ARISA this card from your Extra Deck, then absorb all Aura Accumulation on the field, converting every 100 Aura Accumulation into 1 Corruption Counter placed on this card (rounded down)\nOn the field and in the PAST, this card is also treated as \"Silver Aura of Sakakris\"",
-        "CMC": "When your opponent activates a card or effect, as Chain Link 3 or higher: send 1 Light entity from your hand or entity zones to the PAST, pay 2000 Memories → Possessed ARISA this card from your Extra Deck, then absorb all Aura Accumulation on the field, converting every 100 Aura Accumulation into 1 Corruption Counter placed on this card (rounded down)\nOn the field and in the PAST, this card is also treated as \"Silver Aura of Sakakris\""
+        "CC": "When your opponent activates a card or effect, as Chain Link 3 or higher: send 1 Light entity from your hand or entity zones to the PAST, pay 100 Memories → Possessed ARISA this card from your Extra Deck, then absorb all Aura Accumulation on the field, converting every 100 Aura Accumulation into 1 Corruption Counter placed on this card (rounded down)\nOn the field and in the PAST, this card is also treated as \"Silver Aura of Sakakris\"",
+        "BC": "When your opponent activates a card or effect, as Chain Link 3 or higher: send 1 Light entity from your hand or entity zones to the PAST, pay 100 Memories → Possessed ARISA this card from your Extra Deck, then absorb all Aura Accumulation on the field, converting every 100 Aura Accumulation into 1 Corruption Counter placed on this card (rounded down)\nOn the field and in the PAST, this card is also treated as \"Silver Aura of Sakakris\"",
+        "CMC": "When your opponent activates a card or effect, as Chain Link 3 or higher: send 1 Light entity from your hand or entity zones to the PAST, pay 100 Memories → Possessed ARISA this card from your Extra Deck, then absorb all Aura Accumulation on the field, converting every 100 Aura Accumulation into 1 Corruption Counter placed on this card (rounded down)\nOn the field and in the PAST, this card is also treated as \"Silver Aura of Sakakris\""
       },
       "lore": "Silverheart metalwork encases the pure Silver Aura, choking radiant halos into heavy containment barrels.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/tommy-gun-silver-aura-of-sakakris/"
@@ -85,15 +81,14 @@
       "category": "entity",
       "kind": "starFateErise",
       "faction": "hybrid",
-      "level": 8,
-      "atk": 1800,
-      "def": 1250,
+      "level": 7,
+      "power": 112,
       "maxCircle": "CC",
-      "effect": "STAR FATE ERISE Cost: 1 \"Blue Aura of Sakakris\" + 1 \"Green Aura of Sakakris\".\nWhen your opponent activates a card or effect, as Chain Link 3 or higher: shuffle 1 \"Blue Aura of Sakakris\" and 1 \"Green Aura of Sakakris\" from your field, hand or PAST into the Deck, pay 2000 Memories → Star Fate ERISE this card from your Erise Deck to an Entity Zone, then absorb all Aura Accumulation on the field\nOn the field and in the PAST, this card is also treated as \"Blue Aura of Sakakris\" and \"Green Aura of Sakakris\"\nThis card can be the entire material of \"Blue\" or \"Green\" ERISE or ARISA\nThis card can be the entire material of \"Star\" ERISE or ARISA requiring Water|Wind materials",
+      "effect": "STAR FATE ERISE Cost: 1 \"Blue Aura of Sakakris\" + 1 \"Green Aura of Sakakris\".\nWhen your opponent activates a card or effect, as Chain Link 3 or higher: shuffle 1 \"Blue Aura of Sakakris\" and 1 \"Green Aura of Sakakris\" from your field, hand or PAST into the Deck, pay 100 Memories → Star Fate ERISE this card from your Erise Deck to an Entity Zone, then absorb all Aura Accumulation on the field\nOn the field and in the PAST, this card is also treated as \"Blue Aura of Sakakris\" and \"Green Aura of Sakakris\"\nThis card can be the entire material of \"Blue\" or \"Green\" ERISE or ARISA\nThis card can be the entire material of \"Star\" ERISE or ARISA requiring Water|Wind materials",
       "profiles": {
-        "CC": "STAR FATE ERISE Cost: 1 \"Blue Aura of Sakakris\" + 1 \"Green Aura of Sakakris\".\nWhen your opponent activates a card or effect, as Chain Link 3 or higher: shuffle 1 \"Blue Aura of Sakakris\" and 1 \"Green Aura of Sakakris\" from your field, hand or PAST into the Deck, pay 2000 Memories → Star Fate ERISE this card from your Erise Deck to an Entity Zone, then absorb all Aura Accumulation on the field\nOn the field and in the PAST, this card is also treated as \"Blue Aura of Sakakris\" and \"Green Aura of Sakakris\"\nThis card can be the entire material of \"Blue\" or \"Green\" ERISE or ARISA\nThis card can be the entire material of \"Star\" ERISE or ARISA requiring Water|Wind materials",
-        "BC": "STAR FATE ERISE Cost: 1 \"Blue Aura of Sakakris\" + 1 \"Green Aura of Sakakris\".\nWhen your opponent activates a card or effect, as Chain Link 3 or higher: shuffle 1 \"Blue Aura of Sakakris\" and 1 \"Green Aura of Sakakris\" from your field, hand or PAST into the Deck, pay 2000 Memories → Star Fate ERISE this card from your Erise Deck to an Entity Zone, then absorb all Aura Accumulation on the field\nOn the field and in the PAST, this card is also treated as \"Blue Aura of Sakakris\" and \"Green Aura of Sakakris\"\nThis card can be the entire material of \"Blue\" or \"Green\" ERISE or ARISA\nThis card can be the entire material of \"Star\" ERISE or ARISA requiring Water|Wind materials",
-        "CMC": "STAR FATE ERISE Cost: 1 \"Blue Aura of Sakakris\" + 1 \"Green Aura of Sakakris\".\nWhen your opponent activates a card or effect, as Chain Link 3 or higher: shuffle 1 \"Blue Aura of Sakakris\" and 1 \"Green Aura of Sakakris\" from your field, hand or PAST into the Deck, pay 2000 Memories → Star Fate ERISE this card from your Erise Deck to an Entity Zone, then absorb all Aura Accumulation on the field\nOn the field and in the PAST, this card is also treated as \"Blue Aura of Sakakris\" and \"Green Aura of Sakakris\"\nThis card can be the entire material of \"Blue\" or \"Green\" ERISE or ARISA\nThis card can be the entire material of \"Star\" ERISE or ARISA requiring Water|Wind materials"
+        "CC": "STAR FATE ERISE Cost: 1 \"Blue Aura of Sakakris\" + 1 \"Green Aura of Sakakris\".\nWhen your opponent activates a card or effect, as Chain Link 3 or higher: shuffle 1 \"Blue Aura of Sakakris\" and 1 \"Green Aura of Sakakris\" from your field, hand or PAST into the Deck, pay 100 Memories → Star Fate ERISE this card from your Erise Deck to an Entity Zone, then absorb all Aura Accumulation on the field\nOn the field and in the PAST, this card is also treated as \"Blue Aura of Sakakris\" and \"Green Aura of Sakakris\"\nThis card can be the entire material of \"Blue\" or \"Green\" ERISE or ARISA\nThis card can be the entire material of \"Star\" ERISE or ARISA requiring Water|Wind materials",
+        "BC": "STAR FATE ERISE Cost: 1 \"Blue Aura of Sakakris\" + 1 \"Green Aura of Sakakris\".\nWhen your opponent activates a card or effect, as Chain Link 3 or higher: shuffle 1 \"Blue Aura of Sakakris\" and 1 \"Green Aura of Sakakris\" from your field, hand or PAST into the Deck, pay 100 Memories → Star Fate ERISE this card from your Erise Deck to an Entity Zone, then absorb all Aura Accumulation on the field\nOn the field and in the PAST, this card is also treated as \"Blue Aura of Sakakris\" and \"Green Aura of Sakakris\"\nThis card can be the entire material of \"Blue\" or \"Green\" ERISE or ARISA\nThis card can be the entire material of \"Star\" ERISE or ARISA requiring Water|Wind materials",
+        "CMC": "STAR FATE ERISE Cost: 1 \"Blue Aura of Sakakris\" + 1 \"Green Aura of Sakakris\".\nWhen your opponent activates a card or effect, as Chain Link 3 or higher: shuffle 1 \"Blue Aura of Sakakris\" and 1 \"Green Aura of Sakakris\" from your field, hand or PAST into the Deck, pay 100 Memories → Star Fate ERISE this card from your Erise Deck to an Entity Zone, then absorb all Aura Accumulation on the field\nOn the field and in the PAST, this card is also treated as \"Blue Aura of Sakakris\" and \"Green Aura of Sakakris\"\nThis card can be the entire material of \"Blue\" or \"Green\" ERISE or ARISA\nThis card can be the entire material of \"Star\" ERISE or ARISA requiring Water|Wind materials"
       },
       "lore": "Harmonising blue depths with green squalls, this Tommy Gun experiment siphons ambient battle aura to seed new corruption across the front.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/tommy-gun-blue-green-aura-of-sakakris/"
@@ -104,15 +99,14 @@
       "category": "entity",
       "kind": "starFateErise",
       "faction": "hybrid",
-      "level": 8,
-      "atk": 1500,
-      "def": 1250,
+      "level": 7,
+      "power": 112,
       "maxCircle": "BC",
-      "effect": "STAR FATE ERISE Cost: 1 \"Blue Aura of Sakakris\" + 1 \"Silver Aura of Sakakris\".\nWhen your opponent activates a card or effect, as Chain Link 3 or higher: shuffle 1 \"Blue Aura of Sakakris\" and 1 \"Silver Aura of Sakakris\" from your field, hand or PAST into the Deck, pay 2000 Memories → Star Fate ERISE this card from your Erise Deck to an Entity Zone, then absorb all Aura Accumulation on the field\nOn the field and in the PAST, this card is also treated as \"Blue Aura of Sakakris\" and \"Silver Aura of Sakakris\"\nThis card can be the entire material of \"Blue\" or \"Silver\" ERISE or ARISA\nThis card can be the entire material of \"Star\" ERISE or ARISA requiring Water|Light materials\nUses inherited Autonomous records; departure records remain available for inheritance\nAutonomous Pulse: when a chain reaches Chain Link 3, spend 200 Aura and replay a random record of this card by itself (use up that record), then remove Corruption Counters from 1 random entity your opponent controls equal to half the cards on the field (rounded down), then remove 2 Corruption Counters from that card",
+      "effect": "STAR FATE ERISE Cost: 1 \"Blue Aura of Sakakris\" + 1 \"Silver Aura of Sakakris\".\nWhen your opponent activates a card or effect, as Chain Link 3 or higher: shuffle 1 \"Blue Aura of Sakakris\" and 1 \"Silver Aura of Sakakris\" from your field, hand or PAST into the Deck, pay 100 Memories → Star Fate ERISE this card from your Erise Deck to an Entity Zone, then absorb all Aura Accumulation on the field\nOn the field and in the PAST, this card is also treated as \"Blue Aura of Sakakris\" and \"Silver Aura of Sakakris\"\nThis card can be the entire material of \"Blue\" or \"Silver\" ERISE or ARISA\nThis card can be the entire material of \"Star\" ERISE or ARISA requiring Water|Light materials\nAutonomous container: records nothing by itself, only the records inherited, moved, transcribed or filed into it; departure records remain available for inheritance\nAutonomous Pulse: when a chain reaches Chain Link 3, spend 200 Aura and replay a random record of this card by itself (use up that record), then remove Corruption Counters from 1 random entity your opponent controls equal to half the cards on the field (rounded down), then remove 2 Corruption Counters from that card",
       "profiles": {
-        "CC": "STAR FATE ERISE Cost: 1 \"Blue Aura of Sakakris\" + 1 \"Silver Aura of Sakakris\".\nWhen your opponent activates a card or effect, as Chain Link 3 or higher: shuffle 1 \"Blue Aura of Sakakris\" and 1 \"Silver Aura of Sakakris\" from your field, hand or PAST into the Deck, pay 2000 Memories → Star Fate ERISE this card from your Erise Deck to an Entity Zone, then absorb all Aura Accumulation on the field\nOn the field and in the PAST, this card is also treated as \"Blue Aura of Sakakris\" and \"Silver Aura of Sakakris\"\nThis card can be the entire material of \"Blue\" or \"Silver\" ERISE or ARISA\nThis card can be the entire material of \"Star\" ERISE or ARISA requiring Water|Light materials\nUses inherited Autonomous records; departure records remain available for inheritance",
-        "BC": "STAR FATE ERISE Cost: 1 \"Blue Aura of Sakakris\" + 1 \"Silver Aura of Sakakris\".\nWhen your opponent activates a card or effect, as Chain Link 3 or higher: shuffle 1 \"Blue Aura of Sakakris\" and 1 \"Silver Aura of Sakakris\" from your field, hand or PAST into the Deck, pay 2000 Memories → Star Fate ERISE this card from your Erise Deck to an Entity Zone, then absorb all Aura Accumulation on the field\nOn the field and in the PAST, this card is also treated as \"Blue Aura of Sakakris\" and \"Silver Aura of Sakakris\"\nThis card can be the entire material of \"Blue\" or \"Silver\" ERISE or ARISA\nThis card can be the entire material of \"Star\" ERISE or ARISA requiring Water|Light materials\nUses inherited Autonomous records; departure records remain available for inheritance\nAutonomous Pulse: when a chain reaches Chain Link 3, spend 200 Aura and replay a random record of this card by itself (use up that record), then remove Corruption Counters from 1 random entity your opponent controls equal to half the cards on the field (rounded down), then remove 2 Corruption Counters from that card",
-        "CMC": "STAR FATE ERISE Cost: 1 \"Blue Aura of Sakakris\" + 1 \"Silver Aura of Sakakris\".\nWhen your opponent activates a card or effect, as Chain Link 3 or higher: shuffle 1 \"Blue Aura of Sakakris\" and 1 \"Silver Aura of Sakakris\" from your field, hand or PAST into the Deck, pay 2000 Memories → Star Fate ERISE this card from your Erise Deck to an Entity Zone, then absorb all Aura Accumulation on the field\nOn the field and in the PAST, this card is also treated as \"Blue Aura of Sakakris\" and \"Silver Aura of Sakakris\"\nThis card can be the entire material of \"Blue\" or \"Silver\" ERISE or ARISA\nThis card can be the entire material of \"Star\" ERISE or ARISA requiring Water|Light materials\nUses inherited Autonomous records; departure records remain available for inheritance\nAutonomous Pulse: when a chain reaches Chain Link 3, spend 200 Aura and replay a random record of this card by itself (use up that record), then remove Corruption Counters from 1 random entity your opponent controls equal to half the cards on the field (rounded down), then remove 2 Corruption Counters from that card"
+        "CC": "STAR FATE ERISE Cost: 1 \"Blue Aura of Sakakris\" + 1 \"Silver Aura of Sakakris\".\nWhen your opponent activates a card or effect, as Chain Link 3 or higher: shuffle 1 \"Blue Aura of Sakakris\" and 1 \"Silver Aura of Sakakris\" from your field, hand or PAST into the Deck, pay 100 Memories → Star Fate ERISE this card from your Erise Deck to an Entity Zone, then absorb all Aura Accumulation on the field\nOn the field and in the PAST, this card is also treated as \"Blue Aura of Sakakris\" and \"Silver Aura of Sakakris\"\nThis card can be the entire material of \"Blue\" or \"Silver\" ERISE or ARISA\nThis card can be the entire material of \"Star\" ERISE or ARISA requiring Water|Light materials\nAutonomous container: records nothing by itself, only the records inherited, moved, transcribed or filed into it; departure records remain available for inheritance",
+        "BC": "STAR FATE ERISE Cost: 1 \"Blue Aura of Sakakris\" + 1 \"Silver Aura of Sakakris\".\nWhen your opponent activates a card or effect, as Chain Link 3 or higher: shuffle 1 \"Blue Aura of Sakakris\" and 1 \"Silver Aura of Sakakris\" from your field, hand or PAST into the Deck, pay 100 Memories → Star Fate ERISE this card from your Erise Deck to an Entity Zone, then absorb all Aura Accumulation on the field\nOn the field and in the PAST, this card is also treated as \"Blue Aura of Sakakris\" and \"Silver Aura of Sakakris\"\nThis card can be the entire material of \"Blue\" or \"Silver\" ERISE or ARISA\nThis card can be the entire material of \"Star\" ERISE or ARISA requiring Water|Light materials\nAutonomous container: records nothing by itself, only the records inherited, moved, transcribed or filed into it; departure records remain available for inheritance\nAutonomous Pulse: when a chain reaches Chain Link 3, spend 200 Aura and replay a random record of this card by itself (use up that record), then remove Corruption Counters from 1 random entity your opponent controls equal to half the cards on the field (rounded down), then remove 2 Corruption Counters from that card",
+        "CMC": "STAR FATE ERISE Cost: 1 \"Blue Aura of Sakakris\" + 1 \"Silver Aura of Sakakris\".\nWhen your opponent activates a card or effect, as Chain Link 3 or higher: shuffle 1 \"Blue Aura of Sakakris\" and 1 \"Silver Aura of Sakakris\" from your field, hand or PAST into the Deck, pay 100 Memories → Star Fate ERISE this card from your Erise Deck to an Entity Zone, then absorb all Aura Accumulation on the field\nOn the field and in the PAST, this card is also treated as \"Blue Aura of Sakakris\" and \"Silver Aura of Sakakris\"\nThis card can be the entire material of \"Blue\" or \"Silver\" ERISE or ARISA\nThis card can be the entire material of \"Star\" ERISE or ARISA requiring Water|Light materials\nAutonomous container: records nothing by itself, only the records inherited, moved, transcribed or filed into it; departure records remain available for inheritance\nAutonomous Pulse: when a chain reaches Chain Link 3, spend 200 Aura and replay a random record of this card by itself (use up that record), then remove Corruption Counters from 1 random entity your opponent controls equal to half the cards on the field (rounded down), then remove 2 Corruption Counters from that card"
       },
       "lore": "Blue wave currents chilled by silver refinement consume all ambient energy, stripping opposing entities of their accumulated corruption.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/tommy-gun-blue-silver-aura-of-sakakris/"
@@ -123,15 +117,14 @@
       "category": "entity",
       "kind": "starFateErise",
       "faction": "hybrid",
-      "level": 8,
-      "atk": 1250,
-      "def": 250,
+      "level": 7,
+      "power": 112,
       "maxCircle": "CC",
-      "effect": "STAR FATE ERISE Cost: 1 \"Red Aura of Sakakris\" + 1 \"Blue Aura of Sakakris\".\nWhen your opponent activates a card or effect, as Chain Link 3 or higher: shuffle 1 \"Red Aura of Sakakris\" and 1 \"Blue Aura of Sakakris\" from your field, hand or PAST into the Deck, pay 2000 Memories → Star Fate ERISE this card from your Erise Deck to an Entity Zone, then absorb all Aura Accumulation on the field\nOn the field and in the PAST, this card is also treated as \"Red Aura of Sakakris\" and \"Blue Aura of Sakakris\"\nThis card can be the entire material of \"Red\" or \"Blue\" ERISE or ARISA\nThis card can be the entire material of \"Star\" ERISE or ARISA requiring Fire|Water materials",
+      "effect": "STAR FATE ERISE Cost: 1 \"Red Aura of Sakakris\" + 1 \"Blue Aura of Sakakris\".\nWhen your opponent activates a card or effect, as Chain Link 3 or higher: shuffle 1 \"Red Aura of Sakakris\" and 1 \"Blue Aura of Sakakris\" from your field, hand or PAST into the Deck, pay 100 Memories → Star Fate ERISE this card from your Erise Deck to an Entity Zone, then absorb all Aura Accumulation on the field\nOn the field and in the PAST, this card is also treated as \"Red Aura of Sakakris\" and \"Blue Aura of Sakakris\"\nThis card can be the entire material of \"Red\" or \"Blue\" ERISE or ARISA\nThis card can be the entire material of \"Star\" ERISE or ARISA requiring Fire|Water materials",
       "profiles": {
-        "CC": "STAR FATE ERISE Cost: 1 \"Red Aura of Sakakris\" + 1 \"Blue Aura of Sakakris\".\nWhen your opponent activates a card or effect, as Chain Link 3 or higher: shuffle 1 \"Red Aura of Sakakris\" and 1 \"Blue Aura of Sakakris\" from your field, hand or PAST into the Deck, pay 2000 Memories → Star Fate ERISE this card from your Erise Deck to an Entity Zone, then absorb all Aura Accumulation on the field\nOn the field and in the PAST, this card is also treated as \"Red Aura of Sakakris\" and \"Blue Aura of Sakakris\"\nThis card can be the entire material of \"Red\" or \"Blue\" ERISE or ARISA\nThis card can be the entire material of \"Star\" ERISE or ARISA requiring Fire|Water materials",
-        "BC": "STAR FATE ERISE Cost: 1 \"Red Aura of Sakakris\" + 1 \"Blue Aura of Sakakris\".\nWhen your opponent activates a card or effect, as Chain Link 3 or higher: shuffle 1 \"Red Aura of Sakakris\" and 1 \"Blue Aura of Sakakris\" from your field, hand or PAST into the Deck, pay 2000 Memories → Star Fate ERISE this card from your Erise Deck to an Entity Zone, then absorb all Aura Accumulation on the field\nOn the field and in the PAST, this card is also treated as \"Red Aura of Sakakris\" and \"Blue Aura of Sakakris\"\nThis card can be the entire material of \"Red\" or \"Blue\" ERISE or ARISA\nThis card can be the entire material of \"Star\" ERISE or ARISA requiring Fire|Water materials",
-        "CMC": "STAR FATE ERISE Cost: 1 \"Red Aura of Sakakris\" + 1 \"Blue Aura of Sakakris\".\nWhen your opponent activates a card or effect, as Chain Link 3 or higher: shuffle 1 \"Red Aura of Sakakris\" and 1 \"Blue Aura of Sakakris\" from your field, hand or PAST into the Deck, pay 2000 Memories → Star Fate ERISE this card from your Erise Deck to an Entity Zone, then absorb all Aura Accumulation on the field\nOn the field and in the PAST, this card is also treated as \"Red Aura of Sakakris\" and \"Blue Aura of Sakakris\"\nThis card can be the entire material of \"Red\" or \"Blue\" ERISE or ARISA\nThis card can be the entire material of \"Star\" ERISE or ARISA requiring Fire|Water materials"
+        "CC": "STAR FATE ERISE Cost: 1 \"Red Aura of Sakakris\" + 1 \"Blue Aura of Sakakris\".\nWhen your opponent activates a card or effect, as Chain Link 3 or higher: shuffle 1 \"Red Aura of Sakakris\" and 1 \"Blue Aura of Sakakris\" from your field, hand or PAST into the Deck, pay 100 Memories → Star Fate ERISE this card from your Erise Deck to an Entity Zone, then absorb all Aura Accumulation on the field\nOn the field and in the PAST, this card is also treated as \"Red Aura of Sakakris\" and \"Blue Aura of Sakakris\"\nThis card can be the entire material of \"Red\" or \"Blue\" ERISE or ARISA\nThis card can be the entire material of \"Star\" ERISE or ARISA requiring Fire|Water materials",
+        "BC": "STAR FATE ERISE Cost: 1 \"Red Aura of Sakakris\" + 1 \"Blue Aura of Sakakris\".\nWhen your opponent activates a card or effect, as Chain Link 3 or higher: shuffle 1 \"Red Aura of Sakakris\" and 1 \"Blue Aura of Sakakris\" from your field, hand or PAST into the Deck, pay 100 Memories → Star Fate ERISE this card from your Erise Deck to an Entity Zone, then absorb all Aura Accumulation on the field\nOn the field and in the PAST, this card is also treated as \"Red Aura of Sakakris\" and \"Blue Aura of Sakakris\"\nThis card can be the entire material of \"Red\" or \"Blue\" ERISE or ARISA\nThis card can be the entire material of \"Star\" ERISE or ARISA requiring Fire|Water materials",
+        "CMC": "STAR FATE ERISE Cost: 1 \"Red Aura of Sakakris\" + 1 \"Blue Aura of Sakakris\".\nWhen your opponent activates a card or effect, as Chain Link 3 or higher: shuffle 1 \"Red Aura of Sakakris\" and 1 \"Blue Aura of Sakakris\" from your field, hand or PAST into the Deck, pay 100 Memories → Star Fate ERISE this card from your Erise Deck to an Entity Zone, then absorb all Aura Accumulation on the field\nOn the field and in the PAST, this card is also treated as \"Red Aura of Sakakris\" and \"Blue Aura of Sakakris\"\nThis card can be the entire material of \"Red\" or \"Blue\" ERISE or ARISA\nThis card can be the entire material of \"Star\" ERISE or ARISA requiring Fire|Water materials"
       },
       "lore": "Thermal shock chambers collide fire and water, turning stolen solar auras into devastating bursts that burn away the opponent’s future plans.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/tommy-gun-red-blue-aura-of-sakakris/"
@@ -142,15 +135,14 @@
       "category": "entity",
       "kind": "starFateErise",
       "faction": "hybrid",
-      "level": 8,
-      "atk": 1450,
-      "def": 676,
+      "level": 7,
+      "power": 112,
       "maxCircle": "CC",
-      "effect": "STAR FATE ERISE Cost: 1 \"Red Aura of Sakakris\" + 1 \"Green Aura of Sakakris\".\nWhen your opponent activates a card or effect, as Chain Link 3 or higher: shuffle 1 \"Red Aura of Sakakris\" and 1 \"Green Aura of Sakakris\" from your field, hand or PAST into the Deck, pay 2000 Memories → Star Fate ERISE this card from your Erise Deck to an Entity Zone, then absorb all Aura Accumulation on the field\nOn the field and in the PAST, this card is also treated as \"Red Aura of Sakakris\" and \"Green Aura of Sakakris\"\nThis card can be the entire material of \"Red\" or \"Green\" ERISE or ARISA\nThis card can be the entire material of \"Star\" ERISE or ARISA requiring Fire|Wind materials",
+      "effect": "STAR FATE ERISE Cost: 1 \"Red Aura of Sakakris\" + 1 \"Green Aura of Sakakris\".\nWhen your opponent activates a card or effect, as Chain Link 3 or higher: shuffle 1 \"Red Aura of Sakakris\" and 1 \"Green Aura of Sakakris\" from your field, hand or PAST into the Deck, pay 100 Memories → Star Fate ERISE this card from your Erise Deck to an Entity Zone, then absorb all Aura Accumulation on the field\nOn the field and in the PAST, this card is also treated as \"Red Aura of Sakakris\" and \"Green Aura of Sakakris\"\nThis card can be the entire material of \"Red\" or \"Green\" ERISE or ARISA\nThis card can be the entire material of \"Star\" ERISE or ARISA requiring Fire|Wind materials",
       "profiles": {
-        "CC": "STAR FATE ERISE Cost: 1 \"Red Aura of Sakakris\" + 1 \"Green Aura of Sakakris\".\nWhen your opponent activates a card or effect, as Chain Link 3 or higher: shuffle 1 \"Red Aura of Sakakris\" and 1 \"Green Aura of Sakakris\" from your field, hand or PAST into the Deck, pay 2000 Memories → Star Fate ERISE this card from your Erise Deck to an Entity Zone, then absorb all Aura Accumulation on the field\nOn the field and in the PAST, this card is also treated as \"Red Aura of Sakakris\" and \"Green Aura of Sakakris\"\nThis card can be the entire material of \"Red\" or \"Green\" ERISE or ARISA\nThis card can be the entire material of \"Star\" ERISE or ARISA requiring Fire|Wind materials",
-        "BC": "STAR FATE ERISE Cost: 1 \"Red Aura of Sakakris\" + 1 \"Green Aura of Sakakris\".\nWhen your opponent activates a card or effect, as Chain Link 3 or higher: shuffle 1 \"Red Aura of Sakakris\" and 1 \"Green Aura of Sakakris\" from your field, hand or PAST into the Deck, pay 2000 Memories → Star Fate ERISE this card from your Erise Deck to an Entity Zone, then absorb all Aura Accumulation on the field\nOn the field and in the PAST, this card is also treated as \"Red Aura of Sakakris\" and \"Green Aura of Sakakris\"\nThis card can be the entire material of \"Red\" or \"Green\" ERISE or ARISA\nThis card can be the entire material of \"Star\" ERISE or ARISA requiring Fire|Wind materials",
-        "CMC": "STAR FATE ERISE Cost: 1 \"Red Aura of Sakakris\" + 1 \"Green Aura of Sakakris\".\nWhen your opponent activates a card or effect, as Chain Link 3 or higher: shuffle 1 \"Red Aura of Sakakris\" and 1 \"Green Aura of Sakakris\" from your field, hand or PAST into the Deck, pay 2000 Memories → Star Fate ERISE this card from your Erise Deck to an Entity Zone, then absorb all Aura Accumulation on the field\nOn the field and in the PAST, this card is also treated as \"Red Aura of Sakakris\" and \"Green Aura of Sakakris\"\nThis card can be the entire material of \"Red\" or \"Green\" ERISE or ARISA\nThis card can be the entire material of \"Star\" ERISE or ARISA requiring Fire|Wind materials"
+        "CC": "STAR FATE ERISE Cost: 1 \"Red Aura of Sakakris\" + 1 \"Green Aura of Sakakris\".\nWhen your opponent activates a card or effect, as Chain Link 3 or higher: shuffle 1 \"Red Aura of Sakakris\" and 1 \"Green Aura of Sakakris\" from your field, hand or PAST into the Deck, pay 100 Memories → Star Fate ERISE this card from your Erise Deck to an Entity Zone, then absorb all Aura Accumulation on the field\nOn the field and in the PAST, this card is also treated as \"Red Aura of Sakakris\" and \"Green Aura of Sakakris\"\nThis card can be the entire material of \"Red\" or \"Green\" ERISE or ARISA\nThis card can be the entire material of \"Star\" ERISE or ARISA requiring Fire|Wind materials",
+        "BC": "STAR FATE ERISE Cost: 1 \"Red Aura of Sakakris\" + 1 \"Green Aura of Sakakris\".\nWhen your opponent activates a card or effect, as Chain Link 3 or higher: shuffle 1 \"Red Aura of Sakakris\" and 1 \"Green Aura of Sakakris\" from your field, hand or PAST into the Deck, pay 100 Memories → Star Fate ERISE this card from your Erise Deck to an Entity Zone, then absorb all Aura Accumulation on the field\nOn the field and in the PAST, this card is also treated as \"Red Aura of Sakakris\" and \"Green Aura of Sakakris\"\nThis card can be the entire material of \"Red\" or \"Green\" ERISE or ARISA\nThis card can be the entire material of \"Star\" ERISE or ARISA requiring Fire|Wind materials",
+        "CMC": "STAR FATE ERISE Cost: 1 \"Red Aura of Sakakris\" + 1 \"Green Aura of Sakakris\".\nWhen your opponent activates a card or effect, as Chain Link 3 or higher: shuffle 1 \"Red Aura of Sakakris\" and 1 \"Green Aura of Sakakris\" from your field, hand or PAST into the Deck, pay 100 Memories → Star Fate ERISE this card from your Erise Deck to an Entity Zone, then absorb all Aura Accumulation on the field\nOn the field and in the PAST, this card is also treated as \"Red Aura of Sakakris\" and \"Green Aura of Sakakris\"\nThis card can be the entire material of \"Red\" or \"Green\" ERISE or ARISA\nThis card can be the entire material of \"Star\" ERISE or ARISA requiring Fire|Wind materials"
       },
       "lore": "Flame fanned by storm gales feeds frantic overdrive, forcing opposing lines to draw too fast beneath relentless gun smoke.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/tommy-gun-red-green-aura-of-sakakris/"
@@ -161,15 +153,14 @@
       "category": "entity",
       "kind": "starFateErise",
       "faction": "hybrid",
-      "level": 8,
-      "atk": 1777,
-      "def": 777,
+      "level": 7,
+      "power": 112,
       "maxCircle": "CC",
-      "effect": "STAR FATE ERISE Cost: 1 \"Red Aura of Sakakris\" + 1 \"Silver Aura of Sakakris\".\nWhen your opponent activates a card or effect, as Chain Link 3 or higher: shuffle 1 \"Red Aura of Sakakris\" and 1 \"Silver Aura of Sakakris\" from your field, hand or PAST into the Deck, pay 2000 Memories → Star Fate ERISE this card from your Erise Deck to an Entity Zone, then absorb all Aura Accumulation on the field\nOn the field and in the PAST, this card is also treated as \"Red Aura of Sakakris\" and \"Silver Aura of Sakakris\"\nThis card can be the entire material of \"Red\" or \"Silver\" ERISE or ARISA\nThis card can be the entire material of \"Star\" ERISE or ARISA requiring Fire|Light materials",
+      "effect": "STAR FATE ERISE Cost: 1 \"Red Aura of Sakakris\" + 1 \"Silver Aura of Sakakris\".\nWhen your opponent activates a card or effect, as Chain Link 3 or higher: shuffle 1 \"Red Aura of Sakakris\" and 1 \"Silver Aura of Sakakris\" from your field, hand or PAST into the Deck, pay 100 Memories → Star Fate ERISE this card from your Erise Deck to an Entity Zone, then absorb all Aura Accumulation on the field\nOn the field and in the PAST, this card is also treated as \"Red Aura of Sakakris\" and \"Silver Aura of Sakakris\"\nThis card can be the entire material of \"Red\" or \"Silver\" ERISE or ARISA\nThis card can be the entire material of \"Star\" ERISE or ARISA requiring Fire|Light materials",
       "profiles": {
-        "CC": "STAR FATE ERISE Cost: 1 \"Red Aura of Sakakris\" + 1 \"Silver Aura of Sakakris\".\nWhen your opponent activates a card or effect, as Chain Link 3 or higher: shuffle 1 \"Red Aura of Sakakris\" and 1 \"Silver Aura of Sakakris\" from your field, hand or PAST into the Deck, pay 2000 Memories → Star Fate ERISE this card from your Erise Deck to an Entity Zone, then absorb all Aura Accumulation on the field\nOn the field and in the PAST, this card is also treated as \"Red Aura of Sakakris\" and \"Silver Aura of Sakakris\"\nThis card can be the entire material of \"Red\" or \"Silver\" ERISE or ARISA\nThis card can be the entire material of \"Star\" ERISE or ARISA requiring Fire|Light materials",
-        "BC": "STAR FATE ERISE Cost: 1 \"Red Aura of Sakakris\" + 1 \"Silver Aura of Sakakris\".\nWhen your opponent activates a card or effect, as Chain Link 3 or higher: shuffle 1 \"Red Aura of Sakakris\" and 1 \"Silver Aura of Sakakris\" from your field, hand or PAST into the Deck, pay 2000 Memories → Star Fate ERISE this card from your Erise Deck to an Entity Zone, then absorb all Aura Accumulation on the field\nOn the field and in the PAST, this card is also treated as \"Red Aura of Sakakris\" and \"Silver Aura of Sakakris\"\nThis card can be the entire material of \"Red\" or \"Silver\" ERISE or ARISA\nThis card can be the entire material of \"Star\" ERISE or ARISA requiring Fire|Light materials",
-        "CMC": "STAR FATE ERISE Cost: 1 \"Red Aura of Sakakris\" + 1 \"Silver Aura of Sakakris\".\nWhen your opponent activates a card or effect, as Chain Link 3 or higher: shuffle 1 \"Red Aura of Sakakris\" and 1 \"Silver Aura of Sakakris\" from your field, hand or PAST into the Deck, pay 2000 Memories → Star Fate ERISE this card from your Erise Deck to an Entity Zone, then absorb all Aura Accumulation on the field\nOn the field and in the PAST, this card is also treated as \"Red Aura of Sakakris\" and \"Silver Aura of Sakakris\"\nThis card can be the entire material of \"Red\" or \"Silver\" ERISE or ARISA\nThis card can be the entire material of \"Star\" ERISE or ARISA requiring Fire|Light materials"
+        "CC": "STAR FATE ERISE Cost: 1 \"Red Aura of Sakakris\" + 1 \"Silver Aura of Sakakris\".\nWhen your opponent activates a card or effect, as Chain Link 3 or higher: shuffle 1 \"Red Aura of Sakakris\" and 1 \"Silver Aura of Sakakris\" from your field, hand or PAST into the Deck, pay 100 Memories → Star Fate ERISE this card from your Erise Deck to an Entity Zone, then absorb all Aura Accumulation on the field\nOn the field and in the PAST, this card is also treated as \"Red Aura of Sakakris\" and \"Silver Aura of Sakakris\"\nThis card can be the entire material of \"Red\" or \"Silver\" ERISE or ARISA\nThis card can be the entire material of \"Star\" ERISE or ARISA requiring Fire|Light materials",
+        "BC": "STAR FATE ERISE Cost: 1 \"Red Aura of Sakakris\" + 1 \"Silver Aura of Sakakris\".\nWhen your opponent activates a card or effect, as Chain Link 3 or higher: shuffle 1 \"Red Aura of Sakakris\" and 1 \"Silver Aura of Sakakris\" from your field, hand or PAST into the Deck, pay 100 Memories → Star Fate ERISE this card from your Erise Deck to an Entity Zone, then absorb all Aura Accumulation on the field\nOn the field and in the PAST, this card is also treated as \"Red Aura of Sakakris\" and \"Silver Aura of Sakakris\"\nThis card can be the entire material of \"Red\" or \"Silver\" ERISE or ARISA\nThis card can be the entire material of \"Star\" ERISE or ARISA requiring Fire|Light materials",
+        "CMC": "STAR FATE ERISE Cost: 1 \"Red Aura of Sakakris\" + 1 \"Silver Aura of Sakakris\".\nWhen your opponent activates a card or effect, as Chain Link 3 or higher: shuffle 1 \"Red Aura of Sakakris\" and 1 \"Silver Aura of Sakakris\" from your field, hand or PAST into the Deck, pay 100 Memories → Star Fate ERISE this card from your Erise Deck to an Entity Zone, then absorb all Aura Accumulation on the field\nOn the field and in the PAST, this card is also treated as \"Red Aura of Sakakris\" and \"Silver Aura of Sakakris\"\nThis card can be the entire material of \"Red\" or \"Silver\" ERISE or ARISA\nThis card can be the entire material of \"Star\" ERISE or ARISA requiring Fire|Light materials"
       },
       "lore": "White-hot heat and tempered silver incinerate remnants of former battles, scouring the opponent’s past of all usable wreckage.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/tommy-gun-red-silver-aura-of-sakakris/"
@@ -181,16 +172,15 @@
       "kind": "arisaResonant",
       "faction": "sakakris",
       "level": 2,
-      "atk": 2001,
-      "def": 1821,
-      "maxCircle": "CC",
+      "power": 40,
+      "maxCircle": "CMC",
       "effect": "RESONANT ARISA Cost: 1 \"Awangan\" + 1 Light entity.\nQuick Effect (twice per turn): remove 2 Corruption Counters from the field → equip up to 2 \"Sakakris\" ARISAs from your PAST to this card",
       "profiles": {
-        "CC": "RESONANT ARISA Cost: 1 \"Awangan\" + 1 Light entity.\nQuick Effect (twice per turn): remove 2 Corruption Counters from the field → equip up to 2 \"Sakakris\" ARISAs from your PAST to this card",
+        "CC": "RESONANT ARISA Cost: 1 \"Awangan\" + 1 Light entity.",
         "BC": "RESONANT ARISA Cost: 1 \"Awangan\" + 1 Light entity.\nQuick Effect (twice per turn): remove 2 Corruption Counters from the field → equip up to 2 \"Sakakris\" ARISAs from your PAST to this card",
         "CMC": "RESONANT ARISA Cost: 1 \"Awangan\" + 1 Light entity.\nQuick Effect (twice per turn): remove 2 Corruption Counters from the field → equip up to 2 \"Sakakris\" ARISAs from your PAST to this card"
       },
-      "lore": "",
+      "lore": "Awangan sat in the sandstone stillness until he could feel the corruption move with his breath. Behind him, the Body Aura held its shape as the last of the light left the cave.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/awangan-meditation-of-body-aura-of-sakakris/"
     },
     {
@@ -200,16 +190,15 @@
       "kind": "arisaResonant",
       "faction": "floranette",
       "level": 3,
-      "atk": 2301,
-      "def": 1540,
-      "maxCircle": "BC",
+      "power": 60,
+      "maxCircle": "CMC",
       "effect": "RESONANT ARISA Cost: 1 \"Tommy Gun\" + 1 \"Tommy Gun\" + 1 \"Tommy Gun\".\nWhen your opponent activates an entity effect (once per turn) → equip 1 \"Tommy Gun\" Possessed ARISA from your PAST, banished cards or Extra Deck to this card\nWhen your opponent activates a Caster (once per turn) → equip 1 \"Tommy Gun\" Star Fate ERISE (except \"Star\" cards) from your PAST, banished cards or Erise Deck to this card",
       "profiles": {
         "CC": "RESONANT ARISA Cost: 1 \"Tommy Gun\" + 1 \"Tommy Gun\" + 1 \"Tommy Gun\".\nWhen your opponent activates an entity effect (once per turn) → equip 1 \"Tommy Gun\" Possessed ARISA from your PAST, banished cards or Extra Deck to this card",
         "BC": "RESONANT ARISA Cost: 1 \"Tommy Gun\" + 1 \"Tommy Gun\" + 1 \"Tommy Gun\".\nWhen your opponent activates an entity effect (once per turn) → equip 1 \"Tommy Gun\" Possessed ARISA from your PAST, banished cards or Extra Deck to this card\nWhen your opponent activates a Caster (once per turn) → equip 1 \"Tommy Gun\" Star Fate ERISE (except \"Star\" cards) from your PAST, banished cards or Erise Deck to this card",
         "CMC": "RESONANT ARISA Cost: 1 \"Tommy Gun\" + 1 \"Tommy Gun\" + 1 \"Tommy Gun\".\nWhen your opponent activates an entity effect (once per turn) → equip 1 \"Tommy Gun\" Possessed ARISA from your PAST, banished cards or Extra Deck to this card\nWhen your opponent activates a Caster (once per turn) → equip 1 \"Tommy Gun\" Star Fate ERISE (except \"Star\" cards) from your PAST, banished cards or Erise Deck to this card"
       },
-      "lore": "",
+      "lore": "Once, Fatina ran whenever strangers started shouting about her family. Now she sits under a green Star halo with a place of her own in the Tommy Gun workshop.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/captain-fatina-of-tommy-gun-2-0/"
     },
     {
@@ -219,16 +208,15 @@
       "kind": "arisaResonant",
       "faction": "floranette",
       "level": 2,
-      "atk": 1390,
-      "def": 1800,
-      "maxCircle": "CC",
+      "power": 40,
+      "maxCircle": "CMC",
       "effect": "RESONANT ARISA Cost: 1 \"Tommy Gun\" + 1 \"Tommy Gun\".\nWhen your opponent activates an entity effect (once per turn) → negate the effects of that card, and if you do, ARISA 1 \"Tommy Gun\" card (except \"Star\" cards, only Possessed ARISA or Star Fate ERISE) at random from your support zones",
       "profiles": {
         "CC": "RESONANT ARISA Cost: 1 \"Tommy Gun\" + 1 \"Tommy Gun\".\nWhen your opponent activates an entity effect (once per turn) → negate the effects of that card, and if you do, ARISA 1 \"Tommy Gun\" card (except \"Star\" cards, only Possessed ARISA or Star Fate ERISE) at random from your support zones",
         "BC": "RESONANT ARISA Cost: 1 \"Tommy Gun\" + 1 \"Tommy Gun\".\nWhen your opponent activates an entity effect (once per turn) → negate the effects of that card, and if you do, ARISA 1 \"Tommy Gun\" card (except \"Star\" cards, only Possessed ARISA or Star Fate ERISE) at random from your support zones",
         "CMC": "RESONANT ARISA Cost: 1 \"Tommy Gun\" + 1 \"Tommy Gun\".\nWhen your opponent activates an entity effect (once per turn) → negate the effects of that card, and if you do, ARISA 1 \"Tommy Gun\" card (except \"Star\" cards, only Possessed ARISA or Star Fate ERISE) at random from your support zones"
       },
-      "lore": "",
+      "lore": "Zig Gloria let the blue ring run while she sank into the red chair. For once, a Tommy Gun test could finish while its operator put her feet up.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/zig-gloria-of-tommy-gun-2-0/"
     },
     {
@@ -237,9 +225,8 @@
       "category": "entity",
       "kind": "blessedErise",
       "faction": "floranette",
-      "level": 3,
-      "atk": 1700,
-      "def": 2000,
+      "level": 4,
+      "power": 60,
       "maxCircle": "CC",
       "effect": "BLESSED ERISE Cost: 1 \"Tommy Gun\".\nQuick Effect, as Chain Link 2 or higher (once per turn) → ARISA 1 \"Tommy Gun 2.0\" entity at random from your Extra Deck\nIf this card is sent to the PAST (once per turn) → shuffle this card into the Deck, then Special ARISE 1 \"Tommy Gun\" normal entity at random from your Deck, PAST or banished cards",
       "profiles": {
@@ -247,8 +234,26 @@
         "BC": "BLESSED ERISE Cost: 1 \"Tommy Gun\".\nQuick Effect, as Chain Link 2 or higher (once per turn) → ARISA 1 \"Tommy Gun 2.0\" entity at random from your Extra Deck\nIf this card is sent to the PAST (once per turn) → shuffle this card into the Deck, then Special ARISE 1 \"Tommy Gun\" normal entity at random from your Deck, PAST or banished cards",
         "CMC": "BLESSED ERISE Cost: 1 \"Tommy Gun\".\nQuick Effect, as Chain Link 2 or higher (once per turn) → ARISA 1 \"Tommy Gun 2.0\" entity at random from your Extra Deck\nIf this card is sent to the PAST (once per turn) → shuffle this card into the Deck, then Special ARISE 1 \"Tommy Gun\" normal entity at random from your Deck, PAST or banished cards"
       },
-      "lore": "",
+      "lore": "Hayley’s daughter sat with green light above her and blue light at her hand. Both stayed steady as she settled into the seat and let the workshop carry on around her.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/hayley-the-first-of-tommy-gun-2-0/"
+    },
+    {
+      "id": "kubaba-calliope-of-leon-s-disciple",
+      "name": "Kubaba of Leon's Disciple",
+      "category": "entity",
+      "kind": "arisaErosion",
+      "faction": "hybrid",
+      "level": 3,
+      "power": 39,
+      "maxCircle": "CMC",
+      "effect": "When an Autonomous on your field records or replays an effect (once per turn) → equip 1 normal entity from your opponent's PAST to this card\nRune Weapon (Main Phase) (once per turn): send 1 entity in your support zones to the PAST (a card equipped to this card can be the one) → choose 1 entity equipped to this card and trigger 1 of its printed effects as this card's own (its own costs are not paid, and it names no card, archetype or nation)",
+      "profiles": {
+        "CC": "",
+        "BC": "When an Autonomous on your field records or replays an effect (once per turn) → equip 1 normal entity from your opponent's PAST to this card",
+        "CMC": "When an Autonomous on your field records or replays an effect (once per turn) → equip 1 normal entity from your opponent's PAST to this card\nRune Weapon (Main Phase) (once per turn): send 1 entity in your support zones to the PAST (a card equipped to this card can be the one) → choose 1 entity equipped to this card and trigger 1 of its printed effects as this card's own (its own costs are not paid, and it names no card, archetype or nation)"
+      },
+      "lore": "She participated in Rais the Second's faction in going against other oligarchs that compete for the vacant seat of top in Darkmagia while she's still a 7 year old. After the death of her teacher Rais took her as the new wife along with Inanna. Mother to Aisya the Second which she named after the person she admire the most after Leon which is Aisya the First. ",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/kubaba-calliope-of-leon-s-disciple/"
     }
   ]
 }

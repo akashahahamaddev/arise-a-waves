@@ -10,14 +10,13 @@
       "kind": "arisaErosion",
       "faction": "syndica",
       "level": 6,
-      "atk": 1530,
-      "def": 1360,
+      "power": 78,
       "maxCircle": "CMC",
-      "effect": "Quick Effect (twice per turn) → choose Floranette Acceptance, Floranette Sorrow or Floranette Berserker Cult in your hand, Deck or PAST; apply its operative effect as this card’s own effect\nIf this card is sent to the PAST, banished or returned to your Extra Deck (once per turn) → revive 1 \"Malphas\" card (only Possessed ARISA or Blessed ERISE) from your Extra Deck, PAST or Erise Deck by its Normal / Sacrificial ARISE, Possessed / Erosion ARISA or Blessed / Star Fate ERISE kind, ignoring its summoning conditions",
+      "effect": "Quick Effect (twice per turn) → choose 1 \"Floranette Acceptance\", \"Floranette Sorrow\" or \"Floranette Berserker Cult\" card from your hand, Deck or PAST; apply its effect as this card’s own effect\nIf this card is sent to the PAST, banished or returned to your Extra Deck (once per turn) → revive 1 \"Malphas\" card (only Possessed ARISA or Blessed ERISE) from your Extra Deck, PAST or Erise Deck by its Normal / Sacrificial ARISE, Possessed / Erosion ARISA or Blessed / Star Fate ERISE kind, ignoring its summoning conditions",
       "profiles": {
-        "CC": "Quick Effect (twice per turn) → choose Floranette Acceptance, Floranette Sorrow or Floranette Berserker Cult in your hand, Deck or PAST; apply its operative effect as this card’s own effect",
-        "BC": "Quick Effect (twice per turn) → choose Floranette Acceptance, Floranette Sorrow or Floranette Berserker Cult in your hand, Deck or PAST; apply its operative effect as this card’s own effect\nIf this card is sent to the PAST, banished or returned to your Extra Deck (once per turn) → revive 1 \"Malphas\" card (only Possessed ARISA or Blessed ERISE) from your Extra Deck, PAST or Erise Deck by its Normal / Sacrificial ARISE, Possessed / Erosion ARISA or Blessed / Star Fate ERISE kind, ignoring its summoning conditions",
-        "CMC": "Quick Effect (twice per turn) → choose Floranette Acceptance, Floranette Sorrow or Floranette Berserker Cult in your hand, Deck or PAST; apply its operative effect as this card’s own effect\nIf this card is sent to the PAST, banished or returned to your Extra Deck (once per turn) → revive 1 \"Malphas\" card (only Possessed ARISA or Blessed ERISE) from your Extra Deck, PAST or Erise Deck by its Normal / Sacrificial ARISE, Possessed / Erosion ARISA or Blessed / Star Fate ERISE kind, ignoring its summoning conditions"
+        "CC": "Quick Effect (twice per turn) → choose 1 \"Floranette Acceptance\", \"Floranette Sorrow\" or \"Floranette Berserker Cult\" card from your hand, Deck or PAST; apply its effect as this card’s own effect",
+        "BC": "Quick Effect (twice per turn) → choose 1 \"Floranette Acceptance\", \"Floranette Sorrow\" or \"Floranette Berserker Cult\" card from your hand, Deck or PAST; apply its effect as this card’s own effect\nIf this card is sent to the PAST, banished or returned to your Extra Deck (once per turn) → revive 1 \"Malphas\" card (only Possessed ARISA or Blessed ERISE) from your Extra Deck, PAST or Erise Deck by its Normal / Sacrificial ARISE, Possessed / Erosion ARISA or Blessed / Star Fate ERISE kind, ignoring its summoning conditions",
+        "CMC": "Quick Effect (twice per turn) → choose 1 \"Floranette Acceptance\", \"Floranette Sorrow\" or \"Floranette Berserker Cult\" card from your hand, Deck or PAST; apply its effect as this card’s own effect\nIf this card is sent to the PAST, banished or returned to your Extra Deck (once per turn) → revive 1 \"Malphas\" card (only Possessed ARISA or Blessed ERISE) from your Extra Deck, PAST or Erise Deck by its Normal / Sacrificial ARISE, Possessed / Erosion ARISA or Blessed / Star Fate ERISE kind, ignoring its summoning conditions"
       },
       "lore": "Malphas works on a customer's blazing hair in a Syndica salon, treating the old kingdom's flame with the familiar care of a stylist.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/corrupted-malphas-the-hair-flame-stylist/"
@@ -28,15 +27,14 @@
       "category": "entity",
       "kind": "starFateErise",
       "faction": "syndica",
-      "level": 8,
-      "atk": 1650,
-      "def": 1400,
+      "level": 7,
+      "power": 112,
       "maxCircle": "CMC",
-      "effect": "STAR FATE ERISE Cost: 1 \"Gloria Janet, the Tommy Gun Innovator\" + 1 \"Blue Aura of Sakakris\".\nQuick Effect, as Chain Link 3 or higher (once per turn, by name) → add up to 2 \"Tommy Gun\" cards (except this card’s name) with different names from your Deck or PAST to your hand\nQuick Effect, as Chain Link 3 or higher (once per turn, by name) → place 4 Corruption Counters on 1 entity (except ERISE) you control",
+      "effect": "STAR FATE ERISE Cost: 1 \"Gloria Janet, the Tommy Gun Innovator\" + 1 \"Blue Aura of Sakakris\".\nQuick Effect, as Chain Link 3 or higher (once per turn, by name) → add up to 2 \"Tommy Gun\" cards (except this card’s name) with different names from your Deck or PAST to your hand\nIts Star Fate ERISE materials can be taken from your entity zones or support zones\nWhile you control 2 or more \"Syndica\" entities, this card gains 20 Power",
       "profiles": {
-        "CC": "STAR FATE ERISE Cost: 1 \"Gloria Janet, the Tommy Gun Innovator\" + 1 \"Blue Aura of Sakakris\".",
-        "BC": "STAR FATE ERISE Cost: 1 \"Gloria Janet, the Tommy Gun Innovator\" + 1 \"Blue Aura of Sakakris\".",
-        "CMC": "STAR FATE ERISE Cost: 1 \"Gloria Janet, the Tommy Gun Innovator\" + 1 \"Blue Aura of Sakakris\".\nQuick Effect, as Chain Link 3 or higher (once per turn, by name) → add up to 2 \"Tommy Gun\" cards (except this card’s name) with different names from your Deck or PAST to your hand\nQuick Effect, as Chain Link 3 or higher (once per turn, by name) → place 4 Corruption Counters on 1 entity (except ERISE) you control"
+        "CC": "STAR FATE ERISE Cost: 1 \"Gloria Janet, the Tommy Gun Innovator\" + 1 \"Blue Aura of Sakakris\".\nIts Star Fate ERISE materials can be taken from your entity zones or support zones\nWhile you control 2 or more \"Syndica\" entities, this card gains 20 Power",
+        "BC": "STAR FATE ERISE Cost: 1 \"Gloria Janet, the Tommy Gun Innovator\" + 1 \"Blue Aura of Sakakris\".\nIts Star Fate ERISE materials can be taken from your entity zones or support zones\nWhile you control 2 or more \"Syndica\" entities, this card gains 20 Power",
+        "CMC": "STAR FATE ERISE Cost: 1 \"Gloria Janet, the Tommy Gun Innovator\" + 1 \"Blue Aura of Sakakris\".\nQuick Effect, as Chain Link 3 or higher (once per turn, by name) → add up to 2 \"Tommy Gun\" cards (except this card’s name) with different names from your Deck or PAST to your hand\nIts Star Fate ERISE materials can be taken from your entity zones or support zones\nWhile you control 2 or more \"Syndica\" entities, this card gains 20 Power"
       },
       "lore": "Gloria builds the weapons that keep Tommy Gun in business. As a descendant of Janet, Merrli's clone, she faces persecution for the Blue Blood Army's legacy. Star Mode combines Halo technology with the stolen Red and Blue Auras of Sakakris, made possible with Jack, Kate and Cloey Silverheart's help.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/gloria-janet-of-the-tommy-gun-star-mode/"
@@ -47,15 +45,14 @@
       "category": "entity",
       "kind": "normal",
       "faction": "syndica",
-      "level": 4,
-      "atk": 1185,
-      "def": 985,
+      "level": 3,
+      "power": 30,
       "maxCircle": "BC",
-      "effect": "If this card is Normal or Special ARISEd (once per turn, by name) → add 1 \"Tommy Gun\" card (except this card’s name) from your Deck to your hand\nMain Phase (once per turn, by name) → place 2 Corruption Counters on 1 entity (except ERISE) you control",
+      "effect": "If this card is Normal or Special ARISEd (once per turn, by name) → add 1 \"Tommy Gun\" card (except this card’s name) from your Deck to your hand\nWhile you control 2 or more \"Syndica\" entities, this card gains 20 Power",
       "profiles": {
         "CC": "If this card is Normal or Special ARISEd (once per turn, by name) → add 1 \"Tommy Gun\" card (except this card’s name) from your Deck to your hand",
-        "BC": "If this card is Normal or Special ARISEd (once per turn, by name) → add 1 \"Tommy Gun\" card (except this card’s name) from your Deck to your hand\nMain Phase (once per turn, by name) → place 2 Corruption Counters on 1 entity (except ERISE) you control",
-        "CMC": "If this card is Normal or Special ARISEd (once per turn, by name) → add 1 \"Tommy Gun\" card (except this card’s name) from your Deck to your hand\nMain Phase (once per turn, by name) → place 2 Corruption Counters on 1 entity (except ERISE) you control"
+        "BC": "If this card is Normal or Special ARISEd (once per turn, by name) → add 1 \"Tommy Gun\" card (except this card’s name) from your Deck to your hand\nWhile you control 2 or more \"Syndica\" entities, this card gains 20 Power",
+        "CMC": "If this card is Normal or Special ARISEd (once per turn, by name) → add 1 \"Tommy Gun\" card (except this card’s name) from your Deck to your hand\nWhile you control 2 or more \"Syndica\" entities, this card gains 20 Power"
       },
       "lore": "Gloria builds the weapons that keep Tommy Gun in business. As a descendant of Janet, Merrli's clone, she faces persecution for the Blue Blood Army's legacy.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/gloria-janet-the-tommy-gun-innovator/"
@@ -66,15 +63,14 @@
       "category": "entity",
       "kind": "starFateErise",
       "faction": "syndica",
-      "level": 8,
-      "atk": 1700,
-      "def": 1250,
+      "level": 7,
+      "power": 112,
       "maxCircle": "CMC",
-      "effect": "STAR FATE ERISE Cost: 1 \"Gulotone the First Havnis, the Tommy Gun Operator\" + 1 \"Red Aura of Sakakris\" + 1 \"Blue Aura of Sakakris\".\nQuick Effect, as Chain Link 3 or higher (once per turn, by name) → add up to 2 \"Tommy Gun\" cards with different names from your PAST or banished cards to your hand\nQuick Effect, as Chain Link 3 or higher (once per turn, by name) → place 4 Corruption Counters on 1 entity (except ERISE) you control",
+      "effect": "STAR FATE ERISE Cost: 1 \"Gulotone the First Havnis, the Tommy Gun Operator\" + 1 \"Red Aura of Sakakris\" + 1 \"Blue Aura of Sakakris\".\nQuick Effect, as Chain Link 3 or higher (once per turn, by name) → add up to 2 \"Tommy Gun\" cards with different names from your PAST or banished cards to your hand\nQuick Effect, as Chain Link 3 or higher (once per turn, by name) → place 4 Corruption Counters on 1 entity (except ERISE) you control\nIts Star Fate ERISE materials can be taken from your entity zones or support zones",
       "profiles": {
-        "CC": "STAR FATE ERISE Cost: 1 \"Gulotone the First Havnis, the Tommy Gun Operator\" + 1 \"Red Aura of Sakakris\" + 1 \"Blue Aura of Sakakris\".",
-        "BC": "STAR FATE ERISE Cost: 1 \"Gulotone the First Havnis, the Tommy Gun Operator\" + 1 \"Red Aura of Sakakris\" + 1 \"Blue Aura of Sakakris\".",
-        "CMC": "STAR FATE ERISE Cost: 1 \"Gulotone the First Havnis, the Tommy Gun Operator\" + 1 \"Red Aura of Sakakris\" + 1 \"Blue Aura of Sakakris\".\nQuick Effect, as Chain Link 3 or higher (once per turn, by name) → add up to 2 \"Tommy Gun\" cards with different names from your PAST or banished cards to your hand\nQuick Effect, as Chain Link 3 or higher (once per turn, by name) → place 4 Corruption Counters on 1 entity (except ERISE) you control"
+        "CC": "STAR FATE ERISE Cost: 1 \"Gulotone the First Havnis, the Tommy Gun Operator\" + 1 \"Red Aura of Sakakris\" + 1 \"Blue Aura of Sakakris\".\nIts Star Fate ERISE materials can be taken from your entity zones or support zones",
+        "BC": "STAR FATE ERISE Cost: 1 \"Gulotone the First Havnis, the Tommy Gun Operator\" + 1 \"Red Aura of Sakakris\" + 1 \"Blue Aura of Sakakris\".\nIts Star Fate ERISE materials can be taken from your entity zones or support zones",
+        "CMC": "STAR FATE ERISE Cost: 1 \"Gulotone the First Havnis, the Tommy Gun Operator\" + 1 \"Red Aura of Sakakris\" + 1 \"Blue Aura of Sakakris\".\nQuick Effect, as Chain Link 3 or higher (once per turn, by name) → add up to 2 \"Tommy Gun\" cards with different names from your PAST or banished cards to your hand\nQuick Effect, as Chain Link 3 or higher (once per turn, by name) → place 4 Corruption Counters on 1 entity (except ERISE) you control\nIts Star Fate ERISE materials can be taken from your entity zones or support zones"
       },
       "lore": "Descended from Gulotone, Merrli and Havnis, Tommy Gun's founder gathers oppressed Floranette descendants into a feared Syndica gun trade. The city remembers an evil king, empress and hero whenever it hears his name. Star Mode combines Halo technology with the stolen Red and Blue Auras of Sakakris, made possible with Jack, Kate and Cloey Silverheart's help.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/gulotone-the-first-havnis-of-the-tommy-gun-star-mode/"
@@ -85,9 +81,8 @@
       "category": "entity",
       "kind": "normal",
       "faction": "syndica",
-      "level": 4,
-      "atk": 900,
-      "def": 1050,
+      "level": 3,
+      "power": 30,
       "maxCircle": "BC",
       "effect": "Main Phase (once per turn, by name) → add 1 \"Tommy Gun\" card from your PAST to your hand\nMain Phase (once per turn, by name) → place 2 Corruption Counters on 1 entity (except ERISE) you control",
       "profiles": {
@@ -104,15 +99,14 @@
       "category": "entity",
       "kind": "starFateErise",
       "faction": "syndica",
-      "level": 8,
-      "atk": 1300,
-      "def": 500,
+      "level": 7,
+      "power": 112,
       "maxCircle": "CMC",
-      "effect": "STAR FATE ERISE Cost: 1 \"Hayley Gulotone, the Tommy Gun Supplier\" + 1 \"Red Aura of Sakakris\".\nQuick Effect, as Chain Link 3 or higher (once per turn, by name) → Special ARISE 1 \"Tommy Gun\" normal entity from your hand or PAST, and if you do, add 1 ARMORY from your PAST to your hand\nQuick Effect, as Chain Link 3 or higher (once per turn, by name) → place 4 Corruption Counters on 1 entity (except ERISE) you control",
+      "effect": "STAR FATE ERISE Cost: 1 \"Hayley Gulotone, the Tommy Gun Supplier\" + 1 \"Red Aura of Sakakris\".\nQuick Effect, as Chain Link 3 or higher (once per turn, by name) → Special ARISE 1 \"Tommy Gun\" normal entity from your hand or PAST, and if you do, add 1 ARMORY from your PAST to your hand\nIts Star Fate ERISE materials can be taken from your entity zones or support zones\nEach \"Syndica\" entity you control inflicts piercing damage",
       "profiles": {
-        "CC": "STAR FATE ERISE Cost: 1 \"Hayley Gulotone, the Tommy Gun Supplier\" + 1 \"Red Aura of Sakakris\".",
-        "BC": "STAR FATE ERISE Cost: 1 \"Hayley Gulotone, the Tommy Gun Supplier\" + 1 \"Red Aura of Sakakris\".",
-        "CMC": "STAR FATE ERISE Cost: 1 \"Hayley Gulotone, the Tommy Gun Supplier\" + 1 \"Red Aura of Sakakris\".\nQuick Effect, as Chain Link 3 or higher (once per turn, by name) → Special ARISE 1 \"Tommy Gun\" normal entity from your hand or PAST, and if you do, add 1 ARMORY from your PAST to your hand\nQuick Effect, as Chain Link 3 or higher (once per turn, by name) → place 4 Corruption Counters on 1 entity (except ERISE) you control"
+        "CC": "STAR FATE ERISE Cost: 1 \"Hayley Gulotone, the Tommy Gun Supplier\" + 1 \"Red Aura of Sakakris\".\nIts Star Fate ERISE materials can be taken from your entity zones or support zones\nEach \"Syndica\" entity you control inflicts piercing damage",
+        "BC": "STAR FATE ERISE Cost: 1 \"Hayley Gulotone, the Tommy Gun Supplier\" + 1 \"Red Aura of Sakakris\".\nIts Star Fate ERISE materials can be taken from your entity zones or support zones\nEach \"Syndica\" entity you control inflicts piercing damage",
+        "CMC": "STAR FATE ERISE Cost: 1 \"Hayley Gulotone, the Tommy Gun Supplier\" + 1 \"Red Aura of Sakakris\".\nQuick Effect, as Chain Link 3 or higher (once per turn, by name) → Special ARISE 1 \"Tommy Gun\" normal entity from your hand or PAST, and if you do, add 1 ARMORY from your PAST to your hand\nIts Star Fate ERISE materials can be taken from your entity zones or support zones\nEach \"Syndica\" entity you control inflicts piercing damage"
       },
       "lore": "The founder's younger sister keeps illegal guns moving through Syndica. Every delivery supports a family the city judges by its ancestors. Star Mode combines Halo technology with the stolen Red and Blue Auras of Sakakris, made possible with Jack, Kate and Cloey Silverheart's help.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/hayley-gulotone-of-the-tommy-gun-star-mode/"
@@ -123,15 +117,14 @@
       "category": "entity",
       "kind": "normal",
       "faction": "syndica",
-      "level": 4,
-      "atk": 1100,
-      "def": 1950,
+      "level": 3,
+      "power": 30,
       "maxCircle": "BC",
-      "effect": "If this card is Normal or Special ARISEd (once per turn, by name) → Special ARISE 1 \"Tommy Gun\" normal entity (except this card’s name) from your hand\nMain Phase (once per turn, by name) → place 2 Corruption Counters on 1 entity (except ERISE) you control",
+      "effect": "If this card is Normal or Special ARISEd (once per turn, by name) → Special ARISE 1 \"Tommy Gun\" normal entity (except this card’s name) from your hand\nEach \"Syndica\" entity you control inflicts piercing damage",
       "profiles": {
         "CC": "If this card is Normal or Special ARISEd (once per turn, by name) → Special ARISE 1 \"Tommy Gun\" normal entity (except this card’s name) from your hand",
-        "BC": "If this card is Normal or Special ARISEd (once per turn, by name) → Special ARISE 1 \"Tommy Gun\" normal entity (except this card’s name) from your hand\nMain Phase (once per turn, by name) → place 2 Corruption Counters on 1 entity (except ERISE) you control",
-        "CMC": "If this card is Normal or Special ARISEd (once per turn, by name) → Special ARISE 1 \"Tommy Gun\" normal entity (except this card’s name) from your hand\nMain Phase (once per turn, by name) → place 2 Corruption Counters on 1 entity (except ERISE) you control"
+        "BC": "If this card is Normal or Special ARISEd (once per turn, by name) → Special ARISE 1 \"Tommy Gun\" normal entity (except this card’s name) from your hand\nEach \"Syndica\" entity you control inflicts piercing damage",
+        "CMC": "If this card is Normal or Special ARISEd (once per turn, by name) → Special ARISE 1 \"Tommy Gun\" normal entity (except this card’s name) from your hand\nEach \"Syndica\" entity you control inflicts piercing damage"
       },
       "lore": "The founder's younger sister keeps illegal guns moving through Syndica. Every delivery supports a family the city judges by its ancestors.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/hayley-gulotone-the-tommy-gun-supplier/"
@@ -142,17 +135,16 @@
       "category": "entity",
       "kind": "starFateErise",
       "faction": "syndica",
-      "level": 8,
-      "atk": 170,
-      "def": 100,
+      "level": 7,
+      "power": 112,
       "maxCircle": "CMC",
-      "effect": "STAR FATE ERISE Cost: 1 \"Haymish Ragoth, the Tommy Gun Investor\" + 1 \"Red Aura of Sakakris\".\nQuick Effect, as Chain Link 3 or higher (once per turn, by name), if you have 2 or more cards in your Deck: pay 500 Memories → draw 2\nQuick Effect, as Chain Link 3 or higher (once per turn, by name) → place 4 Corruption Counters on 1 entity (except ERISE) you control",
+      "effect": "STAR FATE ERISE Cost: 1 \"Haymish Ragoth, the Tommy Gun Investor\" + 1 \"Red Aura of Sakakris\".\nQuick Effect, as Chain Link 3 or higher (once per turn, by name), if you have 2 or more cards in your Deck: pay 25 Memories → draw 2\nQuick Effect, as Chain Link 3 or higher (once per turn, by name) → place 4 Corruption Counters on 1 entity (except ERISE) you control\nIts Star Fate ERISE materials can be taken from your entity zones or support zones",
       "profiles": {
-        "CC": "STAR FATE ERISE Cost: 1 \"Haymish Ragoth, the Tommy Gun Investor\" + 1 \"Red Aura of Sakakris\".",
-        "BC": "STAR FATE ERISE Cost: 1 \"Haymish Ragoth, the Tommy Gun Investor\" + 1 \"Red Aura of Sakakris\".",
-        "CMC": "STAR FATE ERISE Cost: 1 \"Haymish Ragoth, the Tommy Gun Investor\" + 1 \"Red Aura of Sakakris\".\nQuick Effect, as Chain Link 3 or higher (once per turn, by name), if you have 2 or more cards in your Deck: pay 500 Memories → draw 2\nQuick Effect, as Chain Link 3 or higher (once per turn, by name) → place 4 Corruption Counters on 1 entity (except ERISE) you control"
+        "CC": "STAR FATE ERISE Cost: 1 \"Haymish Ragoth, the Tommy Gun Investor\" + 1 \"Red Aura of Sakakris\".\nIts Star Fate ERISE materials can be taken from your entity zones or support zones",
+        "BC": "STAR FATE ERISE Cost: 1 \"Haymish Ragoth, the Tommy Gun Investor\" + 1 \"Red Aura of Sakakris\".\nIts Star Fate ERISE materials can be taken from your entity zones or support zones",
+        "CMC": "STAR FATE ERISE Cost: 1 \"Haymish Ragoth, the Tommy Gun Investor\" + 1 \"Red Aura of Sakakris\".\nQuick Effect, as Chain Link 3 or higher (once per turn, by name), if you have 2 or more cards in your Deck: pay 25 Memories → draw 2\nQuick Effect, as Chain Link 3 or higher (once per turn, by name) → place 4 Corruption Counters on 1 entity (except ERISE) you control\nIts Star Fate ERISE materials can be taken from your entity zones or support zones"
       },
-      "lore": "The Ragoth descendant finances Tommy Gun with an erratic kindness. Strangers call him \"Floranette's snake\" before learning his name. Star Mode combines Halo technology with the stolen Red and Blue Auras of Sakakris, made possible with Jack, Kate and Cloey Silverheart's help.",
+      "lore": "Ragoth's son by Cyrus Calliope finances Tommy Gun with an erratic kindness. Strangers call him \"Floranette's snake\" before they learn his name. Hayley Gulotone learned it, and married him. Star Mode combines Halo technology with the stolen Red and Blue Auras of Sakakris, made possible with Jack, Kate and Cloey Silverheart's help.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/haymish-ragoth-of-the-tommy-gun-star-mode/"
     },
     {
@@ -161,17 +153,16 @@
       "category": "entity",
       "kind": "normal",
       "faction": "syndica",
-      "level": 4,
-      "atk": 875,
-      "def": 900,
+      "level": 3,
+      "power": 30,
       "maxCircle": "BC",
-      "effect": "Main Phase (once per turn, by name), if you have 1 or more card in your Deck: pay 500 Memories → draw 1\nMain Phase (once per turn, by name) → place 2 Corruption Counters on 1 entity (except ERISE) you control",
+      "effect": "Main Phase (once per turn, by name), if you have 1 or more card in your Deck: pay 25 Memories → draw 1\nMain Phase (once per turn, by name) → place 2 Corruption Counters on 1 entity (except ERISE) you control",
       "profiles": {
         "CC": "",
-        "BC": "Main Phase (once per turn, by name), if you have 1 or more card in your Deck: pay 500 Memories → draw 1\nMain Phase (once per turn, by name) → place 2 Corruption Counters on 1 entity (except ERISE) you control",
-        "CMC": "Main Phase (once per turn, by name), if you have 1 or more card in your Deck: pay 500 Memories → draw 1\nMain Phase (once per turn, by name) → place 2 Corruption Counters on 1 entity (except ERISE) you control"
+        "BC": "Main Phase (once per turn, by name), if you have 1 or more card in your Deck: pay 25 Memories → draw 1\nMain Phase (once per turn, by name) → place 2 Corruption Counters on 1 entity (except ERISE) you control",
+        "CMC": "Main Phase (once per turn, by name), if you have 1 or more card in your Deck: pay 25 Memories → draw 1\nMain Phase (once per turn, by name) → place 2 Corruption Counters on 1 entity (except ERISE) you control"
       },
-      "lore": "The Ragoth descendant finances Tommy Gun with an erratic kindness. Strangers call him \"Floranette's snake\" before learning his name.",
+      "lore": "Ragoth's son by Cyrus Calliope finances Tommy Gun with an erratic kindness. Strangers call him \"Floranette's snake\" before they learn his name. Hayley Gulotone learned it, and married him.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/haymish-ragoth-the-tommy-gun-investor/"
     },
     {
@@ -180,15 +171,14 @@
       "category": "entity",
       "kind": "blessedErise",
       "faction": "syndica",
-      "level": 8,
-      "atk": 200,
-      "def": 1300,
+      "level": 7,
+      "power": 105,
       "maxCircle": "CC",
-      "effect": "BLESSED ERISE Cost: 1 \"Kael The First\" entity you control sent to the PAST, as Chain Link 2 or higher (it arrives in a normal Entity Zone).\nIf this card is Blessed ERISE → add 1 \"Kael\" or \"Halo\" card from your Deck, PAST or banished cards to your hand, then your Pulse-capable cards gain 200 Autonomous Pulse and 2 records",
+      "effect": "BLESSED ERISE Cost: 1 \"Kael The First\" entity you control sent to the PAST, as Chain Link 2 or higher (it arrives in a normal Entity Zone).\nIf this card is Blessed ERISE → add 1 \"Kael\" or \"Halo\" card from your Deck, PAST or banished cards to your hand, then your Pulse-capable cards gain 200 Autonomous Pulse and 2 records\nBlessed ERISE this card as Chain Link 2 or higher by sending 1 of its materials from your entity zones to the PAST",
       "profiles": {
-        "CC": "BLESSED ERISE Cost: 1 \"Kael The First\" entity you control sent to the PAST, as Chain Link 2 or higher (it arrives in a normal Entity Zone).\nIf this card is Blessed ERISE → add 1 \"Kael\" or \"Halo\" card from your Deck, PAST or banished cards to your hand, then your Pulse-capable cards gain 200 Autonomous Pulse and 2 records",
-        "BC": "BLESSED ERISE Cost: 1 \"Kael The First\" entity you control sent to the PAST, as Chain Link 2 or higher (it arrives in a normal Entity Zone).\nIf this card is Blessed ERISE → add 1 \"Kael\" or \"Halo\" card from your Deck, PAST or banished cards to your hand, then your Pulse-capable cards gain 200 Autonomous Pulse and 2 records",
-        "CMC": "BLESSED ERISE Cost: 1 \"Kael The First\" entity you control sent to the PAST, as Chain Link 2 or higher (it arrives in a normal Entity Zone).\nIf this card is Blessed ERISE → add 1 \"Kael\" or \"Halo\" card from your Deck, PAST or banished cards to your hand, then your Pulse-capable cards gain 200 Autonomous Pulse and 2 records"
+        "CC": "BLESSED ERISE Cost: 1 \"Kael The First\" entity you control sent to the PAST, as Chain Link 2 or higher (it arrives in a normal Entity Zone).\nIf this card is Blessed ERISE → add 1 \"Kael\" or \"Halo\" card from your Deck, PAST or banished cards to your hand, then your Pulse-capable cards gain 200 Autonomous Pulse and 2 records\nBlessed ERISE this card as Chain Link 2 or higher by sending 1 of its materials from your entity zones to the PAST",
+        "BC": "BLESSED ERISE Cost: 1 \"Kael The First\" entity you control sent to the PAST, as Chain Link 2 or higher (it arrives in a normal Entity Zone).\nIf this card is Blessed ERISE → add 1 \"Kael\" or \"Halo\" card from your Deck, PAST or banished cards to your hand, then your Pulse-capable cards gain 200 Autonomous Pulse and 2 records\nBlessed ERISE this card as Chain Link 2 or higher by sending 1 of its materials from your entity zones to the PAST",
+        "CMC": "BLESSED ERISE Cost: 1 \"Kael The First\" entity you control sent to the PAST, as Chain Link 2 or higher (it arrives in a normal Entity Zone).\nIf this card is Blessed ERISE → add 1 \"Kael\" or \"Halo\" card from your Deck, PAST or banished cards to your hand, then your Pulse-capable cards gain 200 Autonomous Pulse and 2 records\nBlessed ERISE this card as Chain Link 2 or higher by sending 1 of its materials from your entity zones to the PAST"
       },
       "lore": "A descendant of Empress Kael, the Halo professor guards Syndica's Halo Center. The accusation \"lineage of a genocider\" follows her even as she keeps its peace.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/kael-the-first-the-halo-center-guardian/"
@@ -200,33 +190,31 @@
       "kind": "continuous",
       "faction": "syndica",
       "level": 0,
-      "atk": 0,
-      "def": 0,
+      "power": 0,
       "maxCircle": "CMC",
-      "effect": "Activate (stays face-up)\nAt the End Phase (once per turn) → add 1 \"Janet\" card from your Deck, PAST or banished cards to your hand\nMain Phase (once per turn) → each \"Janet\" entity you control gains 200 ATK and 200 DEF this turn\nEach time a \"Janet\" entity you control inflicts battle damage to your opponent, restore your Memories by one third of that damage, rounded down",
+      "effect": "Activate (stays face-up)\nAt the End Phase (once per turn) → add 1 \"Janet\" card from your Deck, PAST or banished cards to your hand\nMain Phase (once per turn) → each \"Janet\" entity you control gains 10 Power this turn\nEach time a \"Janet\" entity you control inflicts battle damage to your opponent, restore your Memories by one third of that damage, rounded down",
       "profiles": {
         "CC": "Activate (stays face-up)\nAt the End Phase (once per turn) → add 1 \"Janet\" card from your Deck, PAST or banished cards to your hand",
-        "BC": "Activate (stays face-up)\nAt the End Phase (once per turn) → add 1 \"Janet\" card from your Deck, PAST or banished cards to your hand\nMain Phase (once per turn) → each \"Janet\" entity you control gains 200 ATK and 200 DEF this turn",
-        "CMC": "Activate (stays face-up)\nAt the End Phase (once per turn) → add 1 \"Janet\" card from your Deck, PAST or banished cards to your hand\nMain Phase (once per turn) → each \"Janet\" entity you control gains 200 ATK and 200 DEF this turn\nEach time a \"Janet\" entity you control inflicts battle damage to your opponent, restore your Memories by one third of that damage, rounded down"
+        "BC": "Activate (stays face-up)\nAt the End Phase (once per turn) → add 1 \"Janet\" card from your Deck, PAST or banished cards to your hand\nMain Phase (once per turn) → each \"Janet\" entity you control gains 10 Power this turn",
+        "CMC": "Activate (stays face-up)\nAt the End Phase (once per turn) → add 1 \"Janet\" card from your Deck, PAST or banished cards to your hand\nMain Phase (once per turn) → each \"Janet\" entity you control gains 10 Power this turn\nEach time a \"Janet\" entity you control inflicts battle damage to your opponent, restore your Memories by one third of that damage, rounded down"
       },
       "lore": "Outside, strangers reduce Gloria to the old Blue Blood Army. Beside her siblings, the name Janet can finally mean home.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/only-peace-for-janets-are-with-siblings/"
     },
     {
       "id": "sin-of-floranette-silverheart",
-      "name": "Sin of Floranette Silverheart",
+      "name": "Racism Perspective : Sin of Floranette",
       "category": "restrain",
       "kind": "continuous",
       "faction": "syndica",
       "level": 0,
-      "atk": 0,
-      "def": 0,
+      "power": 0,
       "maxCircle": "CMC",
-      "effect": "Activate (stays face-up)\nIf a \"Floranette\" entity you own is sent to the PAST (once per turn) → revive that entity by its Normal / Sacrificial ARISE, Possessed / Erosion ARISA or Blessed / Star Fate ERISE kind, ignoring its summoning conditions\nEach \"Floranette\" entity you control gains 20 ATK for each card your opponent controls\nEach \"Silverheart\" entity you control gains 20 ATK for each card your opponent controls",
+      "effect": "If a \"Floranette\" entity you own is sent to the PAST (once per turn) → revive that entity by its Normal / Sacrificial ARISE, Possessed / Erosion ARISA or Blessed / Star Fate ERISE kind, ignoring its summoning conditions\nEach \"Floranette\" entity you control gains 1 Power for each card your opponent controls\nEach \"Silverheart\" entity you control gains 1 Power for each card your opponent controls",
       "profiles": {
-        "CC": "Activate (stays face-up)\nEach \"Floranette\" entity you control gains 20 ATK for each card your opponent controls",
-        "BC": "Activate (stays face-up)\nEach \"Floranette\" entity you control gains 20 ATK for each card your opponent controls\nEach \"Silverheart\" entity you control gains 20 ATK for each card your opponent controls",
-        "CMC": "Activate (stays face-up)\nIf a \"Floranette\" entity you own is sent to the PAST (once per turn) → revive that entity by its Normal / Sacrificial ARISE, Possessed / Erosion ARISA or Blessed / Star Fate ERISE kind, ignoring its summoning conditions\nEach \"Floranette\" entity you control gains 20 ATK for each card your opponent controls\nEach \"Silverheart\" entity you control gains 20 ATK for each card your opponent controls"
+        "CC": "Each \"Floranette\" entity you control gains 1 Power for each card your opponent controls",
+        "BC": "Each \"Floranette\" entity you control gains 1 Power for each card your opponent controls\nEach \"Silverheart\" entity you control gains 1 Power for each card your opponent controls",
+        "CMC": "If a \"Floranette\" entity you own is sent to the PAST (once per turn) → revive that entity by its Normal / Sacrificial ARISE, Possessed / Erosion ARISA or Blessed / Star Fate ERISE kind, ignoring its summoning conditions\nEach \"Floranette\" entity you control gains 1 Power for each card your opponent controls\nEach \"Silverheart\" entity you control gains 1 Power for each card your opponent controls"
       },
       "lore": "Long after Floranette's ruin, the Silverheart children still face fingers pointed at a history they did not choose.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/sin-of-floranette-silverheart/"
@@ -237,15 +225,14 @@
       "category": "entity",
       "kind": "blessedErise",
       "faction": "floranette",
-      "level": 7,
-      "atk": 1575,
-      "def": 2100,
+      "level": 6,
+      "power": 90,
       "maxCircle": "CMC",
-      "effect": "BLESSED ERISE Cost: 1 \"Kate Silverheart\" entity banished from your hand or Deck, as Chain Link 2 or higher (it arrives in a normal Entity Zone).\nQuick Effect, as Chain Link 2 or higher (once per turn): remove 10 Corruption Counters from the field → place this card in your Culture Zone (once per turn, by name)\nQuick Effect (once per chain): remove 15 Corruption Counters from the field → randomly target 1 face-up entity you own; its name is also Red Aura of Sakakris or Blue Aura of Sakakris, chosen at random, while it remains on the field\nQuick Effect (once per chain): remove 15 Corruption Counters from the field → this card gains 100 Aura Accumulation\nQuick Effect, as Chain Link 4 or higher (once per chain) → randomly target 1 face-up entity you own; its name is also Red Aura of Sakakris or Blue Aura of Sakakris, chosen at random, while it remains on the field\nImmediately after this card is Blessed ERISE, place it in your Culture Zone (once per turn, by name; later Blessed ERISEs that turn stay in their Entity Zone)\nEach \"Sakakris\" entity you control gains 500 ATK and 500 DEF while this card is in your Culture Zone",
+      "effect": "BLESSED ERISE Cost: 1 \"Kate Silverheart\" entity banished from your hand or Deck, as Chain Link 2 or higher (it arrives in a normal Entity Zone).\nQuick Effect, as Chain Link 4 or higher (once per chain) → randomly target 1 face-up entity you own; its name is also Red Aura of Sakakris or Blue Aura of Sakakris, chosen at random, while it remains on the field\nImmediately after this card is Blessed ERISE, place it in your Culture Zone (once per turn, by name; later Blessed ERISEs that turn stay in their Entity Zone)\nEach \"Sakakris\" entity you control gains 25 Power while this card is in your Culture Zone\nBlessed ERISE this card as Chain Link 2 or higher by banishing 1 of its materials from your hand or Deck",
       "profiles": {
-        "CC": "BLESSED ERISE Cost: 1 \"Kate Silverheart\" entity banished from your hand or Deck, as Chain Link 2 or higher (it arrives in a normal Entity Zone).\nImmediately after this card is Blessed ERISE, place it in your Culture Zone (once per turn, by name; later Blessed ERISEs that turn stay in their Entity Zone)",
-        "BC": "BLESSED ERISE Cost: 1 \"Kate Silverheart\" entity banished from your hand or Deck, as Chain Link 2 or higher (it arrives in a normal Entity Zone).\nQuick Effect, as Chain Link 2 or higher (once per turn): remove 10 Corruption Counters from the field → place this card in your Culture Zone (once per turn, by name)\nQuick Effect, as Chain Link 4 or higher (once per chain) → randomly target 1 face-up entity you own; its name is also Red Aura of Sakakris or Blue Aura of Sakakris, chosen at random, while it remains on the field\nImmediately after this card is Blessed ERISE, place it in your Culture Zone (once per turn, by name; later Blessed ERISEs that turn stay in their Entity Zone)",
-        "CMC": "BLESSED ERISE Cost: 1 \"Kate Silverheart\" entity banished from your hand or Deck, as Chain Link 2 or higher (it arrives in a normal Entity Zone).\nQuick Effect, as Chain Link 2 or higher (once per turn): remove 10 Corruption Counters from the field → place this card in your Culture Zone (once per turn, by name)\nQuick Effect (once per chain): remove 15 Corruption Counters from the field → randomly target 1 face-up entity you own; its name is also Red Aura of Sakakris or Blue Aura of Sakakris, chosen at random, while it remains on the field\nQuick Effect (once per chain): remove 15 Corruption Counters from the field → this card gains 100 Aura Accumulation\nQuick Effect, as Chain Link 4 or higher (once per chain) → randomly target 1 face-up entity you own; its name is also Red Aura of Sakakris or Blue Aura of Sakakris, chosen at random, while it remains on the field\nImmediately after this card is Blessed ERISE, place it in your Culture Zone (once per turn, by name; later Blessed ERISEs that turn stay in their Entity Zone)\nEach \"Sakakris\" entity you control gains 500 ATK and 500 DEF while this card is in your Culture Zone"
+        "CC": "BLESSED ERISE Cost: 1 \"Kate Silverheart\" entity banished from your hand or Deck, as Chain Link 2 or higher (it arrives in a normal Entity Zone).\nImmediately after this card is Blessed ERISE, place it in your Culture Zone (once per turn, by name; later Blessed ERISEs that turn stay in their Entity Zone)\nBlessed ERISE this card as Chain Link 2 or higher by banishing 1 of its materials from your hand or Deck",
+        "BC": "BLESSED ERISE Cost: 1 \"Kate Silverheart\" entity banished from your hand or Deck, as Chain Link 2 or higher (it arrives in a normal Entity Zone).\nQuick Effect, as Chain Link 4 or higher (once per chain) → randomly target 1 face-up entity you own; its name is also Red Aura of Sakakris or Blue Aura of Sakakris, chosen at random, while it remains on the field\nImmediately after this card is Blessed ERISE, place it in your Culture Zone (once per turn, by name; later Blessed ERISEs that turn stay in their Entity Zone)\nBlessed ERISE this card as Chain Link 2 or higher by banishing 1 of its materials from your hand or Deck",
+        "CMC": "BLESSED ERISE Cost: 1 \"Kate Silverheart\" entity banished from your hand or Deck, as Chain Link 2 or higher (it arrives in a normal Entity Zone).\nQuick Effect, as Chain Link 4 or higher (once per chain) → randomly target 1 face-up entity you own; its name is also Red Aura of Sakakris or Blue Aura of Sakakris, chosen at random, while it remains on the field\nImmediately after this card is Blessed ERISE, place it in your Culture Zone (once per turn, by name; later Blessed ERISEs that turn stay in their Entity Zone)\nEach \"Sakakris\" entity you control gains 25 Power while this card is in your Culture Zone\nBlessed ERISE this card as Chain Link 2 or higher by banishing 1 of its materials from your hand or Deck"
       },
       "lore": "With Jack, Kate and Cloey Silverheart helping Tommy Gun join Halo craft to stolen Sakakris auras, old traditions find a dangerous new workshop in Syndica.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/tommy-gun-experimenting-aura-of-sakakris/"

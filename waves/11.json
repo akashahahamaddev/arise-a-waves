@@ -10,14 +10,13 @@
       "kind": "normal",
       "faction": "darkmagia",
       "level": 4,
-      "atk": 1200,
-      "def": 1250,
+      "power": 40,
       "maxCircle": "CMC",
-      "effect": "The first time each turn an Autonomous ARISA you control executes a logged effect while this card is face-up: gain 400 Memories. When your opponent activates a card or effect while you control a Darkmagia entity, a \"Havnis\" entity or an Autonomous ARISA (Quick Effect): you can Special ARISE this card from your hand, then gain 400 Memories. If this card is Normal or Special ARISE: you can add 1 Darkmagia Normal or Sacrificial entity from your Deck to your hand, except a card with this name. You can only use each effect of \"Gizmo, Aisya's Brother in the Darkmagia Civil War\" once per turn.",
+      "effect": "Once per turn, after an Autonomous ARISA you control executes a logged effect, while this card is face-up: gain 20 Memories\nWhen your opponent activates a card or effect (once per turn, by name), if you control 1 or more \"Darkmagia\" entity, you control 1 or more \"Havnis\" entity or you control 1 or more Autonomous ARISA → Special ARISE this card, and if you do, gain 20 Memories\nIf this card is Normal or Special ARISEd (once per turn, by name) → add 1 \"Darkmagia\" entity (except this card’s name, only normal entity or sacrificial entity) from your Deck to your hand",
       "profiles": {
-        "CC": "The first time each turn an Autonomous ARISA you control executes a logged effect while this card is face-up: gain 400 Memories. You can only use each effect of \"Gizmo, Aisya's Brother in the Darkmagia Civil War\" once per turn.",
-        "BC": "The first time each turn an Autonomous ARISA you control executes a logged effect while this card is face-up: gain 400 Memories. You can only use each effect of \"Gizmo, Aisya's Brother in the Darkmagia Civil War\" once per turn.",
-        "CMC": "The first time each turn an Autonomous ARISA you control executes a logged effect while this card is face-up: gain 400 Memories. When your opponent activates a card or effect while you control a Darkmagia entity, a \"Havnis\" entity or an Autonomous ARISA (Quick Effect): you can Special ARISE this card from your hand, then gain 400 Memories. If this card is Normal or Special ARISE: you can add 1 Darkmagia Normal or Sacrificial entity from your Deck to your hand, except a card with this name. You can only use each effect of \"Gizmo, Aisya's Brother in the Darkmagia Civil War\" once per turn."
+        "CC": "Once per turn, after an Autonomous ARISA you control executes a logged effect, while this card is face-up: gain 20 Memories",
+        "BC": "Once per turn, after an Autonomous ARISA you control executes a logged effect, while this card is face-up: gain 20 Memories",
+        "CMC": "Once per turn, after an Autonomous ARISA you control executes a logged effect, while this card is face-up: gain 20 Memories\nWhen your opponent activates a card or effect (once per turn, by name), if you control 1 or more \"Darkmagia\" entity, you control 1 or more \"Havnis\" entity or you control 1 or more Autonomous ARISA → Special ARISE this card, and if you do, gain 20 Memories\nIf this card is Normal or Special ARISEd (once per turn, by name) → add 1 \"Darkmagia\" entity (except this card’s name, only normal entity or sacrificial entity) from your Deck to your hand"
       },
       "lore": "Aisya the Unfaithful's brother goes to war beneath the blue halo he taught Selene to craft. The scholar and husband now stands armoured in Darkmagia's burning streets.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/gizmo-brother-of-aisya-the-unfaithful-warrior-of-the-darkmagia-civil-war/"
@@ -29,14 +28,13 @@
       "kind": "sacrificial",
       "faction": "darkmagia",
       "level": 5,
-      "atk": 1071,
-      "def": 756,
+      "power": 60,
       "maxCircle": "CMC",
-      "effect": "The first time each turn your opponent resolves a card effect while this card is face-up: the Autonomous ARISA you control with the lowest Aura Accumulation gains 100 Aura Accumulation. If an Autonomous ARISA you control logs or executes a logged effect: you can Special ARISE this card from your hand, then send the top card of your opponent's Deck to the PAST. Quick Effect: you can send this card to the PAST; Special ARISE 1 \"Leon\" or \"Selene\" Normal or Sacrificial entity from your hand or PAST in Defense Position. You can only use each effect of \"Jax Asks Leon Selene to Reclaim Darkmagia\" once per turn.",
+      "effect": "Once per turn, when your opponent resolves a card effect, while this card is face-up: the Autonomous ARISA you control with the lowest Aura Accumulation gains 100 Aura Accumulation\nWhen an Autonomous on your field records or replays an effect (once per turn, by name) → Special ARISE this card, and if you do, send the top 1 card of your opponent's Deck to the PAST\nQuick Effect (once per turn, by name): send this card to the PAST → Special ARISE 1 \"Leon\" or \"Selene\" entity (only normal entity or sacrificial entity) from your hand or PAST in Defense Position",
       "profiles": {
-        "CC": "The first time each turn your opponent resolves a card effect while this card is face-up: the Autonomous ARISA you control with the lowest Aura Accumulation gains 100 Aura Accumulation. You can only use each effect of \"Jax Asks Leon Selene to Reclaim Darkmagia\" once per turn.",
-        "BC": "The first time each turn your opponent resolves a card effect while this card is face-up: the Autonomous ARISA you control with the lowest Aura Accumulation gains 100 Aura Accumulation. If an Autonomous ARISA you control logs or executes a logged effect: you can Special ARISE this card from your hand, then send the top card of your opponent's Deck to the PAST. You can only use each effect of \"Jax Asks Leon Selene to Reclaim Darkmagia\" once per turn.",
-        "CMC": "The first time each turn your opponent resolves a card effect while this card is face-up: the Autonomous ARISA you control with the lowest Aura Accumulation gains 100 Aura Accumulation. If an Autonomous ARISA you control logs or executes a logged effect: you can Special ARISE this card from your hand, then send the top card of your opponent's Deck to the PAST. Quick Effect: you can send this card to the PAST; Special ARISE 1 \"Leon\" or \"Selene\" Normal or Sacrificial entity from your hand or PAST in Defense Position. You can only use each effect of \"Jax Asks Leon Selene to Reclaim Darkmagia\" once per turn."
+        "CC": "Once per turn, when your opponent resolves a card effect, while this card is face-up: the Autonomous ARISA you control with the lowest Aura Accumulation gains 100 Aura Accumulation",
+        "BC": "Once per turn, when your opponent resolves a card effect, while this card is face-up: the Autonomous ARISA you control with the lowest Aura Accumulation gains 100 Aura Accumulation\nWhen an Autonomous on your field records or replays an effect (once per turn, by name) → Special ARISE this card, and if you do, send the top 1 card of your opponent's Deck to the PAST",
+        "CMC": "Once per turn, when your opponent resolves a card effect, while this card is face-up: the Autonomous ARISA you control with the lowest Aura Accumulation gains 100 Aura Accumulation\nWhen an Autonomous on your field records or replays an effect (once per turn, by name) → Special ARISE this card, and if you do, send the top 1 card of your opponent's Deck to the PAST\nQuick Effect (once per turn, by name): send this card to the PAST → Special ARISE 1 \"Leon\" or \"Selene\" entity (only normal entity or sacrificial entity) from your hand or PAST in Defense Position"
       },
       "lore": "Jax meets Leon Selene at the door with an urgent request: come back and help reclaim Darkmagia. The retired empress's protector needs her daughter beside them.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/jax-asked-leon-selene-to-join-to-reacquire-darkmagia-nation/"
@@ -48,14 +46,13 @@
       "kind": "sacrificial",
       "faction": "darkmagia",
       "level": 6,
-      "atk": 1300,
-      "def": 1200,
+      "power": 72,
       "maxCircle": "CMC",
-      "effect": "While this card is face-up, the Autonomous Pulses of Autonomous ARISA entities you control are checked from Chain Link 2; an earlier printed pulse threshold still applies, and their Aura costs and use limits are unchanged. When your opponent activates a card or effect while you control a Darkmagia entity, a \"Havnis\" entity or an Autonomous ARISA (Quick Effect): you can Special ARISE this card from your hand. When your opponent activates a card or effect (Quick Effect): you can remove 100 Aura Accumulation from an Autonomous ARISA you control; negate that effect. You can only use each effect of \"Kael of Darkmagia, Empress of Vodoo Business\" once per turn.",
+      "effect": "While this card is face-up, the Autonomous Pulses of Autonomous ARISA entities you control are checked from Chain Link 2; an earlier printed pulse threshold still applies, and their Aura costs and use limits are unchanged\nWhen your opponent activates a card or effect (once per turn, by name), if you control 1 or more \"Darkmagia\" entity, you control 1 or more \"Havnis\" entity or you control 1 or more Autonomous ARISA → Special ARISE this card\nWhen your opponent activates a card or effect (once per turn, by name): remove 100 Aura Accumulation from an Autonomous ARISA you control → negate that activation",
       "profiles": {
-        "CC": "While this card is face-up, the Autonomous Pulses of Autonomous ARISA entities you control are checked from Chain Link 2; an earlier printed pulse threshold still applies, and their Aura costs and use limits are unchanged. You can only use each effect of \"Kael of Darkmagia, Empress of Vodoo Business\" once per turn.",
-        "BC": "While this card is face-up, the Autonomous Pulses of Autonomous ARISA entities you control are checked from Chain Link 2; an earlier printed pulse threshold still applies, and their Aura costs and use limits are unchanged. When your opponent activates a card or effect while you control a Darkmagia entity, a \"Havnis\" entity or an Autonomous ARISA (Quick Effect): you can Special ARISE this card from your hand. You can only use each effect of \"Kael of Darkmagia, Empress of Vodoo Business\" once per turn.",
-        "CMC": "While this card is face-up, the Autonomous Pulses of Autonomous ARISA entities you control are checked from Chain Link 2; an earlier printed pulse threshold still applies, and their Aura costs and use limits are unchanged. When your opponent activates a card or effect while you control a Darkmagia entity, a \"Havnis\" entity or an Autonomous ARISA (Quick Effect): you can Special ARISE this card from your hand. When your opponent activates a card or effect (Quick Effect): you can remove 100 Aura Accumulation from an Autonomous ARISA you control; negate that effect. You can only use each effect of \"Kael of Darkmagia, Empress of Vodoo Business\" once per turn."
+        "CC": "While this card is face-up, the Autonomous Pulses of Autonomous ARISA entities you control are checked from Chain Link 2; an earlier printed pulse threshold still applies, and their Aura costs and use limits are unchanged",
+        "BC": "While this card is face-up, the Autonomous Pulses of Autonomous ARISA entities you control are checked from Chain Link 2; an earlier printed pulse threshold still applies, and their Aura costs and use limits are unchanged\nWhen your opponent activates a card or effect (once per turn, by name), if you control 1 or more \"Darkmagia\" entity, you control 1 or more \"Havnis\" entity or you control 1 or more Autonomous ARISA → Special ARISE this card",
+        "CMC": "While this card is face-up, the Autonomous Pulses of Autonomous ARISA entities you control are checked from Chain Link 2; an earlier printed pulse threshold still applies, and their Aura costs and use limits are unchanged\nWhen your opponent activates a card or effect (once per turn, by name), if you control 1 or more \"Darkmagia\" entity, you control 1 or more \"Havnis\" entity or you control 1 or more Autonomous ARISA → Special ARISE this card\nWhen your opponent activates a card or effect (once per turn, by name): remove 100 Aura Accumulation from an Autonomous ARISA you control → negate that activation"
       },
       "lore": "The new empress stands above the neon harbour with a halo of her own. Kael now owns the Vodoo Business that once made her rival indispensable.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/kael-of-darkmagia-empress-and-new-vodoo-business-owner/"
@@ -67,14 +64,13 @@
       "kind": "normal",
       "faction": "darkmagia",
       "level": 4,
-      "atk": 1100,
-      "def": 1300,
+      "power": 40,
       "maxCircle": "CMC",
-      "effect": "Once per turn, after an Autonomous ARISA you control executes a logged effect, while this card is face-up: 1 face-up non-ERISE \"Leon\" or \"Selene\" entity you summoned this turn can fulfill the Blessed ERISE survival condition this turn; the chain must still reach Chain Link 2 and the Blessed ERISE joins as Chain Link 3 or higher. When your opponent activates an entity effect while you control a Darkmagia entity, a \"Havnis\" entity or an Autonomous ARISA (Quick Effect): you can Special ARISE this card from your hand, then gain 300 Memories. If an Autonomous ARISA you control executes a logged effect: you can Special ARISE 1 \"Leon\" or \"Selene\" Normal or Sacrificial entity from your PAST in Defense Position. You can only use each effect of \"Aisya the First of Runisia, Darkmagia Civil War\" once per turn.",
+      "effect": "Once per turn, after an Autonomous ARISA you control executes a logged effect, while this card is face-up: 1 face-up non-ERISE \"Leon\" or \"Selene\" entity you summoned this turn can fulfil the Blessed ERISE survival condition this turn\nIf a card you control executes a logged effect (once per turn, by name) → Special ARISE 1 \"Leon\" or \"Selene\" entity (only normal entity or sacrificial entity) from your PAST in Defense Position",
       "profiles": {
-        "CC": "Once per turn, after an Autonomous ARISA you control executes a logged effect, while this card is face-up: 1 face-up non-ERISE \"Leon\" or \"Selene\" entity you summoned this turn can fulfill the Blessed ERISE survival condition this turn; the chain must still reach Chain Link 2 and the Blessed ERISE joins as Chain Link 3 or higher. You can only use each effect of \"Aisya the First of Runisia, Darkmagia Civil War\" once per turn.",
-        "BC": "Once per turn, after an Autonomous ARISA you control executes a logged effect, while this card is face-up: 1 face-up non-ERISE \"Leon\" or \"Selene\" entity you summoned this turn can fulfill the Blessed ERISE survival condition this turn; the chain must still reach Chain Link 2 and the Blessed ERISE joins as Chain Link 3 or higher. You can only use each effect of \"Aisya the First of Runisia, Darkmagia Civil War\" once per turn.",
-        "CMC": "Once per turn, after an Autonomous ARISA you control executes a logged effect, while this card is face-up: 1 face-up non-ERISE \"Leon\" or \"Selene\" entity you summoned this turn can fulfill the Blessed ERISE survival condition this turn; the chain must still reach Chain Link 2 and the Blessed ERISE joins as Chain Link 3 or higher. When your opponent activates an entity effect while you control a Darkmagia entity, a \"Havnis\" entity or an Autonomous ARISA (Quick Effect): you can Special ARISE this card from your hand, then gain 300 Memories. If an Autonomous ARISA you control executes a logged effect: you can Special ARISE 1 \"Leon\" or \"Selene\" Normal or Sacrificial entity from your PAST in Defense Position. You can only use each effect of \"Aisya the First of Runisia, Darkmagia Civil War\" once per turn."
+        "CC": "",
+        "BC": "Once per turn, after an Autonomous ARISA you control executes a logged effect, while this card is face-up: 1 face-up non-ERISE \"Leon\" or \"Selene\" entity you summoned this turn can fulfil the Blessed ERISE survival condition this turn",
+        "CMC": "Once per turn, after an Autonomous ARISA you control executes a logged effect, while this card is face-up: 1 face-up non-ERISE \"Leon\" or \"Selene\" entity you summoned this turn can fulfil the Blessed ERISE survival condition this turn\nIf a card you control executes a logged effect (once per turn, by name) → Special ARISE 1 \"Leon\" or \"Selene\" entity (only normal entity or sacrificial entity) from your PAST in Defense Position"
       },
       "lore": "Aisya the First carries Runisia's rune radiance into Darkmagia's civil war. The abandoned daughter who learned to endure now fights beside the family Leon joined.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/runisia-aisya-the-first-fighter-during-darkmagia-civil-war/"
@@ -86,14 +82,13 @@
       "kind": "normal",
       "faction": "darkmagia",
       "level": 4,
-      "atk": 1250,
-      "def": 1250,
+      "power": 40,
       "maxCircle": "CMC",
-      "effect": "Once per turn, after an Autonomous ARISA you control executes a logged effect, while this card is face-up: when you Star Fate ERISE \"Leon Selene and Havnis, Darkmagia Civil War Enders\", you can banish 1 Normal or Sacrificial entity from your PAST that matches one of its named materials instead of sending that material from the field; its other material must still be on your field. When your opponent activates a card or effect while you control a Darkmagia entity, a \"Havnis\" entity or an Autonomous ARISA (Quick Effect): you can Special ARISE this card from your hand, then gain 300 Memories. If an Autonomous ARISA you control executes a logged effect: you can add 1 Darkmagia or \"Havnis\" Normal or Sacrificial entity from your PAST to your hand. You can only use each effect of \"Leon Selene of Darkmagia Reassures Aisya\" once per turn.",
+      "effect": "Once per turn, after an Autonomous ARISA you control executes a logged effect, while this card is face-up: when you Star Fate ERISE \"Leon Selene and Havnis, Darkmagia Civil War Enders\" card, you can banish 1 Normal or Sacrificial entity from your PAST that matches one of its named materials instead of sending that material from the field; its other material must still be on your field\nWhen your opponent activates a card or effect (once per turn, by name), if you control 1 or more \"Darkmagia\" entity, you control 1 or more \"Havnis\" entity or you control 1 or more Autonomous ARISA → Special ARISE this card, and if you do, gain 15 Memories\nIf a card you control executes a logged effect (once per turn, by name) → add 1 \"Darkmagia\" or \"Havnis\" entity (only normal entity or sacrificial entity) from your PAST to your hand",
       "profiles": {
-        "CC": "Once per turn, after an Autonomous ARISA you control executes a logged effect, while this card is face-up: when you Star Fate ERISE \"Leon Selene and Havnis, Darkmagia Civil War Enders\", you can banish 1 Normal or Sacrificial entity from your PAST that matches one of its named materials instead of sending that material from the field; its other material must still be on your field. You can only use each effect of \"Leon Selene of Darkmagia Reassures Aisya\" once per turn.",
-        "BC": "Once per turn, after an Autonomous ARISA you control executes a logged effect, while this card is face-up: when you Star Fate ERISE \"Leon Selene and Havnis, Darkmagia Civil War Enders\", you can banish 1 Normal or Sacrificial entity from your PAST that matches one of its named materials instead of sending that material from the field; its other material must still be on your field. When your opponent activates a card or effect while you control a Darkmagia entity, a \"Havnis\" entity or an Autonomous ARISA (Quick Effect): you can Special ARISE this card from your hand, then gain 300 Memories. You can only use each effect of \"Leon Selene of Darkmagia Reassures Aisya\" once per turn.",
-        "CMC": "Once per turn, after an Autonomous ARISA you control executes a logged effect, while this card is face-up: when you Star Fate ERISE \"Leon Selene and Havnis, Darkmagia Civil War Enders\", you can banish 1 Normal or Sacrificial entity from your PAST that matches one of its named materials instead of sending that material from the field; its other material must still be on your field. When your opponent activates a card or effect while you control a Darkmagia entity, a \"Havnis\" entity or an Autonomous ARISA (Quick Effect): you can Special ARISE this card from your hand, then gain 300 Memories. If an Autonomous ARISA you control executes a logged effect: you can add 1 Darkmagia or \"Havnis\" Normal or Sacrificial entity from your PAST to your hand. You can only use each effect of \"Leon Selene of Darkmagia Reassures Aisya\" once per turn."
+        "CC": "Once per turn, after an Autonomous ARISA you control executes a logged effect, while this card is face-up: when you Star Fate ERISE \"Leon Selene and Havnis, Darkmagia Civil War Enders\" card, you can banish 1 Normal or Sacrificial entity from your PAST that matches one of its named materials instead of sending that material from the field; its other material must still be on your field",
+        "BC": "Once per turn, after an Autonomous ARISA you control executes a logged effect, while this card is face-up: when you Star Fate ERISE \"Leon Selene and Havnis, Darkmagia Civil War Enders\" card, you can banish 1 Normal or Sacrificial entity from your PAST that matches one of its named materials instead of sending that material from the field; its other material must still be on your field\nWhen your opponent activates a card or effect (once per turn, by name), if you control 1 or more \"Darkmagia\" entity, you control 1 or more \"Havnis\" entity or you control 1 or more Autonomous ARISA → Special ARISE this card, and if you do, gain 15 Memories",
+        "CMC": "Once per turn, after an Autonomous ARISA you control executes a logged effect, while this card is face-up: when you Star Fate ERISE \"Leon Selene and Havnis, Darkmagia Civil War Enders\" card, you can banish 1 Normal or Sacrificial entity from your PAST that matches one of its named materials instead of sending that material from the field; its other material must still be on your field\nWhen your opponent activates a card or effect (once per turn, by name), if you control 1 or more \"Darkmagia\" entity, you control 1 or more \"Havnis\" entity or you control 1 or more Autonomous ARISA → Special ARISE this card, and if you do, gain 15 Memories\nIf a card you control executes a logged effect (once per turn, by name) → add 1 \"Darkmagia\" or \"Havnis\" entity (only normal entity or sacrificial entity) from your PAST to your hand"
       },
       "lore": "In a quiet alley, Leon Selene holds the aged Aisya and tells her that her children are safe. For a moment the war gives way to the words a grieving mother needed.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/leon-selene-told-aisya-that-her-children-is-fine/"
@@ -105,14 +100,13 @@
       "kind": "blessedErise",
       "faction": "darkmagia",
       "level": 7,
-      "atk": 180,
-      "def": 2400,
+      "power": 105,
       "maxCircle": "CMC",
-      "effect": "BLESSED ERISE Cost: 1 \"Selene\". The first time each turn an Autonomous ARISA you control executes a logged effect while this card is face-up: gain 600 Memories, then this card gains 100 Aura Accumulation. If this card is Blessed ERISE: you can add 1 Darkmagia Caster or Culture from your Deck or PAST to your hand. When your opponent activates a card or effect (Quick Effect): you can remove 100 Aura Accumulation from an Autonomous ARISA you control that has a logged effect; it executes 1 of its logged effects at random, then gain 300 Memories. You can only use each effect of \"Selene, Former Empress in the Darkmagia Civil War\" once per turn.",
+      "effect": "BLESSED ERISE Cost: 1 \"Selene\".\nOnce per turn, after an Autonomous ARISA you control executes a logged effect, while this card is face-up: gain 30 Memories, and this card gains 100 Aura Accumulation\nIf this card is Normal or Special ARISEd (once per turn, by name) → add 1 \"Darkmagia\" Caster from your Deck or PAST to your hand\nWhen your opponent activates a card or effect (once per turn, by name): remove 100 Aura Accumulation from an Autonomous ARISA you control that has logged effects → it executes 1 of its logged effects at random, then gain 15 Memories",
       "profiles": {
-        "CC": "BLESSED ERISE Cost: 1 \"Selene\". The first time each turn an Autonomous ARISA you control executes a logged effect while this card is face-up: gain 600 Memories, then this card gains 100 Aura Accumulation. You can only use each effect of \"Selene, Former Empress in the Darkmagia Civil War\" once per turn.",
-        "BC": "BLESSED ERISE Cost: 1 \"Selene\". The first time each turn an Autonomous ARISA you control executes a logged effect while this card is face-up: gain 600 Memories, then this card gains 100 Aura Accumulation. If this card is Blessed ERISE: you can add 1 Darkmagia Caster or Culture from your Deck or PAST to your hand. You can only use each effect of \"Selene, Former Empress in the Darkmagia Civil War\" once per turn.",
-        "CMC": "BLESSED ERISE Cost: 1 \"Selene\". The first time each turn an Autonomous ARISA you control executes a logged effect while this card is face-up: gain 600 Memories, then this card gains 100 Aura Accumulation. If this card is Blessed ERISE: you can add 1 Darkmagia Caster or Culture from your Deck or PAST to your hand. When your opponent activates a card or effect (Quick Effect): you can remove 100 Aura Accumulation from an Autonomous ARISA you control that has a logged effect; it executes 1 of its logged effects at random, then gain 300 Memories. You can only use each effect of \"Selene, Former Empress in the Darkmagia Civil War\" once per turn."
+        "CC": "BLESSED ERISE Cost: 1 \"Selene\".\nOnce per turn, after an Autonomous ARISA you control executes a logged effect, while this card is face-up: gain 30 Memories, and this card gains 100 Aura Accumulation",
+        "BC": "BLESSED ERISE Cost: 1 \"Selene\".\nOnce per turn, after an Autonomous ARISA you control executes a logged effect, while this card is face-up: gain 30 Memories, and this card gains 100 Aura Accumulation\nIf this card is Normal or Special ARISEd (once per turn, by name) → add 1 \"Darkmagia\" Caster from your Deck or PAST to your hand",
+        "CMC": "BLESSED ERISE Cost: 1 \"Selene\".\nOnce per turn, after an Autonomous ARISA you control executes a logged effect, while this card is face-up: gain 30 Memories, and this card gains 100 Aura Accumulation\nIf this card is Normal or Special ARISEd (once per turn, by name) → add 1 \"Darkmagia\" Caster from your Deck or PAST to your hand\nWhen your opponent activates a card or effect (once per turn, by name): remove 100 Aura Accumulation from an Autonomous ARISA you control that has logged effects → it executes 1 of its logged effects at random, then gain 15 Memories"
       },
       "lore": "Selene returns to the streets she once ruled. Beneath her dark halo and red cloak, the retired empress joins the civil war rather than waiting in exile.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/selene-the-retired-empress-joining-darkmagia-civil-war/"
@@ -124,14 +118,13 @@
       "kind": "blessedErise",
       "faction": "darkmagia",
       "level": 8,
-      "atk": 190,
-      "def": 2300,
+      "power": 120,
       "maxCircle": "CMC",
-      "effect": "BLESSED ERISE Cost: 1 \"Leon\". The first time each turn an Autonomous ARISA you control executes a logged effect while this card is face-up: gain 500 Memories, then this card gains 200 Aura Accumulation. If this card is Blessed ERISE: you can Special ARISE 1 \"Leon\" or \"Selene\" Normal or Sacrificial entity from your PAST in Defense Position. When your opponent activates an entity effect (Quick Effect): you can remove 200 Aura Accumulation from this card; negate that effect. You can only use each effect of \"Leon Selene, the Darkmagia Civil War Hero\" once per turn.",
+      "effect": "BLESSED ERISE Cost: 1 \"Leon\".\nOnce per turn, after an Autonomous ARISA you control executes a logged effect, while this card is face-up: gain 25 Memories, and this card gains 200 Aura Accumulation\nIf this card is Normal or Special ARISEd (once per turn, by name) → Special ARISE 1 \"Leon\" or \"Selene\" entity (only normal entity or sacrificial entity) from your PAST in Defense Position\nWhen your opponent activates an entity effect (once per turn, by name): spend 200 Aura Accumulation → negate that activation",
       "profiles": {
-        "CC": "BLESSED ERISE Cost: 1 \"Leon\". The first time each turn an Autonomous ARISA you control executes a logged effect while this card is face-up: gain 500 Memories, then this card gains 200 Aura Accumulation. You can only use each effect of \"Leon Selene, the Darkmagia Civil War Hero\" once per turn.",
-        "BC": "BLESSED ERISE Cost: 1 \"Leon\". The first time each turn an Autonomous ARISA you control executes a logged effect while this card is face-up: gain 500 Memories, then this card gains 200 Aura Accumulation. If this card is Blessed ERISE: you can Special ARISE 1 \"Leon\" or \"Selene\" Normal or Sacrificial entity from your PAST in Defense Position. You can only use each effect of \"Leon Selene, the Darkmagia Civil War Hero\" once per turn.",
-        "CMC": "BLESSED ERISE Cost: 1 \"Leon\". The first time each turn an Autonomous ARISA you control executes a logged effect while this card is face-up: gain 500 Memories, then this card gains 200 Aura Accumulation. If this card is Blessed ERISE: you can Special ARISE 1 \"Leon\" or \"Selene\" Normal or Sacrificial entity from your PAST in Defense Position. When your opponent activates an entity effect (Quick Effect): you can remove 200 Aura Accumulation from this card; negate that effect. You can only use each effect of \"Leon Selene, the Darkmagia Civil War Hero\" once per turn."
+        "CC": "BLESSED ERISE Cost: 1 \"Leon\".\nOnce per turn, after an Autonomous ARISA you control executes a logged effect, while this card is face-up: gain 25 Memories, and this card gains 200 Aura Accumulation",
+        "BC": "BLESSED ERISE Cost: 1 \"Leon\".\nOnce per turn, after an Autonomous ARISA you control executes a logged effect, while this card is face-up: gain 25 Memories, and this card gains 200 Aura Accumulation\nIf this card is Normal or Special ARISEd (once per turn, by name) → Special ARISE 1 \"Leon\" or \"Selene\" entity (only normal entity or sacrificial entity) from your PAST in Defense Position",
+        "CMC": "BLESSED ERISE Cost: 1 \"Leon\".\nOnce per turn, after an Autonomous ARISA you control executes a logged effect, while this card is face-up: gain 25 Memories, and this card gains 200 Aura Accumulation\nIf this card is Normal or Special ARISEd (once per turn, by name) → Special ARISE 1 \"Leon\" or \"Selene\" entity (only normal entity or sacrificial entity) from your PAST in Defense Position\nWhen your opponent activates an entity effect (once per turn, by name): spend 200 Aura Accumulation → negate that activation"
       },
       "lore": "Leon Selene raises her blade beneath a vast Runic Halo. The refugee who studied under Enheduanna now stands in Darkmagia's streets as a hero of its civil war.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/leon-selene-the-darkmagia-civil-war-hero/"
@@ -142,15 +135,14 @@
       "category": "entity",
       "kind": "starFateErise",
       "faction": "hybrid",
-      "level": 10,
-      "atk": 665,
-      "def": 1820,
+      "level": 8,
+      "power": 128,
       "maxCircle": "CC",
-      "effect": "STAR FATE ERISE Cost: 1 \"Leon\" + 1 \"Havnis\".\nAutonomous Future: records each effect your opponent resolves (+500 Aura), filed in Flaming, Ocean and Windy logs; negations are not recorded. When a chain reaches Chain Link 3, it spends 100 Aura and replays a random record by itself. Its Aura adds to its ATK and DEF (up to 1000)\nIf this card is sent to the PAST by a card effect, except by its own effect (once per turn, by name) → Special ARISE this card, then equip 1 ARMORY from your PAST to it",
+      "effect": "STAR FATE ERISE Cost: 1 \"Leon\" + 1 \"Havnis\".\nAutonomous Future: records each effect your opponent resolves (+150 Aura), filed in Flaming, Ocean and Windy logs; negations are not recorded. When a chain reaches Chain Link 3, it spends 100 Aura and replays a random record by itself\nIf this card is sent to the PAST by a card effect, except by its own effect (once per turn, by name) → Special ARISE this card, then equip 1 ARMORY from your PAST to it",
       "profiles": {
-        "CC": "STAR FATE ERISE Cost: 1 \"Leon\" + 1 \"Havnis\".\nAutonomous Future: records each effect your opponent resolves (+500 Aura), filed in Flaming, Ocean and Windy logs; negations are not recorded. When a chain reaches Chain Link 3, it spends 100 Aura and replays a random record by itself. Its Aura adds to its ATK and DEF (up to 1000)\nIf this card is sent to the PAST by a card effect, except by its own effect (once per turn, by name) → Special ARISE this card, then equip 1 ARMORY from your PAST to it",
-        "BC": "STAR FATE ERISE Cost: 1 \"Leon\" + 1 \"Havnis\".\nAutonomous Future: records each effect your opponent resolves (+500 Aura), filed in Flaming, Ocean and Windy logs; negations are not recorded. When a chain reaches Chain Link 3, it spends 100 Aura and replays a random record by itself. Its Aura adds to its ATK and DEF (up to 1000)\nIf this card is sent to the PAST by a card effect, except by its own effect (once per turn, by name) → Special ARISE this card, then equip 1 ARMORY from your PAST to it",
-        "CMC": "STAR FATE ERISE Cost: 1 \"Leon\" + 1 \"Havnis\".\nAutonomous Future: records each effect your opponent resolves (+500 Aura), filed in Flaming, Ocean and Windy logs; negations are not recorded. When a chain reaches Chain Link 3, it spends 100 Aura and replays a random record by itself. Its Aura adds to its ATK and DEF (up to 1000)\nIf this card is sent to the PAST by a card effect, except by its own effect (once per turn, by name) → Special ARISE this card, then equip 1 ARMORY from your PAST to it"
+        "CC": "STAR FATE ERISE Cost: 1 \"Leon\" + 1 \"Havnis\".\nAutonomous Future: records each effect your opponent resolves (+150 Aura), filed in Flaming, Ocean and Windy logs; negations are not recorded. When a chain reaches Chain Link 3, it spends 100 Aura and replays a random record by itself\nIf this card is sent to the PAST by a card effect, except by its own effect (once per turn, by name) → Special ARISE this card, then equip 1 ARMORY from your PAST to it",
+        "BC": "STAR FATE ERISE Cost: 1 \"Leon\" + 1 \"Havnis\".\nAutonomous Future: records each effect your opponent resolves (+150 Aura), filed in Flaming, Ocean and Windy logs; negations are not recorded. When a chain reaches Chain Link 3, it spends 100 Aura and replays a random record by itself\nIf this card is sent to the PAST by a card effect, except by its own effect (once per turn, by name) → Special ARISE this card, then equip 1 ARMORY from your PAST to it",
+        "CMC": "STAR FATE ERISE Cost: 1 \"Leon\" + 1 \"Havnis\".\nAutonomous Future: records each effect your opponent resolves (+150 Aura), filed in Flaming, Ocean and Windy logs; negations are not recorded. When a chain reaches Chain Link 3, it spends 100 Aura and replays a random record by itself\nIf this card is sent to the PAST by a card effect, except by its own effect (once per turn, by name) → Special ARISE this card, then equip 1 ARMORY from your PAST to it"
       },
       "lore": "Leon Selene and Havnis stand back to back in the burning capital, Runic Halo and sword flame facing the same enemy. Their part in ending Darkmagia's civil war opens a glimpse of Havnis's next story.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/leon-selene-and-havnis-darkmagia-civil-war-ender/"
@@ -162,14 +154,13 @@
       "kind": "armory",
       "faction": "darkmagia",
       "level": 0,
-      "atk": 0,
-      "def": 0,
+      "power": 0,
       "maxCircle": "CMC",
-      "effect": "Activate, as Chain Link 3 or higher (once per turn), if you control 2 or more \"Kael\" entities → each entity you control gains 100 ATK and 100 DEF\nIf a \"Kael\" card you control is sent to the PAST: pay 1500 Memories → Special ARISE 1 \"Kael\" entity at random from your PAST, then send the top 2 cards of your Deck to the PAST\nIf this card is sent to the PAST (once per turn): pay half of your Memories → Special ARISE 1 \"Kael\" entity from your PAST or banished cards",
+      "effect": "Activate, as Chain Link 3 or higher (once per turn), if you control 2 or more \"Kael\" entities → each entity you control gains 5 Power\nIf a \"Kael\" card you control is sent to the PAST: pay 75 Memories → Special ARISE 1 \"Kael\" entity at random from your PAST, then send the top 2 cards of your Deck to the PAST\nIf this card is sent to the PAST (once per turn): pay half of your Memories → Special ARISE 1 \"Kael\" entity from your PAST or banished cards",
       "profiles": {
-        "CC": "Activate, as Chain Link 3 or higher (once per turn), if you control 2 or more \"Kael\" entities → each entity you control gains 100 ATK and 100 DEF",
-        "BC": "Activate, as Chain Link 3 or higher (once per turn), if you control 2 or more \"Kael\" entities → each entity you control gains 100 ATK and 100 DEF\nIf a \"Kael\" card you control is sent to the PAST: pay 1500 Memories → Special ARISE 1 \"Kael\" entity at random from your PAST, then send the top 2 cards of your Deck to the PAST",
-        "CMC": "Activate, as Chain Link 3 or higher (once per turn), if you control 2 or more \"Kael\" entities → each entity you control gains 100 ATK and 100 DEF\nIf a \"Kael\" card you control is sent to the PAST: pay 1500 Memories → Special ARISE 1 \"Kael\" entity at random from your PAST, then send the top 2 cards of your Deck to the PAST\nIf this card is sent to the PAST (once per turn): pay half of your Memories → Special ARISE 1 \"Kael\" entity from your PAST or banished cards"
+        "CC": "Activate, as Chain Link 3 or higher (once per turn), if you control 2 or more \"Kael\" entities → each entity you control gains 5 Power",
+        "BC": "Activate, as Chain Link 3 or higher (once per turn), if you control 2 or more \"Kael\" entities → each entity you control gains 5 Power\nIf a \"Kael\" card you control is sent to the PAST: pay 75 Memories → Special ARISE 1 \"Kael\" entity at random from your PAST, then send the top 2 cards of your Deck to the PAST",
+        "CMC": "Activate, as Chain Link 3 or higher (once per turn), if you control 2 or more \"Kael\" entities → each entity you control gains 5 Power\nIf a \"Kael\" card you control is sent to the PAST: pay 75 Memories → Special ARISE 1 \"Kael\" entity at random from your PAST, then send the top 2 cards of your Deck to the PAST\nIf this card is sent to the PAST (once per turn): pay half of your Memories → Special ARISE 1 \"Kael\" entity from your PAST or banished cards"
       },
       "lore": "Sentinel of Mistake offers a corpse of a warrior then leader to Kael is definitely a suspicious \"act of kindness\" towards an empress that is facing an upcoming civil war. But regardless she needs every souls usable as catalyst to her own weapon,",
       "wiki": "https://arise-a.akashahahamad.cc/cards/aisya-the-unfaithful-kael-s-halo-center/"
@@ -181,8 +172,7 @@
       "kind": "starFateErise",
       "faction": "floranette",
       "level": 8,
-      "atk": 1602,
-      "def": 255,
+      "power": 128,
       "maxCircle": "BC",
       "effect": "STAR FATE ERISE Cost: 1 \"Doubtful Eyes of Detective\" + 1 \"Eternal Sentinel of Disapproval\".\nOn the field and in the PAST, this card is also treated as \"Doubtful Eyes of Detective\"\nWhen a card battles (once per turn) → add 1 \"Berserker Cult\" entity from your Deck, PAST or banished cards to your hand\nIf this card is sent to the PAST (once per turn) → pay half of your Memories, then Special ARISE 1 \"Eternal Sentinel of Disapproval\" entity from your PAST or banished cards",
       "profiles": {
@@ -190,7 +180,7 @@
         "BC": "STAR FATE ERISE Cost: 1 \"Doubtful Eyes of Detective\" + 1 \"Eternal Sentinel of Disapproval\".\nOn the field and in the PAST, this card is also treated as \"Doubtful Eyes of Detective\"\nWhen a card battles (once per turn) → add 1 \"Berserker Cult\" entity from your Deck, PAST or banished cards to your hand\nIf this card is sent to the PAST (once per turn) → pay half of your Memories, then Special ARISE 1 \"Eternal Sentinel of Disapproval\" entity from your PAST or banished cards",
         "CMC": "STAR FATE ERISE Cost: 1 \"Doubtful Eyes of Detective\" + 1 \"Eternal Sentinel of Disapproval\".\nOn the field and in the PAST, this card is also treated as \"Doubtful Eyes of Detective\"\nWhen a card battles (once per turn) → add 1 \"Berserker Cult\" entity from your Deck, PAST or banished cards to your hand\nIf this card is sent to the PAST (once per turn) → pay half of your Memories, then Special ARISE 1 \"Eternal Sentinel of Disapproval\" entity from your PAST or banished cards"
       },
-      "lore": "",
+      "lore": "The detective raised an axe beside her in the archive. The Sentinel glanced over, adjusted her grip, and insisted she was still only here to support Malphas.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/eternal-sentinel-of-disapproval-tsundere-berserker-mode/"
     },
     {
@@ -200,16 +190,15 @@
       "kind": "arisaResonant",
       "faction": "generic",
       "level": 2,
-      "atk": 1689,
-      "def": 130,
-      "maxCircle": "CC",
-      "effect": "If a \"Civil War\" entity you control is sent to the PAST (once per turn) → ERISE 1 \"Civil War\" ERISE at random from your PAST, banished cards or Erise Deck, ignoring its summoning conditions",
+      "power": 40,
+      "maxCircle": "CMC",
+      "effect": "If a \"Civil War\" entity you control is sent to the PAST (once per turn) → ERISE 1 \"Civil War\" ERISE at random from your PAST, banished cards or Erise Deck, ignoring its summoning conditions\nIf you include this card in your deck, all other entities in your Main Deck must be from Floranette, Darkmagia or Generic",
       "profiles": {
         "CC": "If a \"Civil War\" entity you control is sent to the PAST (once per turn) → ERISE 1 \"Civil War\" ERISE at random from your PAST, banished cards or Erise Deck, ignoring its summoning conditions",
         "BC": "If a \"Civil War\" entity you control is sent to the PAST (once per turn) → ERISE 1 \"Civil War\" ERISE at random from your PAST, banished cards or Erise Deck, ignoring its summoning conditions",
-        "CMC": "If a \"Civil War\" entity you control is sent to the PAST (once per turn) → ERISE 1 \"Civil War\" ERISE at random from your PAST, banished cards or Erise Deck, ignoring its summoning conditions"
+        "CMC": "If a \"Civil War\" entity you control is sent to the PAST (once per turn) → ERISE 1 \"Civil War\" ERISE at random from your PAST, banished cards or Erise Deck, ignoring its summoning conditions\nIf you include this card in your deck, all other entities in your Main Deck must be from Floranette, Darkmagia or Generic"
       },
-      "lore": "",
+      "lore": "Jax carried the argument for returning to Darkmagia all the way to Leon’s door. She asked her to come home and help take back the country they had fled.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/jax-the-civil-war-negotiator/"
     },
     {
@@ -218,17 +207,16 @@
       "category": "entity",
       "kind": "blessedErise",
       "faction": "hybrid",
-      "level": 4,
-      "atk": 1700,
-      "def": 2000,
+      "level": 5,
+      "power": 75,
       "maxCircle": "CC",
-      "effect": "BLESSED ERISE Cost: 1 \"Civil War\".\nIf this card is sent to the PAST by a card effect, except by its own effect (once per turn, by name) → Special ARISE this card, then equip 1 ARMORY from your PAST to it\nOnce per name per turn, when battling an opposing entity, spend 100 Aura Accumulation to gain 100% of its ATK for the Damage Step.",
+      "effect": "BLESSED ERISE Cost: 1 \"Civil War\".\nIf this card is sent to the PAST by a card effect, except by its own effect (once per turn, by name) → Special ARISE this card, then equip 1 ARMORY from your PAST to it\nOnce per name per turn, when battling an opposing entity, spend 100 Aura Accumulation to gain 100% of its Power for the Damage Step.",
       "profiles": {
-        "CC": "BLESSED ERISE Cost: 1 \"Civil War\".\nIf this card is sent to the PAST by a card effect, except by its own effect (once per turn, by name) → Special ARISE this card, then equip 1 ARMORY from your PAST to it\nOnce per name per turn, when battling an opposing entity, spend 100 Aura Accumulation to gain 100% of its ATK for the Damage Step.",
-        "BC": "BLESSED ERISE Cost: 1 \"Civil War\".\nIf this card is sent to the PAST by a card effect, except by its own effect (once per turn, by name) → Special ARISE this card, then equip 1 ARMORY from your PAST to it\nOnce per name per turn, when battling an opposing entity, spend 100 Aura Accumulation to gain 100% of its ATK for the Damage Step.",
-        "CMC": "BLESSED ERISE Cost: 1 \"Civil War\".\nIf this card is sent to the PAST by a card effect, except by its own effect (once per turn, by name) → Special ARISE this card, then equip 1 ARMORY from your PAST to it\nOnce per name per turn, when battling an opposing entity, spend 100 Aura Accumulation to gain 100% of its ATK for the Damage Step."
+        "CC": "BLESSED ERISE Cost: 1 \"Civil War\".\nIf this card is sent to the PAST by a card effect, except by its own effect (once per turn, by name) → Special ARISE this card, then equip 1 ARMORY from your PAST to it\nOnce per name per turn, when battling an opposing entity, spend 100 Aura Accumulation to gain 100% of its Power for the Damage Step.",
+        "BC": "BLESSED ERISE Cost: 1 \"Civil War\".\nIf this card is sent to the PAST by a card effect, except by its own effect (once per turn, by name) → Special ARISE this card, then equip 1 ARMORY from your PAST to it\nOnce per name per turn, when battling an opposing entity, spend 100 Aura Accumulation to gain 100% of its Power for the Damage Step.",
+        "CMC": "BLESSED ERISE Cost: 1 \"Civil War\".\nIf this card is sent to the PAST by a card effect, except by its own effect (once per turn, by name) → Special ARISE this card, then equip 1 ARMORY from your PAST to it\nOnce per name per turn, when battling an opposing entity, spend 100 Aura Accumulation to gain 100% of its Power for the Damage Step."
       },
-      "lore": "",
+      "lore": "The flames of Floranette Sword Art streamed behind Havnis as she raised her blade. At the heart of Darkmagia’s capital, Leon Selene’s halo lit the ground at her back.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/havnis-of-civil-war/"
     },
     {
@@ -238,17 +226,34 @@
       "kind": "blessedErise",
       "faction": "darkmagia",
       "level": 6,
-      "atk": 2300,
-      "def": 2000,
-      "maxCircle": "CC",
-      "effect": "BLESSED ERISE Cost: 1 \"Civil War\".\nIf this card is sent to the PAST by a card effect, except by its own effect (once per turn) → Special ARISE this card, then equip 1 ARMORY from your PAST to it\nEach time a entity you control inflicts battle damage to your opponent, restore your Memories by one third of that damage, rounded down",
+      "power": 90,
+      "maxCircle": "CMC",
+      "effect": "BLESSED ERISE Cost: 1 \"Civil War\".\nEach time a entity you control inflicts battle damage to your opponent, restore your Memories by one third of that damage, rounded down\nWhile you control 1 or more \"Byonce\" entity, On the field and in the PAST, this card is also treated as \"Berserker Cult\"",
       "profiles": {
-        "CC": "BLESSED ERISE Cost: 1 \"Civil War\".\nIf this card is sent to the PAST by a card effect, except by its own effect (once per turn) → Special ARISE this card, then equip 1 ARMORY from your PAST to it\nEach time a entity you control inflicts battle damage to your opponent, restore your Memories by one third of that damage, rounded down",
-        "BC": "BLESSED ERISE Cost: 1 \"Civil War\".\nIf this card is sent to the PAST by a card effect, except by its own effect (once per turn) → Special ARISE this card, then equip 1 ARMORY from your PAST to it\nEach time a entity you control inflicts battle damage to your opponent, restore your Memories by one third of that damage, rounded down",
-        "CMC": "BLESSED ERISE Cost: 1 \"Civil War\".\nIf this card is sent to the PAST by a card effect, except by its own effect (once per turn) → Special ARISE this card, then equip 1 ARMORY from your PAST to it\nEach time a entity you control inflicts battle damage to your opponent, restore your Memories by one third of that damage, rounded down"
+        "CC": "BLESSED ERISE Cost: 1 \"Civil War\".\nEach time a entity you control inflicts battle damage to your opponent, restore your Memories by one third of that damage, rounded down",
+        "BC": "BLESSED ERISE Cost: 1 \"Civil War\".\nEach time a entity you control inflicts battle damage to your opponent, restore your Memories by one third of that damage, rounded down",
+        "CMC": "BLESSED ERISE Cost: 1 \"Civil War\".\nEach time a entity you control inflicts battle damage to your opponent, restore your Memories by one third of that damage, rounded down\nWhile you control 1 or more \"Byonce\" entity, On the field and in the PAST, this card is also treated as \"Berserker Cult\""
       },
-      "lore": "",
+      "lore": "Violet light rose behind the Eternal Sentinel as Darkmagia tore itself apart. The war had reached even the world she liked to watch from the archive.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/sentinel-of-disapproval-at-civil-war/"
+    },
+    {
+      "id": "northern-sakakris-of-blue-rebellion-art",
+      "name": "Northern Sakakris of Purple Rebellion Art",
+      "category": "entity",
+      "kind": "normal",
+      "faction": "sakakris",
+      "level": 3,
+      "power": 30,
+      "maxCircle": "CMC",
+      "effect": "If this card is Normal or Special ARISEd (once per turn) → look at the top 3 cards of your Deck, then send any number of them to the PAST (Surveil 3), and if you do, equip this card to 1 entity you control\nThe equipped entity can attack a number of times each Battle Phase equal to the Corruption Counters on it (min. 1, max. 3)\nWhile you have 1 or more normal entity on your field, On the field and in the PAST, this card is also treated as \"Silver Aura of Sakakris\"\nWhen your opponent activates a card or effect (once per turn) → send 1 normal entity you control to the PAST, then increase the Aura Accumulation of a normal entity (other than this card, face-up) you control by 300",
+      "profiles": {
+        "CC": "While you have 1 or more normal entity on your field, On the field and in the PAST, this card is also treated as \"Silver Aura of Sakakris\"\nWhen your opponent activates a card or effect (once per turn) → send 1 normal entity you control to the PAST, then increase the Aura Accumulation of a normal entity (other than this card, face-up) you control by 300",
+        "BC": "If this card is Normal or Special ARISEd (once per turn) → look at the top 3 cards of your Deck, then send any number of them to the PAST (Surveil 3), and if you do, equip this card to 1 entity you control\nWhile you have 1 or more normal entity on your field, On the field and in the PAST, this card is also treated as \"Silver Aura of Sakakris\"\nWhen your opponent activates a card or effect (once per turn) → send 1 normal entity you control to the PAST, then increase the Aura Accumulation of a normal entity (other than this card, face-up) you control by 300",
+        "CMC": "If this card is Normal or Special ARISEd (once per turn) → look at the top 3 cards of your Deck, then send any number of them to the PAST (Surveil 3), and if you do, equip this card to 1 entity you control\nThe equipped entity can attack a number of times each Battle Phase equal to the Corruption Counters on it (min. 1, max. 3)\nWhile you have 1 or more normal entity on your field, On the field and in the PAST, this card is also treated as \"Silver Aura of Sakakris\"\nWhen your opponent activates a card or effect (once per turn) → send 1 normal entity you control to the PAST, then increase the Aura Accumulation of a normal entity (other than this card, face-up) you control by 300"
+      },
+      "lore": "The long lasting resentment towards the temple is no longer bearable. When people though the time of peace (sort of) blessed the land with Sunken city, Runisia city, Syndica city and the newly found Kristan city, Runisian people rise up with the help of the Sakakris to demand change for Runisia.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/northern-sakakris-of-blue-rebellion-art/"
     }
   ]
 }

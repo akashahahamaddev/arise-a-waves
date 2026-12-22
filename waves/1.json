@@ -10,14 +10,13 @@
       "kind": "normal",
       "faction": "floranette",
       "level": 2,
-      "atk": 1250,
-      "def": 1150,
+      "power": 20,
       "maxCircle": "BC",
-      "effect": "(Quick Effect): If you control no entities, or when a card is sent to your PAST: You can Special ARISE this card from your hand. If this card is Special ARISE: You can equip 1 Floranette ARMORY from your Deck or PAST to an entity you control. You can only use each effect of \"Silverheart Sparks the First Floranette Blue Flame\" once per turn.",
+      "effect": "Quick Effect (once per turn, by name), if you control no entities → Special ARISE this card\nIf a card (other than this card) you own is sent to the PAST (once per turn, by name) → Special ARISE this card\nIf this card is Special ARISEd (once per turn, by name) → equip 1 \"Floranette\" ARMORY from your Deck or PAST to 1 entity you control",
       "profiles": {
-        "CC": "(Quick Effect): If you control no entities, or when a card is sent to your PAST: You can Special ARISE this card from your hand. You can only use each effect of \"Silverheart Sparks the First Floranette Blue Flame\" once per turn.",
-        "BC": "(Quick Effect): If you control no entities, or when a card is sent to your PAST: You can Special ARISE this card from your hand. If this card is Special ARISE: You can equip 1 Floranette ARMORY from your Deck or PAST to an entity you control. You can only use each effect of \"Silverheart Sparks the First Floranette Blue Flame\" once per turn.",
-        "CMC": "(Quick Effect): If you control no entities, or when a card is sent to your PAST: You can Special ARISE this card from your hand. If this card is Special ARISE: You can equip 1 Floranette ARMORY from your Deck or PAST to an entity you control. You can only use each effect of \"Silverheart Sparks the First Floranette Blue Flame\" once per turn."
+        "CC": "Quick Effect (once per turn, by name), if you control no entities → Special ARISE this card\nIf a card (other than this card) you own is sent to the PAST (once per turn, by name) → Special ARISE this card",
+        "BC": "Quick Effect (once per turn, by name), if you control no entities → Special ARISE this card\nIf a card (other than this card) you own is sent to the PAST (once per turn, by name) → Special ARISE this card\nIf this card is Special ARISEd (once per turn, by name) → equip 1 \"Floranette\" ARMORY from your Deck or PAST to 1 entity you control",
+        "CMC": "Quick Effect (once per turn, by name), if you control no entities → Special ARISE this card\nIf a card (other than this card) you own is sent to the PAST (once per turn, by name) → Special ARISE this card\nIf this card is Special ARISEd (once per turn, by name) → equip 1 \"Floranette\" ARMORY from your Deck or PAST to 1 entity you control"
       },
       "lore": "Chained in the dark beneath the palace, she found the first spark of a flame no tax could ever take.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/silverheart-sparks-the-first-floranette-blue-flame/"
@@ -29,14 +28,13 @@
       "kind": "normal",
       "faction": "floranette",
       "level": 3,
-      "atk": 1000,
-      "def": 1600,
+      "power": 30,
       "maxCircle": "BC",
-      "effect": "If this card is sent to PAST by a card effect except by its own effect, Special ARISE it, equip 1 ARMORY from your PAST to it, and it gains 300 ATK until the end of the turn. Once per turn (Quick Effect): You can send 1 ARMORY you control to the PAST; send 1 Floranette entity from your Deck to the PAST.",
+      "effect": "If this card is sent to the PAST by a card effect, except by its own effect → Special ARISE this card, then equip 1 ARMORY from your PAST to it, then it gains 15 Power\nQuick Effect (once per turn): send 1 ARMORY (face-up) you control to the PAST → send 1 \"Floranette\" entity from your Deck to the PAST",
       "profiles": {
-        "CC": "If this card is sent to PAST by a card effect except by its own effect, Special ARISE it, equip 1 ARMORY from your PAST to it, and it gains 300 ATK until the end of the turn.",
-        "BC": "If this card is sent to PAST by a card effect except by its own effect, Special ARISE it, equip 1 ARMORY from your PAST to it, and it gains 300 ATK until the end of the turn. Once per turn (Quick Effect): You can send 1 ARMORY you control to the PAST; send 1 Floranette entity from your Deck to the PAST.",
-        "CMC": "If this card is sent to PAST by a card effect except by its own effect, Special ARISE it, equip 1 ARMORY from your PAST to it, and it gains 300 ATK until the end of the turn. Once per turn (Quick Effect): You can send 1 ARMORY you control to the PAST; send 1 Floranette entity from your Deck to the PAST."
+        "CC": "If this card is sent to the PAST by a card effect, except by its own effect → Special ARISE this card, then equip 1 ARMORY from your PAST to it, then it gains 15 Power",
+        "BC": "If this card is sent to the PAST by a card effect, except by its own effect → Special ARISE this card, then equip 1 ARMORY from your PAST to it, then it gains 15 Power\nQuick Effect (once per turn): send 1 ARMORY (face-up) you control to the PAST → send 1 \"Floranette\" entity from your Deck to the PAST",
+        "CMC": "If this card is sent to the PAST by a card effect, except by its own effect → Special ARISE this card, then equip 1 ARMORY from your PAST to it, then it gains 15 Power\nQuick Effect (once per turn): send 1 ARMORY (face-up) you control to the PAST → send 1 \"Floranette\" entity from your Deck to the PAST"
       },
       "lore": "The crown kept her in irons for a debt she never owed. Every blow only taught her how to rise again.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/silverheart-abused-in-royal-dungeon/"
@@ -48,33 +46,31 @@
       "kind": "normal",
       "faction": "floranette",
       "level": 4,
-      "atk": 1037,
-      "def": 806,
+      "power": 40,
       "maxCircle": "BC",
-      "effect": "If this card is Normal or Special ARISE: You can add 1 Floranette ARMORY from your Deck to your hand. Once per turn: You can send 1 card from your hand to the PAST; equip 1 ARMORY from your PAST to a Floranette entity you control. You can only use each effect of \"Floranette Failed King Gulotone, Woman Enslaver\" once per turn.",
+      "effect": "If this card is Normal or Special ARISEd (once per turn, by name) → add 1 \"Floranette\" ARMORY from your Deck to your hand\nMain Phase (once per turn, by name), if you control 1 or more \"Floranette\" entity: send 1 card from your hand to the PAST → equip 1 ARMORY from your PAST to 1 \"Floranette\" entity you control",
       "profiles": {
-        "CC": "If this card is Normal or Special ARISE: You can add 1 Floranette ARMORY from your Deck to your hand. You can only use each effect of \"Floranette Failed King Gulotone, Woman Enslaver\" once per turn.",
-        "BC": "If this card is Normal or Special ARISE: You can add 1 Floranette ARMORY from your Deck to your hand. Once per turn: You can send 1 card from your hand to the PAST; equip 1 ARMORY from your PAST to a Floranette entity you control. You can only use each effect of \"Floranette Failed King Gulotone, Woman Enslaver\" once per turn.",
-        "CMC": "If this card is Normal or Special ARISE: You can add 1 Floranette ARMORY from your Deck to your hand. Once per turn: You can send 1 card from your hand to the PAST; equip 1 ARMORY from your PAST to a Floranette entity you control. You can only use each effect of \"Floranette Failed King Gulotone, Woman Enslaver\" once per turn."
+        "CC": "If this card is Normal or Special ARISEd (once per turn, by name) → add 1 \"Floranette\" ARMORY from your Deck to your hand",
+        "BC": "If this card is Normal or Special ARISEd (once per turn, by name) → add 1 \"Floranette\" ARMORY from your Deck to your hand\nMain Phase (once per turn, by name), if you control 1 or more \"Floranette\" entity: send 1 card from your hand to the PAST → equip 1 ARMORY from your PAST to 1 \"Floranette\" entity you control",
+        "CMC": "If this card is Normal or Special ARISEd (once per turn, by name) → add 1 \"Floranette\" ARMORY from your Deck to your hand\nMain Phase (once per turn, by name), if you control 1 or more \"Floranette\" entity: send 1 card from your hand to the PAST → equip 1 ARMORY from your PAST to 1 \"Floranette\" entity you control"
       },
       "lore": "He taxed the silver, the livestock and the roofs, then took the people themselves as payment.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/floranette-failed-king-gulotone-woman-enslaver/"
     },
     {
       "id": "gulotone-floranette-blue-flame-is-mine",
-      "name": "Gulotone, Floranette Blue Flame Is Mine",
+      "name": "Gulotone Blue Flame of Hope",
       "category": "entity",
       "kind": "arisaErosion",
       "faction": "floranette",
       "level": 7,
-      "atk": 1498,
-      "def": 1152,
+      "power": 91,
       "maxCircle": "CMC",
-      "effect": "EROSION ARISA Cost: 7 Corruption Counters from your field. When this card is ARISA: Attach 1 ARMORY card from the PAST to this card. Once per turn: You can equip 1 ARMORY from either player's PAST to this card. Once per turn, when an ARMORY is equipped to a Floranette entity you control: You can draw 1 card.",
+      "effect": "EROSION ARISA Cost: 7 Corruption Counters from your field.\nIf this card is ARISA → equip 1 ARMORY from your PAST to this card\nMain Phase, as Chain Link 3 or higher (once per turn), if you have 1 or more free support zones → equip 1 ARMORY from either player's PAST to this card\nWhen an ARMORY is equipped to a \"Floranette\" entity you control (once per turn) → draw 1",
       "profiles": {
-        "CC": "EROSION ARISA Cost: 7 Corruption Counters from your field. When this card is ARISA: Attach 1 ARMORY card from the PAST to this card.",
-        "BC": "EROSION ARISA Cost: 7 Corruption Counters from your field. When this card is ARISA: Attach 1 ARMORY card from the PAST to this card. Once per turn: You can equip 1 ARMORY from either player's PAST to this card.",
-        "CMC": "EROSION ARISA Cost: 7 Corruption Counters from your field. When this card is ARISA: Attach 1 ARMORY card from the PAST to this card. Once per turn: You can equip 1 ARMORY from either player's PAST to this card. Once per turn, when an ARMORY is equipped to a Floranette entity you control: You can draw 1 card."
+        "CC": "EROSION ARISA Cost: 7 Corruption Counters from your field.\nIf this card is ARISA → equip 1 ARMORY from your PAST to this card",
+        "BC": "EROSION ARISA Cost: 7 Corruption Counters from your field.\nIf this card is ARISA → equip 1 ARMORY from your PAST to this card\nMain Phase, as Chain Link 3 or higher (once per turn), if you have 1 or more free support zones → equip 1 ARMORY from either player's PAST to this card",
+        "CMC": "EROSION ARISA Cost: 7 Corruption Counters from your field.\nIf this card is ARISA → equip 1 ARMORY from your PAST to this card\nMain Phase, as Chain Link 3 or higher (once per turn), if you have 1 or more free support zones → equip 1 ARMORY from either player's PAST to this card\nWhen an ARMORY is equipped to a \"Floranette\" entity you control (once per turn) → draw 1"
       },
       "lore": "The failed king seized the blue flame he had beaten out of her, and it ate him from the inside.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/gulotone-floranette-blue-flame-is-mine/"
@@ -86,14 +82,13 @@
       "kind": "sacrificial",
       "faction": "floranette",
       "level": 4,
-      "atk": 1250,
-      "def": 1200,
+      "power": 48,
       "maxCircle": "CMC",
-      "effect": "(Quick Effect): When your opponent ARISEs an entity or declares an attack: You can Special ARISE this card from your hand in Defense Position, then equip 1 ARMORY from your PAST to it. When this card or a \"Floranette\" entity you control is sent to the PAST (by battle, Sacrifice or a card effect): You can Erosion ARISA or Possessed ARISA 1 \"Floranette\" ARISA entity from your Extra Deck, ignoring its Corruption Counter or material requirement, by shuffling \"Floranette\" cards from your PAST into your Deck equal to its Level, then gain 100 Memories for each card shuffled. You can use this effect while this card is on the field or in your PAST. You can only use the first effect of \"Silverheart Is Too Late\" once per turn, and the second effect twice per turn. This card can make a second attack during each Battle Phase.",
+      "effect": "If a card is Normal or Special ARISEd by your opponent, or when your opponent declares an attack (once per turn, by name) → Special ARISE this card in Defense Position, and if you do, equip up to 1 ARMORY from your PAST to this card\nIf a \"Floranette\" card you control is sent to the PAST from an Entity or ARISA Zone by your opponent (twice per turn) → Erosion or Possessed ARISA 1 \"Floranette\" card (only Erosion ARISA or Possessed ARISA) from your Extra Deck, ignoring its usual requirements, by shuffling \"Floranette\" cards from your PAST into your Deck equal to its Level (except this card), then gain 5 Memories for each card shuffled\nYou can also use this effect while this card is in your PAST.",
       "profiles": {
-        "CC": "(Quick Effect): When your opponent ARISEs an entity or declares an attack: You can Special ARISE this card from your hand in Defense Position, then equip 1 ARMORY from your PAST to it. You can only use the first effect of \"Silverheart Is Too Late\" once per turn, and the second effect twice per turn.",
-        "BC": "(Quick Effect): When your opponent ARISEs an entity or declares an attack: You can Special ARISE this card from your hand in Defense Position, then equip 1 ARMORY from your PAST to it. When this card or a \"Floranette\" entity you control is sent to the PAST (by battle, Sacrifice or a card effect): You can Erosion ARISA or Possessed ARISA 1 \"Floranette\" ARISA entity from your Extra Deck, ignoring its Corruption Counter or material requirement, by shuffling \"Floranette\" cards from your PAST into your Deck equal to its Level, then gain 100 Memories for each card shuffled. You can only use the first effect of \"Silverheart Is Too Late\" once per turn, and the second effect twice per turn. This card can make a second attack during each Battle Phase.",
-        "CMC": "(Quick Effect): When your opponent ARISEs an entity or declares an attack: You can Special ARISE this card from your hand in Defense Position, then equip 1 ARMORY from your PAST to it. When this card or a \"Floranette\" entity you control is sent to the PAST (by battle, Sacrifice or a card effect): You can Erosion ARISA or Possessed ARISA 1 \"Floranette\" ARISA entity from your Extra Deck, ignoring its Corruption Counter or material requirement, by shuffling \"Floranette\" cards from your PAST into your Deck equal to its Level, then gain 100 Memories for each card shuffled. You can use this effect while this card is on the field or in your PAST. You can only use the first effect of \"Silverheart Is Too Late\" once per turn, and the second effect twice per turn. This card can make a second attack during each Battle Phase."
+        "CC": "If a card is Normal or Special ARISEd by your opponent, or when your opponent declares an attack (once per turn, by name) → Special ARISE this card in Defense Position, and if you do, equip up to 1 ARMORY from your PAST to this card",
+        "BC": "If a card is Normal or Special ARISEd by your opponent, or when your opponent declares an attack (once per turn, by name) → Special ARISE this card in Defense Position, and if you do, equip up to 1 ARMORY from your PAST to this card\nIf a \"Floranette\" card you control is sent to the PAST from an Entity or ARISA Zone by your opponent (twice per turn) → Erosion or Possessed ARISA 1 \"Floranette\" card (only Erosion ARISA or Possessed ARISA) from your Extra Deck, ignoring its usual requirements, by shuffling \"Floranette\" cards from your PAST into your Deck equal to its Level (except this card), then gain 5 Memories for each card shuffled",
+        "CMC": "If a card is Normal or Special ARISEd by your opponent, or when your opponent declares an attack (once per turn, by name) → Special ARISE this card in Defense Position, and if you do, equip up to 1 ARMORY from your PAST to this card\nIf a \"Floranette\" card you control is sent to the PAST from an Entity or ARISA Zone by your opponent (twice per turn) → Erosion or Possessed ARISA 1 \"Floranette\" card (only Erosion ARISA or Possessed ARISA) from your Extra Deck, ignoring its usual requirements, by shuffling \"Floranette\" cards from your PAST into your Deck equal to its Level (except this card), then gain 5 Memories for each card shuffled\nYou can also use this effect while this card is in your PAST."
       },
       "lore": "She ran through the burning streets with the flame in her hands, and still arrived too late.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/silverheart-is-too-late/"
@@ -104,15 +99,14 @@
       "category": "entity",
       "kind": "sacrificial",
       "faction": "floranette",
-      "level": 6,
-      "atk": 132,
-      "def": 102,
+      "level": 5,
+      "power": 60,
       "maxCircle": "CMC",
-      "effect": "You can Special ARISE this card (from your hand) by sending 1 \"Floranette\" entity you control to the PAST. If this card is Special ARISE: You can send 1 \"Floranette\" card from your hand to the PAST; equip 1 \"Floranette\" ARMORY from your Deck to a \"Floranette\" entity you control. When this card or a \"Floranette\" entity you control is sent to the PAST by your opponent (by battle, Sacrifice or a card effect): You can Erosion ARISA or Possessed ARISA 1 \"Floranette\" ARISA entity from your Extra Deck, ignoring its Corruption Counter or material requirement, by shuffling \"Floranette\" cards from your PAST into your Deck equal to its Level, then gain 100 Memories for each card shuffled. You can use this effect while this card is on the field or in your PAST. You can only use each of the first two effects of \"Silverheart Remanded for Not Paying Tax\" once per turn, and the last effect twice per turn. This card can make a second attack during each Battle Phase.",
+      "effect": "From your hand (once per turn, by name): send 1 \"Floranette\" entity you control to the PAST → Special ARISE this card\nIf this card is Special ARISEd (once per turn, by name), if you have 1 or more free support zones: send 1 \"Floranette\" card from your hand to the PAST → equip 1 \"Floranette\" ARMORY from your Deck to 1 \"Floranette\" entity you control\nTwice per turn by name, when your opponent sends a Floranette entity you control to the PAST: You can Erosion or Possessed ARISA a Floranette entity from your Extra Deck, ignoring its usual requirements, by shuffling Floranette cards from your PAST into your Deck equal to its Level (except this card), then gain 5 Memories for each card shuffled. You can use this effect while this card is on the field or in your PAST.",
       "profiles": {
-        "CC": "You can Special ARISE this card (from your hand) by sending 1 \"Floranette\" entity you control to the PAST. You can only use each of the first two effects of \"Silverheart Remanded for Not Paying Tax\" once per turn, and the last effect twice per turn.",
-        "BC": "You can Special ARISE this card (from your hand) by sending 1 \"Floranette\" entity you control to the PAST. If this card is Special ARISE: You can send 1 \"Floranette\" card from your hand to the PAST; equip 1 \"Floranette\" ARMORY from your Deck to a \"Floranette\" entity you control. You can only use each of the first two effects of \"Silverheart Remanded for Not Paying Tax\" once per turn, and the last effect twice per turn.",
-        "CMC": "You can Special ARISE this card (from your hand) by sending 1 \"Floranette\" entity you control to the PAST. If this card is Special ARISE: You can send 1 \"Floranette\" card from your hand to the PAST; equip 1 \"Floranette\" ARMORY from your Deck to a \"Floranette\" entity you control. When this card or a \"Floranette\" entity you control is sent to the PAST by your opponent (by battle, Sacrifice or a card effect): You can Erosion ARISA or Possessed ARISA 1 \"Floranette\" ARISA entity from your Extra Deck, ignoring its Corruption Counter or material requirement, by shuffling \"Floranette\" cards from your PAST into your Deck equal to its Level, then gain 100 Memories for each card shuffled. You can use this effect while this card is on the field or in your PAST. You can only use each of the first two effects of \"Silverheart Remanded for Not Paying Tax\" once per turn, and the last effect twice per turn. This card can make a second attack during each Battle Phase."
+        "CC": "From your hand (once per turn, by name): send 1 \"Floranette\" entity you control to the PAST → Special ARISE this card",
+        "BC": "From your hand (once per turn, by name): send 1 \"Floranette\" entity you control to the PAST → Special ARISE this card\nIf this card is Special ARISEd (once per turn, by name), if you have 1 or more free support zones: send 1 \"Floranette\" card from your hand to the PAST → equip 1 \"Floranette\" ARMORY from your Deck to 1 \"Floranette\" entity you control",
+        "CMC": "From your hand (once per turn, by name): send 1 \"Floranette\" entity you control to the PAST → Special ARISE this card\nIf this card is Special ARISEd (once per turn, by name), if you have 1 or more free support zones: send 1 \"Floranette\" card from your hand to the PAST → equip 1 \"Floranette\" ARMORY from your Deck to 1 \"Floranette\" entity you control\nTwice per turn by name, when your opponent sends a Floranette entity you control to the PAST: You can Erosion or Possessed ARISA a Floranette entity from your Extra Deck, ignoring its usual requirements, by shuffling Floranette cards from your PAST into your Deck equal to its Level (except this card), then gain 5 Memories for each card shuffled. You can use this effect while this card is on the field or in your PAST."
       },
       "lore": "The apples spilled across the cobbles as the guards dragged her away. The coins were gone.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/silverheart-remanded-for-not-paying-tax/"
@@ -124,14 +118,13 @@
       "kind": "arisaErosion",
       "faction": "floranette",
       "level": 5,
-      "atk": 2000,
-      "def": 1500,
+      "power": 65,
       "maxCircle": "CMC",
-      "effect": "EROSION ARISA Cost: 5 Corruption Counters from your field. When this card is ARISA: Attach 1 ARMORY card from the PAST to this card. Once per turn (Quick Effect): When your opponent activates an entity effect: You can shuffle 2 \"Floranette\" cards from your PAST into your Deck; negate the activation, and if you do, gain 200 Memories.",
+      "effect": "EROSION ARISA Cost: 5 Corruption Counters from your field.\nIf this card is ARISA → equip 1 ARMORY from your PAST to this card\nWhen your opponent activates an entity effect (once per turn): shuffle 2 \"Floranette\" cards from your PAST into the Deck → negate that activation, and if you do, gain 10 Memories",
       "profiles": {
-        "CC": "EROSION ARISA Cost: 5 Corruption Counters from your field. When this card is ARISA: Attach 1 ARMORY card from the PAST to this card.",
-        "BC": "EROSION ARISA Cost: 5 Corruption Counters from your field. When this card is ARISA: Attach 1 ARMORY card from the PAST to this card. Once per turn (Quick Effect): When your opponent activates an entity effect: You can shuffle 2 \"Floranette\" cards from your PAST into your Deck; negate the activation, and if you do, gain 200 Memories.",
-        "CMC": "EROSION ARISA Cost: 5 Corruption Counters from your field. When this card is ARISA: Attach 1 ARMORY card from the PAST to this card. Once per turn (Quick Effect): When your opponent activates an entity effect: You can shuffle 2 \"Floranette\" cards from your PAST into your Deck; negate the activation, and if you do, gain 200 Memories."
+        "CC": "EROSION ARISA Cost: 5 Corruption Counters from your field.\nIf this card is ARISA → equip 1 ARMORY from your PAST to this card",
+        "BC": "EROSION ARISA Cost: 5 Corruption Counters from your field.\nIf this card is ARISA → equip 1 ARMORY from your PAST to this card\nWhen your opponent activates an entity effect (once per turn): shuffle 2 \"Floranette\" cards from your PAST into the Deck → negate that activation, and if you do, gain 10 Memories",
+        "CMC": "EROSION ARISA Cost: 5 Corruption Counters from your field.\nIf this card is ARISA → equip 1 ARMORY from your PAST to this card\nWhen your opponent activates an entity effect (once per turn): shuffle 2 \"Floranette\" cards from your PAST into the Deck → negate that activation, and if you do, gain 10 Memories"
       },
       "lore": "The chains melted in blue fire. What walked out of the dungeon was no longer a peasant girl.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/silverheart-escape-from-dungeon/"
@@ -143,14 +136,13 @@
       "kind": "arisaPossessed",
       "faction": "floranette",
       "level": 6,
-      "atk": 180,
-      "def": 160,
+      "power": 78,
       "maxCircle": "CMC",
-      "effect": "POSSESSED ARISA Cost: 1 Psychic entity + 1 or more non-Psychic entities whose Levels total 6. Each time an ARMORY is equipped to a \"Floranette\" entity you control: Place 1 Corruption Counter on that entity. Once per turn: You can send 1 \"Floranette\" card from your hand to the PAST; send the top 2 cards of your Deck to the PAST.",
+      "effect": "POSSESSED ARISA Cost: 1 Psychic entity + 1 or more non-Psychic entities whose Levels total 6.\nWhen an ARMORY is equipped to a \"Floranette\" entity you control → place 1 Corruption Counter on that card\nMain Phase (once per turn): send 1 \"Floranette\" card from your hand to the PAST → send the top 2 cards of your Deck to the PAST",
       "profiles": {
-        "CC": "POSSESSED ARISA Cost: 1 Psychic entity + 1 or more non-Psychic entities whose Levels total 6. Each time an ARMORY is equipped to a \"Floranette\" entity you control: Place 1 Corruption Counter on that entity.",
-        "BC": "POSSESSED ARISA Cost: 1 Psychic entity + 1 or more non-Psychic entities whose Levels total 6. Each time an ARMORY is equipped to a \"Floranette\" entity you control: Place 1 Corruption Counter on that entity. Once per turn: You can send 1 \"Floranette\" card from your hand to the PAST; send the top 2 cards of your Deck to the PAST.",
-        "CMC": "POSSESSED ARISA Cost: 1 Psychic entity + 1 or more non-Psychic entities whose Levels total 6. Each time an ARMORY is equipped to a \"Floranette\" entity you control: Place 1 Corruption Counter on that entity. Once per turn: You can send 1 \"Floranette\" card from your hand to the PAST; send the top 2 cards of your Deck to the PAST."
+        "CC": "POSSESSED ARISA Cost: 1 Psychic entity + 1 or more non-Psychic entities whose Levels total 6.\nWhen an ARMORY is equipped to a \"Floranette\" entity you control → place 1 Corruption Counter on that card",
+        "BC": "POSSESSED ARISA Cost: 1 Psychic entity + 1 or more non-Psychic entities whose Levels total 6.\nWhen an ARMORY is equipped to a \"Floranette\" entity you control → place 1 Corruption Counter on that card\nMain Phase (once per turn): send 1 \"Floranette\" card from your hand to the PAST → send the top 2 cards of your Deck to the PAST",
+        "CMC": "POSSESSED ARISA Cost: 1 Psychic entity + 1 or more non-Psychic entities whose Levels total 6.\nWhen an ARMORY is equipped to a \"Floranette\" entity you control → place 1 Corruption Counter on that card\nMain Phase (once per turn): send 1 \"Floranette\" card from your hand to the PAST → send the top 2 cards of your Deck to the PAST"
       },
       "lore": "They burned the slum to clear the debtors out. She laughed until the flames turned blue.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/silverheart-slum-burned-and-goes-insane/"
@@ -162,14 +154,13 @@
       "kind": "armory",
       "faction": "floranette",
       "level": 0,
-      "atk": 0,
-      "def": 0,
+      "power": 0,
       "maxCircle": "CMC",
-      "effect": "Equip only to a Floranette entity. The equipped entity gains 300 ATK. When this card is equipped: You can send 1 Floranette entity from your Deck to the PAST. If this card is sent to the PAST: You can add 1 Floranette entity from your PAST to your hand. You can only use each effect of \"Floranette Failed King Gulotone and Innocent Queen Scheiren\" once per turn.",
+      "effect": "When this card is equipped to an entity (once per turn, by name) → send 1 \"Floranette\" entity from your Deck to the PAST\nIf this card is sent to the PAST (once per turn, by name) → add 1 \"Floranette\" entity from your PAST to your hand",
       "profiles": {
-        "CC": "Equip only to a Floranette entity. The equipped entity gains 300 ATK. You can only use each effect of \"Floranette Failed King Gulotone and Innocent Queen Scheiren\" once per turn.",
-        "BC": "Equip only to a Floranette entity. The equipped entity gains 300 ATK. When this card is equipped: You can send 1 Floranette entity from your Deck to the PAST. You can only use each effect of \"Floranette Failed King Gulotone and Innocent Queen Scheiren\" once per turn.",
-        "CMC": "Equip only to a Floranette entity. The equipped entity gains 300 ATK. When this card is equipped: You can send 1 Floranette entity from your Deck to the PAST. If this card is sent to the PAST: You can add 1 Floranette entity from your PAST to your hand. You can only use each effect of \"Floranette Failed King Gulotone and Innocent Queen Scheiren\" once per turn."
+        "CC": "",
+        "BC": "When this card is equipped to an entity (once per turn, by name) → send 1 \"Floranette\" entity from your Deck to the PAST",
+        "CMC": "When this card is equipped to an entity (once per turn, by name) → send 1 \"Floranette\" entity from your Deck to the PAST\nIf this card is sent to the PAST (once per turn, by name) → add 1 \"Floranette\" entity from your PAST to your hand"
       },
       "lore": "A failed king on a stolen throne, and beside him the knight he would one day send to die.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/floranette-failed-king-gulotone-and-innocent-queen-scheiren/"
@@ -181,14 +172,13 @@
       "kind": "normal",
       "faction": "generic",
       "level": 4,
-      "atk": 1500,
-      "def": 1200,
+      "power": 40,
       "maxCircle": "BC",
-      "effect": "When a card declares an attack, if you have 1 or more card on your field → Special ARISE this card in Defense Position\nIf this card is Special ARISEd by you: pay 300 Memories → this card gains 300 ATK and 300 DEF",
+      "effect": "When a card declares an attack, if you have 1 or more card on your field → Special ARISE this card in Defense Position\nIf this card is Special ARISEd by you: pay 15 Memories → this card gains 15 Power",
       "profiles": {
         "CC": "When a card declares an attack, if you have 1 or more card on your field → Special ARISE this card in Defense Position",
-        "BC": "When a card declares an attack, if you have 1 or more card on your field → Special ARISE this card in Defense Position\nIf this card is Special ARISEd by you: pay 300 Memories → this card gains 300 ATK and 300 DEF",
-        "CMC": "When a card declares an attack, if you have 1 or more card on your field → Special ARISE this card in Defense Position\nIf this card is Special ARISEd by you: pay 300 Memories → this card gains 300 ATK and 300 DEF"
+        "BC": "When a card declares an attack, if you have 1 or more card on your field → Special ARISE this card in Defense Position\nIf this card is Special ARISEd by you: pay 15 Memories → this card gains 15 Power",
+        "CMC": "When a card declares an attack, if you have 1 or more card on your field → Special ARISE this card in Defense Position\nIf this card is Special ARISEd by you: pay 15 Memories → this card gains 15 Power"
       },
       "lore": "Before she carried a kingdom's downfall on her shoulders, she walked the cobblestone markets with a curious smile and an axe she could barely drag. Wondering why the monarch hoarded the royal flame for ornate swords while starving peasants begged in the gutters, she playfully sparked their woodsman tools with forbidden fire never realizing her reckless generosity had just planted the seeds of the Berserker Cult.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/young-malphas-the-naive/"
@@ -200,14 +190,13 @@
       "kind": "normal",
       "faction": "generic",
       "level": 4,
-      "atk": 1250,
-      "def": 1200,
+      "power": 40,
       "maxCircle": "BC",
-      "effect": "When a card declares an attack → Special ARISE this card in Defense Position\nIf this card is Special ARISEd: pay 500 Memories → shuffle 1 card from your opponent's entity zones into the Deck, then discard 1 card\nOn the field and in the PAST, this card is also treated as \"Doubtful Eyes of Detective\"",
+      "effect": "When a card declares an attack → Special ARISE this card in Defense Position\nIf this card is Special ARISEd: pay 25 Memories → shuffle 1 card from your opponent's entity zones into the Deck, then discard 1 card\nOn the field and in the PAST, this card is also treated as \"Doubtful Eyes of Detective\"",
       "profiles": {
-        "CC": "When a card declares an attack → Special ARISE this card in Defense Position\nIf this card is Special ARISEd: pay 500 Memories → shuffle 1 card from your opponent's entity zones into the Deck, then discard 1 card",
-        "BC": "When a card declares an attack → Special ARISE this card in Defense Position\nIf this card is Special ARISEd: pay 500 Memories → shuffle 1 card from your opponent's entity zones into the Deck, then discard 1 card\nOn the field and in the PAST, this card is also treated as \"Doubtful Eyes of Detective\"",
-        "CMC": "When a card declares an attack → Special ARISE this card in Defense Position\nIf this card is Special ARISEd: pay 500 Memories → shuffle 1 card from your opponent's entity zones into the Deck, then discard 1 card\nOn the field and in the PAST, this card is also treated as \"Doubtful Eyes of Detective\""
+        "CC": "When a card declares an attack → Special ARISE this card in Defense Position\nIf this card is Special ARISEd: pay 25 Memories → shuffle 1 card from your opponent's entity zones into the Deck, then discard 1 card",
+        "BC": "When a card declares an attack → Special ARISE this card in Defense Position\nIf this card is Special ARISEd: pay 25 Memories → shuffle 1 card from your opponent's entity zones into the Deck, then discard 1 card\nOn the field and in the PAST, this card is also treated as \"Doubtful Eyes of Detective\"",
+        "CMC": "When a card declares an attack → Special ARISE this card in Defense Position\nIf this card is Special ARISEd: pay 25 Memories → shuffle 1 card from your opponent's entity zones into the Deck, then discard 1 card\nOn the field and in the PAST, this card is also treated as \"Doubtful Eyes of Detective\""
       },
       "lore": "Raiding the Darkmagia archive's lost-and-found, the clone donned a tailored trench coat, punched horn holes into a fedora, and struck the calmest deadpan pose she could muster. She had no interest in solving financial conspiracies—she only wanted to see how red her immortal mother's face could turn before the cheek-pinching began.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/malphas-the-goofy-eyes-of-detective/"
@@ -218,9 +207,8 @@
       "category": "entity",
       "kind": "blessedErise",
       "faction": "generic",
-      "level": 2,
-      "atk": 1250,
-      "def": 1288,
+      "level": 4,
+      "power": 60,
       "maxCircle": "CC",
       "effect": "BLESSED ERISE Cost: 1 \"Threnody\".\nImmediately after this card is Blessed ERISE, place it in your Culture Zone (once per turn, by name; later Blessed ERISEs that turn stay in their Entity Zone)\nIf a card you control is shuffled into the Deck (once per turn) → ARISA 1 \"Erosion Caller\" ARISA at random from your Extra Deck\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Runisia\" entity or \"Floranette\" entity or \"Syndica\" entities",
       "profiles": {
@@ -228,8 +216,44 @@
         "BC": "BLESSED ERISE Cost: 1 \"Threnody\".\nImmediately after this card is Blessed ERISE, place it in your Culture Zone (once per turn, by name; later Blessed ERISEs that turn stay in their Entity Zone)\nIf a card you control is shuffled into the Deck (once per turn) → ARISA 1 \"Erosion Caller\" ARISA at random from your Extra Deck\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Runisia\" entity or \"Floranette\" entity or \"Syndica\" entities",
         "CMC": "BLESSED ERISE Cost: 1 \"Threnody\".\nImmediately after this card is Blessed ERISE, place it in your Culture Zone (once per turn, by name; later Blessed ERISEs that turn stay in their Entity Zone)\nIf a card you control is shuffled into the Deck (once per turn) → ARISA 1 \"Erosion Caller\" ARISA at random from your Extra Deck\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Runisia\" entity or \"Floranette\" entity or \"Syndica\" entities"
       },
-      "lore": "",
+      "lore": "Threnody once traded her future for a loaf of bread. Eawynn Threnody has never gone hungry a day in her life, and she means to keep it that way for everyone: the current she calls lights the whole room, not just her own table.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/eawynn-maya-of-erosion-caller/"
+    },
+    {
+      "id": "queen-merrli-of-floranette",
+      "name": "Queen Merrli of Floranette",
+      "category": "entity",
+      "kind": "starFateErise",
+      "faction": "floranette",
+      "level": 5,
+      "power": 80,
+      "maxCircle": "CC",
+      "effect": "STAR FATE ERISE Cost: 1 \"Merrli\" Sacrificial entity.\nOn the field and in the PAST, this card is also treated as \"Silverheart Army\"\nIf a card becomes equipped (once per turn) → create 2 \"Silverheart Army Tokens\" (Level 1 Fire Flame-Hair, Power 10; also counts as \"Floranette\")\nIf you include this card in your deck, all other entities in your Main, Extra and Erise Decks must have names containing \"Merrli\", \"Gulotone\" or \"Scheiren\" and be from Floranette",
+      "profiles": {
+        "CC": "STAR FATE ERISE Cost: 1 \"Merrli\" Sacrificial entity.\nOn the field and in the PAST, this card is also treated as \"Silverheart Army\"\nIf a card becomes equipped (once per turn) → create 2 \"Silverheart Army Tokens\" (Level 1 Fire Flame-Hair, Power 10; also counts as \"Floranette\")\nIf you include this card in your deck, all other entities in your Main, Extra and Erise Decks must have names containing \"Merrli\", \"Gulotone\" or \"Scheiren\" and be from Floranette",
+        "BC": "STAR FATE ERISE Cost: 1 \"Merrli\" Sacrificial entity.\nOn the field and in the PAST, this card is also treated as \"Silverheart Army\"\nIf a card becomes equipped (once per turn) → create 2 \"Silverheart Army Tokens\" (Level 1 Fire Flame-Hair, Power 10; also counts as \"Floranette\")\nIf you include this card in your deck, all other entities in your Main, Extra and Erise Decks must have names containing \"Merrli\", \"Gulotone\" or \"Scheiren\" and be from Floranette",
+        "CMC": "STAR FATE ERISE Cost: 1 \"Merrli\" Sacrificial entity.\nOn the field and in the PAST, this card is also treated as \"Silverheart Army\"\nIf a card becomes equipped (once per turn) → create 2 \"Silverheart Army Tokens\" (Level 1 Fire Flame-Hair, Power 10; also counts as \"Floranette\")\nIf you include this card in your deck, all other entities in your Main, Extra and Erise Decks must have names containing \"Merrli\", \"Gulotone\" or \"Scheiren\" and be from Floranette"
+      },
+      "lore": "After Scheiren’s death, Merrli took the place beside Gulotone that Scheiren had once held. She had carried one queen’s orders into war. Now the crown’s orders could bear her own name.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/queen-merrli-of-floranette/"
+    },
+    {
+      "id": "shervin-scheiren-of-silverheart-army",
+      "name": "Shervin Scheiren of Silverheart Army",
+      "category": "entity",
+      "kind": "starFateErise",
+      "faction": "floranette",
+      "level": 4,
+      "power": 64,
+      "maxCircle": "BC",
+      "effect": "STAR FATE ERISE Cost: 1 \"Scheiren or Gulotone\" Normal entity.\nIf you include this card in your deck, all other entities in your Main, Extra and Erise Decks must have names containing \"Merrli\", \"Gulotone\" or \"Scheiren\" and be from Floranette\nIf a card your opponent controls gains Corruption Counters, as Chain Link 3 or higher (once per turn) → send 1 \"Silverheart Army\" Token you control to the PAST, then equip 1 \"Floranette Martial Marriage\" ARMORY from your Deck, PAST or banished cards to this card",
+      "profiles": {
+        "CC": "STAR FATE ERISE Cost: 1 \"Scheiren or Gulotone\" Normal entity.\nIf you include this card in your deck, all other entities in your Main, Extra and Erise Decks must have names containing \"Merrli\", \"Gulotone\" or \"Scheiren\" and be from Floranette",
+        "BC": "STAR FATE ERISE Cost: 1 \"Scheiren or Gulotone\" Normal entity.\nIf you include this card in your deck, all other entities in your Main, Extra and Erise Decks must have names containing \"Merrli\", \"Gulotone\" or \"Scheiren\" and be from Floranette\nIf a card your opponent controls gains Corruption Counters, as Chain Link 3 or higher (once per turn) → send 1 \"Silverheart Army\" Token you control to the PAST, then equip 1 \"Floranette Martial Marriage\" ARMORY from your Deck, PAST or banished cards to this card",
+        "CMC": "STAR FATE ERISE Cost: 1 \"Scheiren or Gulotone\" Normal entity.\nIf you include this card in your deck, all other entities in your Main, Extra and Erise Decks must have names containing \"Merrli\", \"Gulotone\" or \"Scheiren\" and be from Floranette\nIf a card your opponent controls gains Corruption Counters, as Chain Link 3 or higher (once per turn) → send 1 \"Silverheart Army\" Token you control to the PAST, then equip 1 \"Floranette Martial Marriage\" ARMORY from your Deck, PAST or banished cards to this card"
+      },
+      "lore": "\"May you be the King we never have dear son. The only son of King Qulotone and Queen Scheiren, the rightful heir to the throne I am taking care now\" said Queen Merrli",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/shervin-scheiren-of-silverheart-army/"
     }
   ]
 }

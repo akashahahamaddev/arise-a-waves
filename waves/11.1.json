@@ -10,14 +10,13 @@
       "kind": "normal",
       "faction": "generic",
       "level": 3,
-      "atk": 800,
-      "def": 800,
+      "power": 30,
       "maxCircle": "BC",
-      "effect": "This card can make a second attack during each Battle Phase.\nWhile you control this face-up card: each player can only Special ARISE up to 2 entities per turn\nMain Phase (once per turn, by name), if you control fewer entities than your opponent: discard 1 card → draw 1, and if you do, 1 entity (face-up) you control gains 400 DEF this turn",
+      "effect": "While you control this face-up card: each player can only Special ARISE up to 2 entities per turn\nMain Phase (once per turn, by name), if you control fewer entities than your opponent: discard 1 card → draw 1, and if you do, 1 entity (face-up) you control gains 20 Power this turn\nThis card can make 1 extra attack each Battle Phase",
       "profiles": {
-        "CC": "While you control this face-up card: each player can only Special ARISE up to 2 entities per turn\nMain Phase (once per turn, by name), if you control fewer entities than your opponent: discard 1 card → draw 1, and if you do, 1 entity (face-up) you control gains 400 DEF this turn",
-        "BC": "This card can make a second attack during each Battle Phase.\nWhile you control this face-up card: each player can only Special ARISE up to 2 entities per turn\nMain Phase (once per turn, by name), if you control fewer entities than your opponent: discard 1 card → draw 1, and if you do, 1 entity (face-up) you control gains 400 DEF this turn",
-        "CMC": "This card can make a second attack during each Battle Phase.\nWhile you control this face-up card: each player can only Special ARISE up to 2 entities per turn\nMain Phase (once per turn, by name), if you control fewer entities than your opponent: discard 1 card → draw 1, and if you do, 1 entity (face-up) you control gains 400 DEF this turn"
+        "CC": "While you control this face-up card: each player can only Special ARISE up to 2 entities per turn\nMain Phase (once per turn, by name), if you control fewer entities than your opponent: discard 1 card → draw 1, and if you do, 1 entity (face-up) you control gains 20 Power this turn",
+        "BC": "While you control this face-up card: each player can only Special ARISE up to 2 entities per turn\nMain Phase (once per turn, by name), if you control fewer entities than your opponent: discard 1 card → draw 1, and if you do, 1 entity (face-up) you control gains 20 Power this turn\nThis card can make 1 extra attack each Battle Phase",
+        "CMC": "While you control this face-up card: each player can only Special ARISE up to 2 entities per turn\nMain Phase (once per turn, by name), if you control fewer entities than your opponent: discard 1 card → draw 1, and if you do, 1 entity (face-up) you control gains 20 Power this turn\nThis card can make 1 extra attack each Battle Phase"
       },
       "lore": "Before temple priests ever cast star-runes over the harvest, old wardens manned the mud sluice gates of the lower canal slums. With notched staves, they measured out the river runoff and rationed spoiled grain, keeping desperate canal families from drowning one another in the dark.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/neutral-mediator-of-the-canal-slums/"
@@ -28,15 +27,14 @@
       "category": "entity",
       "kind": "normal",
       "faction": "generic",
-      "level": 4,
-      "atk": 840,
-      "def": 910,
+      "level": 3,
+      "power": 30,
       "maxCircle": "BC",
-      "effect": "Battle damage a player takes from battles involving entities equipped with ARMORY cards is halved. Once per turn, when an opponent's entity declares an attack: You can change the battle position of 1 face-up entity you control; that attacking entity loses 400 ATK until the end of the Battle Phase. If an entity you control is sent to the PAST or banished by an opponent's card effect: You can Special ARISE this card from your hand or PAST. If this card is Normal or Special ARISE: You can target 1 ARMORY card in either player's PAST or 1 of your banished cards; add it to your hand. You can only use each effect of \"Neutral: Wandering Shield-Smith\" once per turn. This card can make a second attack during each Battle Phase.",
+      "effect": "Battle damage a player takes from battles involving entities equipped with ARMORY cards is halved\nIf an entity you control is sent to the PAST from an Entity or ARISA Zone by a card effect, by your opponent, or if an entity you control is banished by a card effect, by your opponent (once per turn, by name) → Special ARISE this card\nIf this card is Normal or Special ARISEd (once per turn, by name) → choose 1: add 1 ARMORY from either player's PAST to your hand; or add 1 card from your banished cards to your hand",
       "profiles": {
-        "CC": "Battle damage a player takes from battles involving entities equipped with ARMORY cards is halved. Once per turn, when an opponent's entity declares an attack: You can change the battle position of 1 face-up entity you control; that attacking entity loses 400 ATK until the end of the Battle Phase.",
-        "BC": "Battle damage a player takes from battles involving entities equipped with ARMORY cards is halved. Once per turn, when an opponent's entity declares an attack: You can change the battle position of 1 face-up entity you control; that attacking entity loses 400 ATK until the end of the Battle Phase. If an entity you control is sent to the PAST or banished by an opponent's card effect: You can Special ARISE this card from your hand or PAST. If this card is Normal or Special ARISE: You can target 1 ARMORY card in either player's PAST or 1 of your banished cards; add it to your hand. You can only use each effect of \"Neutral: Wandering Shield-Smith\" once per turn. This card can make a second attack during each Battle Phase.",
-        "CMC": "Battle damage a player takes from battles involving entities equipped with ARMORY cards is halved. Once per turn, when an opponent's entity declares an attack: You can change the battle position of 1 face-up entity you control; that attacking entity loses 400 ATK until the end of the Battle Phase. If an entity you control is sent to the PAST or banished by an opponent's card effect: You can Special ARISE this card from your hand or PAST. If this card is Normal or Special ARISE: You can target 1 ARMORY card in either player's PAST or 1 of your banished cards; add it to your hand. You can only use each effect of \"Neutral: Wandering Shield-Smith\" once per turn. This card can make a second attack during each Battle Phase."
+        "CC": "Battle damage a player takes from battles involving entities equipped with ARMORY cards is halved",
+        "BC": "Battle damage a player takes from battles involving entities equipped with ARMORY cards is halved\nIf an entity you control is sent to the PAST from an Entity or ARISA Zone by a card effect, by your opponent, or if an entity you control is banished by a card effect, by your opponent (once per turn, by name) → Special ARISE this card\nIf this card is Normal or Special ARISEd (once per turn, by name) → choose 1: add 1 ARMORY from either player's PAST to your hand; or add 1 card from your banished cards to your hand",
+        "CMC": "Battle damage a player takes from battles involving entities equipped with ARMORY cards is halved\nIf an entity you control is sent to the PAST from an Entity or ARISA Zone by a card effect, by your opponent, or if an entity you control is banished by a card effect, by your opponent (once per turn, by name) → Special ARISE this card\nIf this card is Normal or Special ARISEd (once per turn, by name) → choose 1: add 1 ARMORY from either player's PAST to your hand; or add 1 card from your banished cards to your hand"
       },
       "lore": "When King Gulotone's inspectors seized farm iron to melt down for the river-front campaign, traveling tinkers wandered the backroads outside the palace reach. Working cold anvils beneath canvas awnings, they reforged broken ploughshares and dented kettles into crude bucklers, charging only stale rye bread for a day's hammer-work.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/neutral-wandering-shield-smith/"
@@ -48,14 +46,13 @@
       "kind": "normal",
       "faction": "generic",
       "level": 3,
-      "atk": 1100,
-      "def": 1100,
+      "power": 30,
       "maxCircle": "BC",
-      "effect": "If this card is Normal or Special ARISE: Target 1 card in either player's PAST; shuffle it into the Deck, and if it was an ARMORY card, draw 1 card. While you control another Civilian or Wanderer entity, this card cannot be targeted by opponent's entity attacks while in Defense Position. (Quick Effect): When a card is sent to your opponent's PAST or shuffled into your Deck: You can Special ARISE this card from your hand. If a card is shuffled into either player's Deck while this card is face-up: You can target 1 face-up card your opponent controls; return it to the hand. You can only use each effect of \"Neutral: Relic Scavenger of the Ruins\" once per turn. This card can make a second attack during each Battle Phase.",
+      "effect": "If this card is Normal or Special ARISEd (once per turn, by name) → shuffle 1 card from either player's PAST into the Deck, then if at least 1 of them is an ARMORY, draw 1\nIf a card your opponent owns is sent to the PAST (once per turn, by name) → Special ARISE this card\nIf a card is shuffled into the Deck (once per turn, by name) → return 1 card (face-up) your opponent controls to the hand",
       "profiles": {
-        "CC": "If this card is Normal or Special ARISE: Target 1 card in either player's PAST; shuffle it into the Deck, and if it was an ARMORY card, draw 1 card. While you control another Civilian or Wanderer entity, this card cannot be targeted by opponent's entity attacks while in Defense Position.",
-        "BC": "If this card is Normal or Special ARISE: Target 1 card in either player's PAST; shuffle it into the Deck, and if it was an ARMORY card, draw 1 card. While you control another Civilian or Wanderer entity, this card cannot be targeted by opponent's entity attacks while in Defense Position. (Quick Effect): When a card is sent to your opponent's PAST or shuffled into your Deck: You can Special ARISE this card from your hand. If a card is shuffled into either player's Deck while this card is face-up: You can target 1 face-up card your opponent controls; return it to the hand. You can only use each effect of \"Neutral: Relic Scavenger of the Ruins\" once per turn. This card can make a second attack during each Battle Phase.",
-        "CMC": "If this card is Normal or Special ARISE: Target 1 card in either player's PAST; shuffle it into the Deck, and if it was an ARMORY card, draw 1 card. While you control another Civilian or Wanderer entity, this card cannot be targeted by opponent's entity attacks while in Defense Position. (Quick Effect): When a card is sent to your opponent's PAST or shuffled into your Deck: You can Special ARISE this card from your hand. If a card is shuffled into either player's Deck while this card is face-up: You can target 1 face-up card your opponent controls; return it to the hand. You can only use each effect of \"Neutral: Relic Scavenger of the Ruins\" once per turn. This card can make a second attack during each Battle Phase."
+        "CC": "If this card is Normal or Special ARISEd (once per turn, by name) → shuffle 1 card from either player's PAST into the Deck, then if at least 1 of them is an ARMORY, draw 1",
+        "BC": "If this card is Normal or Special ARISEd (once per turn, by name) → shuffle 1 card from either player's PAST into the Deck, then if at least 1 of them is an ARMORY, draw 1\nIf a card your opponent owns is sent to the PAST (once per turn, by name) → Special ARISE this card\nIf a card is shuffled into the Deck (once per turn, by name) → return 1 card (face-up) your opponent controls to the hand",
+        "CMC": "If this card is Normal or Special ARISEd (once per turn, by name) → shuffle 1 card from either player's PAST into the Deck, then if at least 1 of them is an ARMORY, draw 1\nIf a card your opponent owns is sent to the PAST (once per turn, by name) → Special ARISE this card\nIf a card is shuffled into the Deck (once per turn, by name) → return 1 card (face-up) your opponent controls to the hand"
       },
       "lore": "Hours after the king’s gaolers torched the riverbank slums to clear ground for war forges, the quickest scavengers were already sifting the hot embers. Before royal surveyors could drive their wooden boundary pegs into the ash, barefoot pickers had pocketed half-melted bronze pins and salvageable belt rings.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/neutral-relic-scavenger-of-the-ruins/"
@@ -67,14 +64,13 @@
       "kind": "culture",
       "faction": "generic",
       "level": 0,
-      "atk": 0,
-      "def": 0,
-      "maxCircle": "BC",
-      "effect": "Face-up entities on the field with 1000 or less original ATK gain 400 ATK and 400 DEF. Once per turn, during each player's End Phase: The turn player gains 500 Memories for each entity they control. If an entity you control is destroyed by battle: You can Special ARISE 1 Level 4 or lower Civilian entity from your hand in Defense Position. While this card is face-up in your Culture Zone, entities you control with an equipped card or 1000 or less original ATK cannot be targeted or destroyed by your opponent's card effects. Once per turn, if an entity you control is sent to the PAST as a Sacrifice or for an ARISA summon: You can add 1 Caster card from your PAST to your hand.",
+      "power": 0,
+      "maxCircle": "CC",
+      "effect": "Each entity (50 or less Power) on the field gains 20 Power\nIf an entity you control is sent to the PAST by battle → Special ARISE 1 Civilian entity (Level 4 or lower) from your hand in Defense Position",
       "profiles": {
-        "CC": "Face-up entities on the field with 1000 or less original ATK gain 400 ATK and 400 DEF. Once per turn, during each player's End Phase: The turn player gains 500 Memories for each entity they control. If an entity you control is destroyed by battle: You can Special ARISE 1 Level 4 or lower Civilian entity from your hand in Defense Position.",
-        "BC": "Face-up entities on the field with 1000 or less original ATK gain 400 ATK and 400 DEF. Once per turn, during each player's End Phase: The turn player gains 500 Memories for each entity they control. If an entity you control is destroyed by battle: You can Special ARISE 1 Level 4 or lower Civilian entity from your hand in Defense Position. While this card is face-up in your Culture Zone, entities you control with an equipped card or 1000 or less original ATK cannot be targeted or destroyed by your opponent's card effects. Once per turn, if an entity you control is sent to the PAST as a Sacrifice or for an ARISA summon: You can add 1 Caster card from your PAST to your hand.",
-        "CMC": "Face-up entities on the field with 1000 or less original ATK gain 400 ATK and 400 DEF. Once per turn, during each player's End Phase: The turn player gains 500 Memories for each entity they control. If an entity you control is destroyed by battle: You can Special ARISE 1 Level 4 or lower Civilian entity from your hand in Defense Position. While this card is face-up in your Culture Zone, entities you control with an equipped card or 1000 or less original ATK cannot be targeted or destroyed by your opponent's card effects. Once per turn, if an entity you control is sent to the PAST as a Sacrifice or for an ARISA summon: You can add 1 Caster card from your PAST to your hand."
+        "CC": "Each entity (50 or less Power) on the field gains 20 Power\nIf an entity you control is sent to the PAST by battle → Special ARISE 1 Civilian entity (Level 4 or lower) from your hand in Defense Position",
+        "BC": "Each entity (50 or less Power) on the field gains 20 Power\nIf an entity you control is sent to the PAST by battle → Special ARISE 1 Civilian entity (Level 4 or lower) from your hand in Defense Position",
+        "CMC": "Each entity (50 or less Power) on the field gains 20 Power\nIf an entity you control is sent to the PAST by battle → Special ARISE 1 Civilian entity (Level 4 or lower) from your hand in Defense Position"
       },
       "lore": "Halfway between the scorched borderlands and the deep dunes lay the white-chalk springs of Sakakris wayfarers. Here, neither kingdom coin nor lineage mattered: a soldier fleeing Floranette's sword flame and a cast-out temple boy could sit together beside the spring, trading quiet stories until the midday heat broke.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/neutral-sanctuary-of-the-weary-nomad/"
@@ -86,14 +82,13 @@
       "kind": "normal",
       "faction": "generic",
       "level": 0,
-      "atk": 0,
-      "def": 0,
+      "power": 0,
       "maxCircle": "BC",
-      "effect": "When an opponent's entity declares an attack: Target the attacking entity; negate that attack, and if you do, that entity cannot declare an attack again until the end of its controller's next turn. Then, if your opponent controls 2 or more entities than you do, draw 1 card. If it is counter 2 or higher, or if your opponent controls more cards than you do, you can activate this card from your hand. When your opponent activates an entity effect during the Battle Phase: You can negate that activation, and if you do, end the Battle Phase. You can only activate 1 \"Neutral: Stand Your Ground\" per turn.",
+      "effect": "When your opponent declares an attack (once per turn, by name) → negate the attack, and if you do, that card cannot attack until the end of your opponent's next turn, then if your opponent controls 2 or more entities than you, draw 1\nIf your opponent controls more cards than you, you can activate this card from your hand\nWhen your opponent activates an entity effect (once per turn, by name), if during the Battle Phase → negate that activation, and if you do, end the Battle Phase",
       "profiles": {
-        "CC": "When an opponent's entity declares an attack: Target the attacking entity; negate that attack, and if you do, that entity cannot declare an attack again until the end of its controller's next turn. Then, if your opponent controls 2 or more entities than you do, draw 1 card.",
-        "BC": "When an opponent's entity declares an attack: Target the attacking entity; negate that attack, and if you do, that entity cannot declare an attack again until the end of its controller's next turn. Then, if your opponent controls 2 or more entities than you do, draw 1 card. If it is counter 2 or higher, or if your opponent controls more cards than you do, you can activate this card from your hand. When your opponent activates an entity effect during the Battle Phase: You can negate that activation, and if you do, end the Battle Phase. You can only activate 1 \"Neutral: Stand Your Ground\" per turn.",
-        "CMC": "When an opponent's entity declares an attack: Target the attacking entity; negate that attack, and if you do, that entity cannot declare an attack again until the end of its controller's next turn. Then, if your opponent controls 2 or more entities than you do, draw 1 card. If it is counter 2 or higher, or if your opponent controls more cards than you do, you can activate this card from your hand. When your opponent activates an entity effect during the Battle Phase: You can negate that activation, and if you do, end the Battle Phase. You can only activate 1 \"Neutral: Stand Your Ground\" per turn."
+        "CC": "When your opponent declares an attack (once per turn, by name) → negate the attack, and if you do, that card cannot attack until the end of your opponent's next turn, then if your opponent controls 2 or more entities than you, draw 1",
+        "BC": "When your opponent declares an attack (once per turn, by name) → negate the attack, and if you do, that card cannot attack until the end of your opponent's next turn, then if your opponent controls 2 or more entities than you, draw 1\nIf your opponent controls more cards than you, you can activate this card from your hand\nWhen your opponent activates an entity effect (once per turn, by name), if during the Battle Phase → negate that activation, and if you do, end the Battle Phase",
+        "CMC": "When your opponent declares an attack (once per turn, by name) → negate the attack, and if you do, that card cannot attack until the end of your opponent's next turn, then if your opponent controls 2 or more entities than you, draw 1\nIf your opponent controls more cards than you, you can activate this card from your hand\nWhen your opponent activates an entity effect (once per turn, by name), if during the Battle Phase → negate that activation, and if you do, end the Battle Phase"
       },
       "lore": "When skirmishes spilled beyond the riverfront and deserters began raiding outer border settlements, the village weavers and millers took up heavy oak beams. Ignorant of palace coups and grand political conspiracies, they barred the gate from within, determined only to keep their children asleep until daybreak.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/neutral-stand-your-ground/"
@@ -105,14 +100,13 @@
       "kind": "blessedErise",
       "faction": "generic",
       "level": 5,
-      "atk": 1200,
-      "def": 1500,
+      "power": 75,
       "maxCircle": "BC",
-      "effect": "BLESSED ERISE Cost: 1 \"Normal entity\". Once per turn, if your opponent draws or adds a card(s) to their hand outside the Draw Phase: You can look at their hand, and if you do, send 1 card from their hand to the PAST. If this card is sent to the PAST: You can add 1 \"Doubtful Eyes of Detective\" from your Deck or PAST to your hand.",
+      "effect": "BLESSED ERISE Cost: 1 \"Normal entity\".\nIf your opponent draws outside the Draw Phase, or if a card is added to the hand by your opponent, outside the Draw Phase (once per turn) → send 1 card from your opponent's hand to the PAST\nIf this card is sent to the PAST → add 1 \"Doubtful Eyes of Detective\" card from your Deck or PAST to your hand",
       "profiles": {
-        "CC": "BLESSED ERISE Cost: 1 \"Normal entity\". Once per turn, if your opponent draws or adds a card(s) to their hand outside the Draw Phase: You can look at their hand, and if you do, send 1 card from their hand to the PAST.",
-        "BC": "BLESSED ERISE Cost: 1 \"Normal entity\". Once per turn, if your opponent draws or adds a card(s) to their hand outside the Draw Phase: You can look at their hand, and if you do, send 1 card from their hand to the PAST. If this card is sent to the PAST: You can add 1 \"Doubtful Eyes of Detective\" from your Deck or PAST to your hand.",
-        "CMC": "BLESSED ERISE Cost: 1 \"Normal entity\". Once per turn, if your opponent draws or adds a card(s) to their hand outside the Draw Phase: You can look at their hand, and if you do, send 1 card from their hand to the PAST. If this card is sent to the PAST: You can add 1 \"Doubtful Eyes of Detective\" from your Deck or PAST to your hand."
+        "CC": "BLESSED ERISE Cost: 1 \"Normal entity\".\nIf your opponent draws outside the Draw Phase, or if a card is added to the hand by your opponent, outside the Draw Phase (once per turn) → send 1 card from your opponent's hand to the PAST",
+        "BC": "BLESSED ERISE Cost: 1 \"Normal entity\".\nIf your opponent draws outside the Draw Phase, or if a card is added to the hand by your opponent, outside the Draw Phase (once per turn) → send 1 card from your opponent's hand to the PAST\nIf this card is sent to the PAST → add 1 \"Doubtful Eyes of Detective\" card from your Deck or PAST to your hand",
+        "CMC": "BLESSED ERISE Cost: 1 \"Normal entity\".\nIf your opponent draws outside the Draw Phase, or if a card is added to the hand by your opponent, outside the Draw Phase (once per turn) → send 1 card from your opponent's hand to the PAST\nIf this card is sent to the PAST → add 1 \"Doubtful Eyes of Detective\" card from your Deck or PAST to your hand"
       },
       "lore": "The lone investigator finally found allies. Armed with meticulous notes and sharper intuition, the detective squad delves deeper into the Voodoo Business, uncovering truths the oligarchs can no longer bury.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/intrigue-eyes-of-detective/"
@@ -124,14 +118,13 @@
       "kind": "blessedErise",
       "faction": "generic",
       "level": 6,
-      "atk": 1560,
-      "def": 1080,
+      "power": 90,
       "maxCircle": "BC",
-      "effect": "BLESSED ERISE Cost: 1 \"Eternal Sentinel of Disapproval\". If a card(s) is sent from the hand or Deck to your opponent's PAST: You can make each player send the top 3 cards of their Deck to the PAST. This card can make a second attack during each Battle Phase. Once per turn (Quick Effect): You can shuffle 2 cards from your PAST into your Deck; target 1 entity your opponent controls and return it to the hand.",
+      "effect": "BLESSED ERISE Cost: 1 \"Eternal Sentinel of Disapproval\".\nIf a card your opponent owns is sent to the PAST from your opponent's hand or Deck except by \"Eternal Sentinel of Disapproval, Blessed Mode\" → each player sends the top 3 cards of their Deck to the PAST\nThis card can make 1 extra attack each Battle Phase\nQuick Effect (once per turn): shuffle 2 cards from your PAST into the Deck → return 1 entity your opponent controls to the hand",
       "profiles": {
-        "CC": "BLESSED ERISE Cost: 1 \"Eternal Sentinel of Disapproval\". If a card(s) is sent from the hand or Deck to your opponent's PAST: You can make each player send the top 3 cards of their Deck to the PAST. This card can make a second attack during each Battle Phase.",
-        "BC": "BLESSED ERISE Cost: 1 \"Eternal Sentinel of Disapproval\". If a card(s) is sent from the hand or Deck to your opponent's PAST: You can make each player send the top 3 cards of their Deck to the PAST. This card can make a second attack during each Battle Phase. Once per turn (Quick Effect): You can shuffle 2 cards from your PAST into your Deck; target 1 entity your opponent controls and return it to the hand.",
-        "CMC": "BLESSED ERISE Cost: 1 \"Eternal Sentinel of Disapproval\". If a card(s) is sent from the hand or Deck to your opponent's PAST: You can make each player send the top 3 cards of their Deck to the PAST. This card can make a second attack during each Battle Phase. Once per turn (Quick Effect): You can shuffle 2 cards from your PAST into your Deck; target 1 entity your opponent controls and return it to the hand."
+        "CC": "BLESSED ERISE Cost: 1 \"Eternal Sentinel of Disapproval\".\nIf a card your opponent owns is sent to the PAST from your opponent's hand or Deck except by \"Eternal Sentinel of Disapproval, Blessed Mode\" → each player sends the top 3 cards of their Deck to the PAST\nThis card can make 1 extra attack each Battle Phase",
+        "BC": "BLESSED ERISE Cost: 1 \"Eternal Sentinel of Disapproval\".\nIf a card your opponent owns is sent to the PAST from your opponent's hand or Deck except by \"Eternal Sentinel of Disapproval, Blessed Mode\" → each player sends the top 3 cards of their Deck to the PAST\nThis card can make 1 extra attack each Battle Phase\nQuick Effect (once per turn): shuffle 2 cards from your PAST into the Deck → return 1 entity your opponent controls to the hand",
+        "CMC": "BLESSED ERISE Cost: 1 \"Eternal Sentinel of Disapproval\".\nIf a card your opponent owns is sent to the PAST from your opponent's hand or Deck except by \"Eternal Sentinel of Disapproval, Blessed Mode\" → each player sends the top 3 cards of their Deck to the PAST\nThis card can make 1 extra attack each Battle Phase\nQuick Effect (once per turn): shuffle 2 cards from your PAST into the Deck → return 1 entity your opponent controls to the hand"
       },
       "lore": "Empowered by the cosmic balance, the ancient entity sheds its silent disgust. Taking a more active role, it steps from the cosmic void to forcefully enforce equilibrium upon the warring factions.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/eternal-sentinel-of-disapproval-blessed-mode/"
@@ -142,15 +135,14 @@
       "category": "entity",
       "kind": "blessedErise",
       "faction": "sakakris",
-      "level": 3,
-      "atk": 550,
-      "def": 500,
+      "level": 5,
+      "power": 75,
       "maxCircle": "BC",
-      "effect": "BLESSED ERISE Cost: 1 \"Awansari\". Once per turn: You can place 2 Corruption Counters on the field, then you can add 1 \"Aura of Sakakris\" or \"Stance Sakakris\" card from your Deck to your hand. (Quick Effect): You can remove 200 Aura Accumulation from this card; equip 1 \"Aura of Sakakris\" from your PAST to an \"Awangan\" or \"Awansari\" entity you control.",
+      "effect": "BLESSED ERISE Cost: 1 \"Awansari\".\nMain Phase (once per turn) → place 2 Corruption Counters on 2 entities (face-up) on the field, then you can add 1 \"Aura of Sakakris\" or \"Stance Sakakris\" card from your Deck to your hand\nQuick Effect: spend 200 Aura Accumulation → equip 1 \"Aura of Sakakris\" card from your PAST to 1 \"Awangan\" or \"Awansari\" entity you control\nIt cannot attack more times than it has Corruption Counters, but can always attack once. After each attack it loses all its Corruption Counters",
       "profiles": {
-        "CC": "BLESSED ERISE Cost: 1 \"Awansari\". Once per turn: You can place 2 Corruption Counters on the field, then you can add 1 \"Aura of Sakakris\" or \"Stance Sakakris\" card from your Deck to your hand.",
-        "BC": "BLESSED ERISE Cost: 1 \"Awansari\". Once per turn: You can place 2 Corruption Counters on the field, then you can add 1 \"Aura of Sakakris\" or \"Stance Sakakris\" card from your Deck to your hand. (Quick Effect): You can remove 200 Aura Accumulation from this card; equip 1 \"Aura of Sakakris\" from your PAST to an \"Awangan\" or \"Awansari\" entity you control.",
-        "CMC": "BLESSED ERISE Cost: 1 \"Awansari\". Once per turn: You can place 2 Corruption Counters on the field, then you can add 1 \"Aura of Sakakris\" or \"Stance Sakakris\" card from your Deck to your hand. (Quick Effect): You can remove 200 Aura Accumulation from this card; equip 1 \"Aura of Sakakris\" from your PAST to an \"Awangan\" or \"Awansari\" entity you control."
+        "CC": "BLESSED ERISE Cost: 1 \"Awansari\".\nMain Phase (once per turn) → place 2 Corruption Counters on 2 entities (face-up) on the field, then you can add 1 \"Aura of Sakakris\" or \"Stance Sakakris\" card from your Deck to your hand\nIt cannot attack more times than it has Corruption Counters, but can always attack once. After each attack it loses all its Corruption Counters",
+        "BC": "BLESSED ERISE Cost: 1 \"Awansari\".\nMain Phase (once per turn) → place 2 Corruption Counters on 2 entities (face-up) on the field, then you can add 1 \"Aura of Sakakris\" or \"Stance Sakakris\" card from your Deck to your hand\nQuick Effect: spend 200 Aura Accumulation → equip 1 \"Aura of Sakakris\" card from your PAST to 1 \"Awangan\" or \"Awansari\" entity you control\nIt cannot attack more times than it has Corruption Counters, but can always attack once. After each attack it loses all its Corruption Counters",
+        "CMC": "BLESSED ERISE Cost: 1 \"Awansari\".\nMain Phase (once per turn) → place 2 Corruption Counters on 2 entities (face-up) on the field, then you can add 1 \"Aura of Sakakris\" or \"Stance Sakakris\" card from your Deck to your hand\nQuick Effect: spend 200 Aura Accumulation → equip 1 \"Aura of Sakakris\" card from your PAST to 1 \"Awangan\" or \"Awansari\" entity you control\nIt cannot attack more times than it has Corruption Counters, but can always attack once. After each attack it loses all its Corruption Counters"
       },
       "lore": "Finding solace away from the unending wars, Awansari retreats into the deep desert caves. In the cool quiet of the stone, she harmonizes her inner solar flare with the natural world's ambient ether, preparing for the true dawn.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/awansari-meditation-of-body-aura-of-sakakris/"
@@ -162,14 +154,13 @@
       "kind": "blessedErise",
       "faction": "floranette",
       "level": 5,
-      "atk": 1150,
-      "def": 600,
+      "power": 75,
       "maxCircle": "BC",
-      "effect": "BLESSED ERISE Cost: 1 \"Malphas\". When this card arrives: You can discard 1 card; your opponent chooses 1 card in their hand and discards it. If this card destroys an opponent's entity by battle: Gain 500 Memories. If an entity you control with \"Floranette\" in its name would be destroyed by your opponent's card effect: You can send 1 card from your hand to the PAST instead. While you control this face-up card, each time you send a \"Floranette\" card from your hand or field to the PAST, you can target 1 face-up entity on the field; it loses 200 ATK/DEF.",
+      "effect": "BLESSED ERISE Cost: 1 \"Malphas\".\nIf this card is Normal or Special ARISEd: discard 1 card → send 1 card from your opponent's hand to the PAST (your opponent chooses)\nIf a \"Floranette\" entity you control would be destroyed by your opponent's card effect: you can send 1 card from your hand to the PAST instead\nIf a \"Floranette\" card you control is sent to the PAST from your hand or field by you → 1 entity (face-up) on the field loses 10 Power",
       "profiles": {
-        "CC": "BLESSED ERISE Cost: 1 \"Malphas\". When this card arrives: You can discard 1 card; your opponent chooses 1 card in their hand and discards it. If this card destroys an opponent's entity by battle: Gain 500 Memories.",
-        "BC": "BLESSED ERISE Cost: 1 \"Malphas\". When this card arrives: You can discard 1 card; your opponent chooses 1 card in their hand and discards it. If this card destroys an opponent's entity by battle: Gain 500 Memories. If an entity you control with \"Floranette\" in its name would be destroyed by your opponent's card effect: You can send 1 card from your hand to the PAST instead. While you control this face-up card, each time you send a \"Floranette\" card from your hand or field to the PAST, you can target 1 face-up entity on the field; it loses 200 ATK/DEF.",
-        "CMC": "BLESSED ERISE Cost: 1 \"Malphas\". When this card arrives: You can discard 1 card; your opponent chooses 1 card in their hand and discards it. If this card destroys an opponent's entity by battle: Gain 500 Memories. If an entity you control with \"Floranette\" in its name would be destroyed by your opponent's card effect: You can send 1 card from your hand to the PAST instead. While you control this face-up card, each time you send a \"Floranette\" card from your hand or field to the PAST, you can target 1 face-up entity on the field; it loses 200 ATK/DEF."
+        "CC": "BLESSED ERISE Cost: 1 \"Malphas\".\nIf this card is Normal or Special ARISEd: discard 1 card → send 1 card from your opponent's hand to the PAST (your opponent chooses)",
+        "BC": "BLESSED ERISE Cost: 1 \"Malphas\".\nIf this card is Normal or Special ARISEd: discard 1 card → send 1 card from your opponent's hand to the PAST (your opponent chooses)\nIf a \"Floranette\" entity you control would be destroyed by your opponent's card effect: you can send 1 card from your hand to the PAST instead\nIf a \"Floranette\" card you control is sent to the PAST from your hand or field by you → 1 entity (face-up) on the field loses 10 Power",
+        "CMC": "BLESSED ERISE Cost: 1 \"Malphas\".\nIf this card is Normal or Special ARISEd: discard 1 card → send 1 card from your opponent's hand to the PAST (your opponent chooses)\nIf a \"Floranette\" entity you control would be destroyed by your opponent's card effect: you can send 1 card from your hand to the PAST instead\nIf a \"Floranette\" card you control is sent to the PAST from your hand or field by you → 1 entity (face-up) on the field loses 10 Power"
       },
       "lore": "From the depths of the smoldering berserker ritual ground, Malphas returns more assured than ever, holding her massive, war-torn axe on the battlefield with ease. Shedding any trace of reckless strain, she looks upon the chaotic crowds with a dangerous, enchanting confidence, a terrifying grace backed by the destructive force of the Floranette cult.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/malphas-the-floranette-blessed-harbinger/"
@@ -180,9 +171,8 @@
       "category": "entity",
       "kind": "arisaPossessed",
       "faction": "syndica",
-      "level": 12,
-      "atk": 616,
-      "def": 567,
+      "level": 9,
+      "power": 117,
       "maxCircle": "CMC",
       "effect": "If a card your opponent controls is Special ARISEd (once per turn) → Special ARISE 1 \"Rebel of Syndica\" entity from your Deck\nIf a \"Syndica\" card you control is shuffled into the Deck (once per turn) → shuffle 1 card from your opponent's entity zones into the Deck\nIf this card is sent to the PAST (once per turn): shuffle 2 \"Syndica\" cards at random from your PAST or banished cards into the Deck → ARISA 1 \"Syndica\" Possessed ARISA from your Extra Deck",
       "profiles": {
@@ -199,18 +189,71 @@
       "category": "entity",
       "kind": "arisaResonant",
       "faction": "floranette",
-      "level": 2,
-      "atk": 1200,
-      "def": 1922,
-      "maxCircle": "CC",
-      "effect": "RESONANT ARISA Cost: 1 \"Silverheart\" + 1 Fire entity.\nWhen your opponent activates a card or effect (once per turn) → destroy that card, then equip 1 \"Floranette\" ARMORY from your Deck to this card",
+      "level": 1,
+      "power": 20,
+      "maxCircle": "CMC",
+      "effect": "RESONANT ARISA Cost: 1 \"Silverheart\".\nWhen your opponent activates a card or effect (once per turn) → destroy that card, then equip 1 \"Floranette\" ARMORY from your Deck to this card",
       "profiles": {
-        "CC": "RESONANT ARISA Cost: 1 \"Silverheart\" + 1 Fire entity.\nWhen your opponent activates a card or effect (once per turn) → destroy that card, then equip 1 \"Floranette\" ARMORY from your Deck to this card",
-        "BC": "RESONANT ARISA Cost: 1 \"Silverheart\" + 1 Fire entity.\nWhen your opponent activates a card or effect (once per turn) → destroy that card, then equip 1 \"Floranette\" ARMORY from your Deck to this card",
-        "CMC": "RESONANT ARISA Cost: 1 \"Silverheart\" + 1 Fire entity.\nWhen your opponent activates a card or effect (once per turn) → destroy that card, then equip 1 \"Floranette\" ARMORY from your Deck to this card"
+        "CC": "RESONANT ARISA Cost: 1 \"Silverheart\".\nWhen your opponent activates a card or effect (once per turn) → destroy that card, then equip 1 \"Floranette\" ARMORY from your Deck to this card",
+        "BC": "RESONANT ARISA Cost: 1 \"Silverheart\".\nWhen your opponent activates a card or effect (once per turn) → destroy that card, then equip 1 \"Floranette\" ARMORY from your Deck to this card",
+        "CMC": "RESONANT ARISA Cost: 1 \"Silverheart\".\nWhen your opponent activates a card or effect (once per turn) → destroy that card, then equip 1 \"Floranette\" ARMORY from your Deck to this card"
       },
-      "lore": "",
+      "lore": "Silverheart lay in the dark with blue flame cupped in her hands. She could still remember the weight of the apple basket and the sound it made when it hit the stones.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/silverheart-remembrance/"
+    },
+    {
+      "id": "sierra-grandchild-of-kael-the-empress",
+      "name": "Sierra Kael Grandchild of The Empress",
+      "category": "entity",
+      "kind": "blessedErise",
+      "faction": "darkmagia",
+      "level": 5,
+      "power": 75,
+      "maxCircle": "CC",
+      "effect": "BLESSED ERISE Cost: 1 (\"Kael of Darkmagia\" or \"Kael, The Darkmagia Harbinger\") entity.\nIf you include this card in your deck, all other entities in your Main, Extra and Erise Decks must have names containing \"Sierra Kael\", \"Kael, the Darkmagia Harbinger\", \"Kael of Darkmagia\", \"Untold Truth\" or \"Racism Perspective\"\nAutonomous Future: records each effect of a \"Racism Perspective\" or \"Untold Truth\" card you activate, as printed, the moment it is activated (its costs paid against the other player included; names and archetypes are not copied) (+150 Aura), filed in Flaming, Ocean and Windy logs; negations are not recorded. When a chain reaches Chain Link 5, it spends 50 Aura and replays a random record by itself (that record is used up)",
+      "profiles": {
+        "CC": "BLESSED ERISE Cost: 1 (\"Kael of Darkmagia\" or \"Kael, The Darkmagia Harbinger\") entity.\nIf you include this card in your deck, all other entities in your Main, Extra and Erise Decks must have names containing \"Sierra Kael\", \"Kael, the Darkmagia Harbinger\", \"Kael of Darkmagia\", \"Untold Truth\" or \"Racism Perspective\"\nAutonomous Future: records each effect of a \"Racism Perspective\" or \"Untold Truth\" card you activate, as printed, the moment it is activated (its costs paid against the other player included; names and archetypes are not copied) (+150 Aura), filed in Flaming, Ocean and Windy logs; negations are not recorded. When a chain reaches Chain Link 5, it spends 50 Aura and replays a random record by itself (that record is used up)",
+        "BC": "BLESSED ERISE Cost: 1 (\"Kael of Darkmagia\" or \"Kael, The Darkmagia Harbinger\") entity.\nIf you include this card in your deck, all other entities in your Main, Extra and Erise Decks must have names containing \"Sierra Kael\", \"Kael, the Darkmagia Harbinger\", \"Kael of Darkmagia\", \"Untold Truth\" or \"Racism Perspective\"\nAutonomous Future: records each effect of a \"Racism Perspective\" or \"Untold Truth\" card you activate, as printed, the moment it is activated (its costs paid against the other player included; names and archetypes are not copied) (+150 Aura), filed in Flaming, Ocean and Windy logs; negations are not recorded. When a chain reaches Chain Link 5, it spends 50 Aura and replays a random record by itself (that record is used up)",
+        "CMC": "BLESSED ERISE Cost: 1 (\"Kael of Darkmagia\" or \"Kael, The Darkmagia Harbinger\") entity.\nIf you include this card in your deck, all other entities in your Main, Extra and Erise Decks must have names containing \"Sierra Kael\", \"Kael, the Darkmagia Harbinger\", \"Kael of Darkmagia\", \"Untold Truth\" or \"Racism Perspective\"\nAutonomous Future: records each effect of a \"Racism Perspective\" or \"Untold Truth\" card you activate, as printed, the moment it is activated (its costs paid against the other player included; names and archetypes are not copied) (+150 Aura), filed in Flaming, Ocean and Windy logs; negations are not recorded. When a chain reaches Chain Link 5, it spends 50 Aura and replays a random record by itself (that record is used up)"
+      },
+      "lore": "If only my father, my family was not discriminated by both other nation of the past nor by Darkmagian for being a descendant to Gulotone Kael, a clone of two hated figure in the past, I would never took this path in life",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/sierra-grandchild-of-kael-the-empress/"
+    },
+    {
+      "id": "racism-perspective-fake-empress-bloodline",
+      "name": "Racism Perspective : Fake Empress Bloodline",
+      "category": "caster",
+      "kind": "armory",
+      "faction": "generic",
+      "level": 0,
+      "power": 0,
+      "maxCircle": "CC",
+      "effect": "Activate, as Chain Link 2 or higher (once per turn) → create 2 \"Sierra Kael Tokens\" (Level 3 Water, Power 30; Autonomous Future: records nothing by itself, filed in Flaming, Ocean and Windy logs; a log executes at 2 records)",
+      "profiles": {
+        "CC": "Activate, as Chain Link 2 or higher (once per turn) → create 2 \"Sierra Kael Tokens\" (Level 3 Water, Power 30; Autonomous Future: records nothing by itself, filed in Flaming, Ocean and Windy logs; a log executes at 2 records)",
+        "BC": "Activate, as Chain Link 2 or higher (once per turn) → create 2 \"Sierra Kael Tokens\" (Level 3 Water, Power 30; Autonomous Future: records nothing by itself, filed in Flaming, Ocean and Windy logs; a log executes at 2 records)",
+        "CMC": "Activate, as Chain Link 2 or higher (once per turn) → create 2 \"Sierra Kael Tokens\" (Level 3 Water, Power 30; Autonomous Future: records nothing by itself, filed in Flaming, Ocean and Windy logs; a log executes at 2 records)"
+      },
+      "lore": "\"Go away, breed of Floranette Lab\" said a children at the playground. \"L-leave me alone!\" said Kael The First. ",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/racism-perspective-fake-empress-bloodline/"
+    },
+    {
+      "id": "racism-perspective-turmoil-in-a-melting-pot",
+      "name": "Racism Perspective : Turmoil in a Melting Pot",
+      "category": "entity",
+      "kind": "normal",
+      "faction": "darkmagia",
+      "level": 4,
+      "power": 40,
+      "maxCircle": "CC",
+      "effect": "Autonomous Mannequin: when a log holds 2 records, Special ARISE 1 \"Sierra Kael Token\" (Level 1) and move that whole log into it instead of executing it (if you have no free Entity Zone, the log executes). That Token: Once per turn, you can activate its oldest record by itself (that record is removed from it); when that leaves it with no records, destroy it",
+      "profiles": {
+        "CC": "Autonomous Mannequin: when a log holds 2 records, Special ARISE 1 \"Sierra Kael Token\" (Level 1) and move that whole log into it instead of executing it (if you have no free Entity Zone, the log executes). That Token: Once per turn, you can activate its oldest record by itself (that record is removed from it); when that leaves it with no records, destroy it",
+        "BC": "Autonomous Mannequin: when a log holds 2 records, Special ARISE 1 \"Sierra Kael Token\" (Level 1) and move that whole log into it instead of executing it (if you have no free Entity Zone, the log executes). That Token: Once per turn, you can activate its oldest record by itself (that record is removed from it); when that leaves it with no records, destroy it",
+        "CMC": "Autonomous Mannequin: when a log holds 2 records, Special ARISE 1 \"Sierra Kael Token\" (Level 1) and move that whole log into it instead of executing it (if you have no free Entity Zone, the log executes). That Token: Once per turn, you can activate its oldest record by itself (that record is removed from it); when that leaves it with no records, destroy it"
+      },
+      "lore": "My grandfather is in prison for war crimes. But I do believe it is just the fate of those who lose the war. If Kael The Empress and Silverheart Army had won things will never be like this. ",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/racism-perspective-turmoil-in-a-melting-pot/"
     }
   ]
 }

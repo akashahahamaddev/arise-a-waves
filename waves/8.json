@@ -5,19 +5,18 @@
   "cards": [
     {
       "id": "aisya-the-first-syndica-riot-act-queen-pin",
-      "name": "Aisya the First, Syndica Riot Act Queen-Pin",
+      "name": "Aisya the First Riot Act Queen-Pin",
       "category": "entity",
       "kind": "arisaPossessed",
       "faction": "syndica",
-      "level": 8,
-      "atk": 1064,
-      "def": 924,
+      "level": 6,
+      "power": 78,
       "maxCircle": "CMC",
-      "effect": "POSSESSED ARISA Cost: 1000 Memories + 2 Syndica entities from your hand or field to the PAST. You can only ARISA 1 Riot Act ARISA entity per turn. While on the field or in the PAST, this card is also treated as a Mob Justice card. If this card is ARISA: You can add 1 Riot Act Sacrificial entity from your Deck or PAST to your hand. When your opponent activates a card or effect, while you control another face-up Syndica entity (Quick Effect): You can pay 1000 Memories; negate that effect. You can only use each effect of \"Aisya the First, Syndica Riot Act Queen-Pin\" once per turn.",
+      "effect": "ARISA Cost: 50 Memories + send 2 \"Syndica\" entities from your hand or field to the PAST.\nOn the field and in the PAST, this card is also treated as \"Mob Justice\"\nWhen your opponent activates a card or effect (once per turn, by name), if you control 1 or more \"Syndica\" entity (other than this card): pay 50 Memories → negate that activation\nMain Phase (once per turn, by name): pay this card's ARISA Cost → Possessed ARISA this card from your Extra Deck\nYou can only summon 1 \"Riot Act\" ARISA per turn, by any means. It leaves your Extra Deck only by its own ARISA. It can only be ARISA by \"Mob Justice\" cards or itself",
       "profiles": {
-        "CC": "POSSESSED ARISA Cost: 1000 Memories + 2 Syndica entities from your hand or field to the PAST. You can only ARISA 1 Riot Act ARISA entity per turn. While on the field or in the PAST, this card is also treated as a Mob Justice card. If this card is ARISA: You can add 1 Riot Act Sacrificial entity from your Deck or PAST to your hand. You can only use each effect of \"Aisya the First, Syndica Riot Act Queen-Pin\" once per turn.",
-        "BC": "POSSESSED ARISA Cost: 1000 Memories + 2 Syndica entities from your hand or field to the PAST. You can only ARISA 1 Riot Act ARISA entity per turn. While on the field or in the PAST, this card is also treated as a Mob Justice card. If this card is ARISA: You can add 1 Riot Act Sacrificial entity from your Deck or PAST to your hand. When your opponent activates a card or effect, while you control another face-up Syndica entity (Quick Effect): You can pay 1000 Memories; negate that effect. You can only use each effect of \"Aisya the First, Syndica Riot Act Queen-Pin\" once per turn.",
-        "CMC": "POSSESSED ARISA Cost: 1000 Memories + 2 Syndica entities from your hand or field to the PAST. You can only ARISA 1 Riot Act ARISA entity per turn. While on the field or in the PAST, this card is also treated as a Mob Justice card. If this card is ARISA: You can add 1 Riot Act Sacrificial entity from your Deck or PAST to your hand. When your opponent activates a card or effect, while you control another face-up Syndica entity (Quick Effect): You can pay 1000 Memories; negate that effect. You can only use each effect of \"Aisya the First, Syndica Riot Act Queen-Pin\" once per turn."
+        "CC": "ARISA Cost: 50 Memories + send 2 \"Syndica\" entities from your hand or field to the PAST.\nOn the field and in the PAST, this card is also treated as \"Mob Justice\"\nMain Phase (once per turn, by name): pay this card's ARISA Cost → Possessed ARISA this card from your Extra Deck\nYou can only summon 1 \"Riot Act\" ARISA per turn, by any means. It leaves your Extra Deck only by its own ARISA. It can only be ARISA by \"Mob Justice\" cards or itself",
+        "BC": "ARISA Cost: 50 Memories + send 2 \"Syndica\" entities from your hand or field to the PAST.\nOn the field and in the PAST, this card is also treated as \"Mob Justice\"\nWhen your opponent activates a card or effect (once per turn, by name), if you control 1 or more \"Syndica\" entity (other than this card): pay 50 Memories → negate that activation\nMain Phase (once per turn, by name): pay this card's ARISA Cost → Possessed ARISA this card from your Extra Deck\nYou can only summon 1 \"Riot Act\" ARISA per turn, by any means. It leaves your Extra Deck only by its own ARISA. It can only be ARISA by \"Mob Justice\" cards or itself",
+        "CMC": "ARISA Cost: 50 Memories + send 2 \"Syndica\" entities from your hand or field to the PAST.\nOn the field and in the PAST, this card is also treated as \"Mob Justice\"\nWhen your opponent activates a card or effect (once per turn, by name), if you control 1 or more \"Syndica\" entity (other than this card): pay 50 Memories → negate that activation\nMain Phase (once per turn, by name): pay this card's ARISA Cost → Possessed ARISA this card from your Extra Deck\nYou can only summon 1 \"Riot Act\" ARISA per turn, by any means. It leaves your Extra Deck only by its own ARISA. It can only be ARISA by \"Mob Justice\" cards or itself"
       },
       "lore": "From her nightclub's VIP overlook, Aisya the First pushes up her glasses. Purple Runisia runes mark her right sleeve; Green Stance Sakakris lights her left. Rais the Second's sister and Mich's aunt writes the underworld's laws without needing a boardroom.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/aisya-the-first-syndica-riot-act-queen-pin/"
@@ -28,15 +27,14 @@
       "category": "entity",
       "kind": "arisaErosion",
       "faction": "syndica",
-      "level": 8,
-      "atk": 236,
-      "def": 216,
+      "level": 3,
+      "power": 39,
       "maxCircle": "CMC",
-      "effect": "EROSION ARISA Cost: 1000 Memories + 2 Syndica entities from your hand or field to the PAST. You can only ARISA 1 Riot Act ARISA entity per turn. While on the field or in the PAST, this card is also treated as a Mob Justice card. If this card is ARISA: You can Special ARISE 1 non-ARISA Syndica entity from your PAST, then, if you control another Mob Justice entity, you can destroy 1 card your opponent controls. When your opponent activates a card or effect (Quick Effect): You can pay 1000 Memories; Special ARISE 1 non-ARISA Syndica entity from your PAST. You can only use each effect of \"Mich Leon Selene Rais the Second of Syndica Riot Act\" once per turn. This card can make a second attack during each Battle Phase.",
+      "effect": "ARISA Cost: 50 Memories + send 2 \"Syndica\" entities from your hand or field to the PAST.\nWhen your opponent activates a card or effect (once per turn, by name): pay 50 Memories → Special ARISE 1 \"Syndica\" entity from your PAST\nMain Phase (once per turn, by name): pay this card's ARISA Cost → Erosion ARISA this card from your Extra Deck\nYou can only summon 1 \"Riot Act\" ARISA per turn, by any means. It leaves your Extra Deck only by its own ARISA. It can only be ARISA by \"Mob Justice\" cards or itself\nOn the field and in the PAST, this card is also treated as \"Mob Justice\"\nWhile you control 2 or more \"Syndica\" entities, this card gains 20 Power",
       "profiles": {
-        "CC": "EROSION ARISA Cost: 1000 Memories + 2 Syndica entities from your hand or field to the PAST. You can only ARISA 1 Riot Act ARISA entity per turn. While on the field or in the PAST, this card is also treated as a Mob Justice card. If this card is ARISA: You can Special ARISE 1 non-ARISA Syndica entity from your PAST, then, if you control another Mob Justice entity, you can destroy 1 card your opponent controls. You can only use each effect of \"Mich Leon Selene Rais the Second of Syndica Riot Act\" once per turn. This card can make a second attack during each Battle Phase.",
-        "BC": "EROSION ARISA Cost: 1000 Memories + 2 Syndica entities from your hand or field to the PAST. You can only ARISA 1 Riot Act ARISA entity per turn. While on the field or in the PAST, this card is also treated as a Mob Justice card. If this card is ARISA: You can Special ARISE 1 non-ARISA Syndica entity from your PAST, then, if you control another Mob Justice entity, you can destroy 1 card your opponent controls. When your opponent activates a card or effect (Quick Effect): You can pay 1000 Memories; Special ARISE 1 non-ARISA Syndica entity from your PAST. You can only use each effect of \"Mich Leon Selene Rais the Second of Syndica Riot Act\" once per turn. This card can make a second attack during each Battle Phase.",
-        "CMC": "EROSION ARISA Cost: 1000 Memories + 2 Syndica entities from your hand or field to the PAST. You can only ARISA 1 Riot Act ARISA entity per turn. While on the field or in the PAST, this card is also treated as a Mob Justice card. If this card is ARISA: You can Special ARISE 1 non-ARISA Syndica entity from your PAST, then, if you control another Mob Justice entity, you can destroy 1 card your opponent controls. When your opponent activates a card or effect (Quick Effect): You can pay 1000 Memories; Special ARISE 1 non-ARISA Syndica entity from your PAST. You can only use each effect of \"Mich Leon Selene Rais the Second of Syndica Riot Act\" once per turn. This card can make a second attack during each Battle Phase."
+        "CC": "ARISA Cost: 50 Memories + send 2 \"Syndica\" entities from your hand or field to the PAST.\nMain Phase (once per turn, by name): pay this card's ARISA Cost → Erosion ARISA this card from your Extra Deck\nYou can only summon 1 \"Riot Act\" ARISA per turn, by any means. It leaves your Extra Deck only by its own ARISA. It can only be ARISA by \"Mob Justice\" cards or itself\nOn the field and in the PAST, this card is also treated as \"Mob Justice\"\nWhile you control 2 or more \"Syndica\" entities, this card gains 20 Power",
+        "BC": "ARISA Cost: 50 Memories + send 2 \"Syndica\" entities from your hand or field to the PAST.\nWhen your opponent activates a card or effect (once per turn, by name): pay 50 Memories → Special ARISE 1 \"Syndica\" entity from your PAST\nMain Phase (once per turn, by name): pay this card's ARISA Cost → Erosion ARISA this card from your Extra Deck\nYou can only summon 1 \"Riot Act\" ARISA per turn, by any means. It leaves your Extra Deck only by its own ARISA. It can only be ARISA by \"Mob Justice\" cards or itself\nOn the field and in the PAST, this card is also treated as \"Mob Justice\"\nWhile you control 2 or more \"Syndica\" entities, this card gains 20 Power",
+        "CMC": "ARISA Cost: 50 Memories + send 2 \"Syndica\" entities from your hand or field to the PAST.\nWhen your opponent activates a card or effect (once per turn, by name): pay 50 Memories → Special ARISE 1 \"Syndica\" entity from your PAST\nMain Phase (once per turn, by name): pay this card's ARISA Cost → Erosion ARISA this card from your Extra Deck\nYou can only summon 1 \"Riot Act\" ARISA per turn, by any means. It leaves your Extra Deck only by its own ARISA. It can only be ARISA by \"Mob Justice\" cards or itself\nOn the field and in the PAST, this card is also treated as \"Mob Justice\"\nWhile you control 2 or more \"Syndica\" entities, this card gains 20 Power"
       },
       "lore": "Lime-green celestial runes blaze along Mich's forearms as he leads the street resistance. His father built the tower; he will not let its foundation rot.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/mich-leon-selene-rais-the-second-of-syndica-riot-act/"
@@ -48,52 +46,49 @@
       "kind": "sacrificial",
       "faction": "syndica",
       "level": 5,
-      "atk": 700,
-      "def": 900,
+      "power": 60,
       "maxCircle": "BC",
-      "effect": "During your opponent's turn, when your opponent activates a card or effect or declares an attack (Quick Effect): You can pay 1200 Memories; Special ARISE this card from your hand or PAST. You can only Special ARISE 1 Riot Act Sacrificial entity per turn this way. If this card is Special ARISE by a Riot Act card's effect: You can send up to 2 Syndica cards from your Deck to the PAST. You can only use each effect of \"Mich Leon Selene Rais the Second of Syndica: Mourning\" once per turn.",
+      "effect": "When your opponent activates a card or effect (only 1 \"Riot Act Sacrificial\" per turn this way) (once per turn, by name), if during your opponent's turn: pay 60 Memories → Special ARISE this card\nIf this card is Special ARISEd by the effect of a \"Riot Act\" card (once per turn, by name) → send up to 2 \"Syndica\" cards from your Deck to the PAST\nWhile you control 2 or more \"Syndica\" entities, this card gains 20 Power",
       "profiles": {
-        "CC": "During your opponent's turn, when your opponent activates a card or effect or declares an attack (Quick Effect): You can pay 1200 Memories; Special ARISE this card from your hand or PAST. You can only Special ARISE 1 Riot Act Sacrificial entity per turn this way. You can only use each effect of \"Mich Leon Selene Rais the Second of Syndica: Mourning\" once per turn.",
-        "BC": "During your opponent's turn, when your opponent activates a card or effect or declares an attack (Quick Effect): You can pay 1200 Memories; Special ARISE this card from your hand or PAST. You can only Special ARISE 1 Riot Act Sacrificial entity per turn this way. If this card is Special ARISE by a Riot Act card's effect: You can send up to 2 Syndica cards from your Deck to the PAST. You can only use each effect of \"Mich Leon Selene Rais the Second of Syndica: Mourning\" once per turn.",
-        "CMC": "During your opponent's turn, when your opponent activates a card or effect or declares an attack (Quick Effect): You can pay 1200 Memories; Special ARISE this card from your hand or PAST. You can only Special ARISE 1 Riot Act Sacrificial entity per turn this way. If this card is Special ARISE by a Riot Act card's effect: You can send up to 2 Syndica cards from your Deck to the PAST. You can only use each effect of \"Mich Leon Selene Rais the Second of Syndica: Mourning\" once per turn."
+        "CC": "When your opponent activates a card or effect (only 1 \"Riot Act Sacrificial\" per turn this way) (once per turn, by name), if during your opponent's turn: pay 60 Memories → Special ARISE this card\nWhile you control 2 or more \"Syndica\" entities, this card gains 20 Power",
+        "BC": "When your opponent activates a card or effect (only 1 \"Riot Act Sacrificial\" per turn this way) (once per turn, by name), if during your opponent's turn: pay 60 Memories → Special ARISE this card\nIf this card is Special ARISEd by the effect of a \"Riot Act\" card (once per turn, by name) → send up to 2 \"Syndica\" cards from your Deck to the PAST\nWhile you control 2 or more \"Syndica\" entities, this card gains 20 Power",
+        "CMC": "When your opponent activates a card or effect (only 1 \"Riot Act Sacrificial\" per turn this way) (once per turn, by name), if during your opponent's turn: pay 60 Memories → Special ARISE this card\nIf this card is Special ARISEd by the effect of a \"Riot Act\" card (once per turn, by name) → send up to 2 \"Syndica\" cards from your Deck to the PAST\nWhile you control 2 or more \"Syndica\" entities, this card gains 20 Power"
       },
       "lore": "In a dim loft, Mich cleans his sidearm beside incense and Leon's workshop portrait. He remembers her halo-phosphor-stained hands and the laugh that disarmed councilmen: \"I haven't forgotten what you built this for, Mother.\"",
       "wiki": "https://arise-a.akashahahamad.cc/cards/mich-leon-selene-rais-the-second-miss-his-late-mother/"
     },
     {
       "id": "mich-leon-selene-rais-the-second-of-syndica-riot-act-family",
-      "name": "Mich Leon Selene Rais the Second of Syndica: Family",
+      "name": "Mich Leon and the Beloved Wife",
       "category": "entity",
       "kind": "sacrificial",
       "faction": "syndica",
-      "level": 6,
-      "atk": 814,
-      "def": 945,
+      "level": 5,
+      "power": 60,
       "maxCircle": "CMC",
-      "effect": "During your opponent's turn, when your opponent activates a card or effect or declares an attack (Quick Effect): You can pay 1200 Memories; Special ARISE this card from your hand or PAST. You can only Special ARISE 1 Riot Act Sacrificial entity per turn this way. If this card is Special ARISE by a Riot Act card's effect: You can add 1 non-ARISA Syndica card from your Deck to your hand. You can only use each effect of \"Mich Leon Selene Rais the Second of Syndica: Family\" once per turn. This card can make a second attack during each Battle Phase.",
+      "effect": "If this card is Special ARISEd by the effect of a \"Riot Act\" card (once per turn, by name) → add 1 \"Syndica\" card (except ARISA) from your Deck to your hand\nThis card can make 1 extra attack each Battle Phase",
       "profiles": {
-        "CC": "During your opponent's turn, when your opponent activates a card or effect or declares an attack (Quick Effect): You can pay 1200 Memories; Special ARISE this card from your hand or PAST. You can only Special ARISE 1 Riot Act Sacrificial entity per turn this way. You can only use each effect of \"Mich Leon Selene Rais the Second of Syndica: Family\" once per turn.",
-        "BC": "During your opponent's turn, when your opponent activates a card or effect or declares an attack (Quick Effect): You can pay 1200 Memories; Special ARISE this card from your hand or PAST. You can only Special ARISE 1 Riot Act Sacrificial entity per turn this way. If this card is Special ARISE by a Riot Act card's effect: You can add 1 non-ARISA Syndica card from your Deck to your hand. You can only use each effect of \"Mich Leon Selene Rais the Second of Syndica: Family\" once per turn.",
-        "CMC": "During your opponent's turn, when your opponent activates a card or effect or declares an attack (Quick Effect): You can pay 1200 Memories; Special ARISE this card from your hand or PAST. You can only Special ARISE 1 Riot Act Sacrificial entity per turn this way. If this card is Special ARISE by a Riot Act card's effect: You can add 1 non-ARISA Syndica card from your Deck to your hand. You can only use each effect of \"Mich Leon Selene Rais the Second of Syndica: Family\" once per turn. This card can make a second attack during each Battle Phase."
+        "CC": "",
+        "BC": "If this card is Special ARISEd by the effect of a \"Riot Act\" card (once per turn, by name) → add 1 \"Syndica\" card (except ARISA) from your Deck to your hand",
+        "CMC": "If this card is Special ARISEd by the effect of a \"Riot Act\" card (once per turn, by name) → add 1 \"Syndica\" card (except ARISA) from your Deck to your hand\nThis card can make 1 extra attack each Battle Phase"
       },
       "lore": "Mich and his wife stand shoulder to shoulder beneath rain-soaked neon, their matching wedding rings gleaming. Their bond joins a rebel prince and a strategist who knows when to pull his punches.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/mich-leon-selene-rais-the-second-of-syndica-riot-act-family/"
     },
     {
       "id": "mich-leon-selene-rais-the-second-syndica-riot-act-happy-family",
-      "name": "Mich Leon Selene Rais the Second, Syndica Joy",
+      "name": "Mich Leon Small family",
       "category": "entity",
       "kind": "sacrificial",
       "faction": "syndica",
       "level": 5,
-      "atk": 1300,
-      "def": 1100,
+      "power": 60,
       "maxCircle": "BC",
-      "effect": "During your opponent's turn, when your opponent activates a card or effect or declares an attack (Quick Effect): You can pay 1200 Memories; Special ARISE this card from your hand or PAST. You can only Special ARISE 1 Riot Act Sacrificial entity per turn this way. If this card is Special ARISE by a Riot Act card's effect: You can add 1 non-ARISA Syndica card from your PAST to your hand, then gain 800 Memories. You can only use each effect of \"Mich Leon Selene Rais the Second, Syndica Joy\" once per turn.",
+      "effect": "When your opponent activates a card or effect (only 1 \"Riot Act Sacrificial\" per turn this way) (once per turn, by name), if during your opponent's turn: pay 60 Memories → Special ARISE this card\nWhen your opponent declares an attack (only 1 \"Riot Act Sacrificial\" per turn this way) (once per turn, by name), if during your opponent's turn: pay 60 Memories → Special ARISE this card\nIf this card is Special ARISEd by the effect of a \"Riot Act\" card (once per turn, by name) → add 1 \"Syndica\" card (except ARISA) from your PAST to your hand, and if you do, gain 40 Memories",
       "profiles": {
-        "CC": "During your opponent's turn, when your opponent activates a card or effect or declares an attack (Quick Effect): You can pay 1200 Memories; Special ARISE this card from your hand or PAST. You can only Special ARISE 1 Riot Act Sacrificial entity per turn this way. You can only use each effect of \"Mich Leon Selene Rais the Second, Syndica Joy\" once per turn.",
-        "BC": "During your opponent's turn, when your opponent activates a card or effect or declares an attack (Quick Effect): You can pay 1200 Memories; Special ARISE this card from your hand or PAST. You can only Special ARISE 1 Riot Act Sacrificial entity per turn this way. If this card is Special ARISE by a Riot Act card's effect: You can add 1 non-ARISA Syndica card from your PAST to your hand, then gain 800 Memories. You can only use each effect of \"Mich Leon Selene Rais the Second, Syndica Joy\" once per turn.",
-        "CMC": "During your opponent's turn, when your opponent activates a card or effect or declares an attack (Quick Effect): You can pay 1200 Memories; Special ARISE this card from your hand or PAST. You can only Special ARISE 1 Riot Act Sacrificial entity per turn this way. If this card is Special ARISE by a Riot Act card's effect: You can add 1 non-ARISA Syndica card from your PAST to your hand, then gain 800 Memories. You can only use each effect of \"Mich Leon Selene Rais the Second, Syndica Joy\" once per turn."
+        "CC": "When your opponent activates a card or effect (only 1 \"Riot Act Sacrificial\" per turn this way) (once per turn, by name), if during your opponent's turn: pay 60 Memories → Special ARISE this card\nWhen your opponent declares an attack (only 1 \"Riot Act Sacrificial\" per turn this way) (once per turn, by name), if during your opponent's turn: pay 60 Memories → Special ARISE this card",
+        "BC": "When your opponent activates a card or effect (only 1 \"Riot Act Sacrificial\" per turn this way) (once per turn, by name), if during your opponent's turn: pay 60 Memories → Special ARISE this card\nWhen your opponent declares an attack (only 1 \"Riot Act Sacrificial\" per turn this way) (once per turn, by name), if during your opponent's turn: pay 60 Memories → Special ARISE this card\nIf this card is Special ARISEd by the effect of a \"Riot Act\" card (once per turn, by name) → add 1 \"Syndica\" card (except ARISA) from your PAST to your hand, and if you do, gain 40 Memories",
+        "CMC": "When your opponent activates a card or effect (only 1 \"Riot Act Sacrificial\" per turn this way) (once per turn, by name), if during your opponent's turn: pay 60 Memories → Special ARISE this card\nWhen your opponent declares an attack (only 1 \"Riot Act Sacrificial\" per turn this way) (once per turn, by name), if during your opponent's turn: pay 60 Memories → Special ARISE this card\nIf this card is Special ARISEd by the effect of a \"Riot Act\" card (once per turn, by name) → add 1 \"Syndica\" card (except ARISA) from your PAST to your hand, and if you do, gain 40 Memories"
       },
       "lore": "A dark, spiky child-halo floats above Tristana's purple curls as her parents shelter her from the city lights. Runisia, Darkmagia and Syndica meet in one small heart; they would rebuild the city to protect her laugh.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/mich-leon-selene-rais-the-second-syndica-riot-act-happy-family/"
@@ -104,15 +99,14 @@
       "category": "entity",
       "kind": "sacrificial",
       "faction": "syndica",
-      "level": 6,
-      "atk": 875,
-      "def": 600,
+      "level": 5,
+      "power": 60,
       "maxCircle": "BC",
-      "effect": "During your opponent's turn, when your opponent activates a card or effect or declares an attack (Quick Effect): You can pay 1200 Memories; Special ARISE this card from your hand or PAST. You can only Special ARISE 1 Riot Act Sacrificial entity per turn this way. If this card is Special ARISE by a Riot Act card's effect: You can destroy 1 face-up entity your opponent controls with ATK less than or equal to this card's. You can only use each effect of \"Syndica Mob Justice / Riot Act: Family Brawl\" once per turn.",
+      "effect": "When your opponent declares an attack (only 1 \"Riot Act Sacrificial\" per turn this way) (once per turn, by name), if during your opponent's turn: pay 60 Memories → Special ARISE this card\nIf this card is Special ARISEd by the effect of a \"Riot Act\" card (once per turn, by name) → destroy 1 entity (with Power less than or equal to this card's, face-up) your opponent controls\nEach \"Syndica\" entity you control inflicts piercing damage",
       "profiles": {
-        "CC": "During your opponent's turn, when your opponent activates a card or effect or declares an attack (Quick Effect): You can pay 1200 Memories; Special ARISE this card from your hand or PAST. You can only Special ARISE 1 Riot Act Sacrificial entity per turn this way. You can only use each effect of \"Syndica Mob Justice / Riot Act: Family Brawl\" once per turn.",
-        "BC": "During your opponent's turn, when your opponent activates a card or effect or declares an attack (Quick Effect): You can pay 1200 Memories; Special ARISE this card from your hand or PAST. You can only Special ARISE 1 Riot Act Sacrificial entity per turn this way. If this card is Special ARISE by a Riot Act card's effect: You can destroy 1 face-up entity your opponent controls with ATK less than or equal to this card's. You can only use each effect of \"Syndica Mob Justice / Riot Act: Family Brawl\" once per turn.",
-        "CMC": "During your opponent's turn, when your opponent activates a card or effect or declares an attack (Quick Effect): You can pay 1200 Memories; Special ARISE this card from your hand or PAST. You can only Special ARISE 1 Riot Act Sacrificial entity per turn this way. If this card is Special ARISE by a Riot Act card's effect: You can destroy 1 face-up entity your opponent controls with ATK less than or equal to this card's. You can only use each effect of \"Syndica Mob Justice / Riot Act: Family Brawl\" once per turn."
+        "CC": "When your opponent declares an attack (only 1 \"Riot Act Sacrificial\" per turn this way) (once per turn, by name), if during your opponent's turn: pay 60 Memories → Special ARISE this card\nEach \"Syndica\" entity you control inflicts piercing damage",
+        "BC": "When your opponent declares an attack (only 1 \"Riot Act Sacrificial\" per turn this way) (once per turn, by name), if during your opponent's turn: pay 60 Memories → Special ARISE this card\nIf this card is Special ARISEd by the effect of a \"Riot Act\" card (once per turn, by name) → destroy 1 entity (with Power less than or equal to this card's, face-up) your opponent controls\nEach \"Syndica\" entity you control inflicts piercing damage",
+        "CMC": "When your opponent declares an attack (only 1 \"Riot Act Sacrificial\" per turn this way) (once per turn, by name), if during your opponent's turn: pay 60 Memories → Special ARISE this card\nIf this card is Special ARISEd by the effect of a \"Riot Act\" card (once per turn, by name) → destroy 1 entity (with Power less than or equal to this card's, face-up) your opponent controls\nEach \"Syndica\" entity you control inflicts piercing damage"
       },
       "lore": "Rain falls on Rais the Second's torn suit and Mich's tuxedo as father and son trade runic right hooks. Neither draws a lethal weapon. The press calls it district war; the family calls it Sunday dinner.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/syndica-mob-justice-riot-act-family-brawl/"
@@ -124,14 +118,13 @@
       "kind": "normal",
       "faction": "floranette",
       "level": 4,
-      "atk": 1203,
-      "def": 1203,
+      "power": 40,
       "maxCircle": "BC",
-      "effect": "When a card battles (once per turn) → Special ARISE this card, then gain 500 Memories\nIf this card is Special ARISEd → add 1 \"Berserker Cult\" Restrain from your Deck, PAST or banished cards to your hand",
+      "effect": "When a card battles (once per turn) → Special ARISE this card from your hand, then gain 25 Memories\nIf this card is Special ARISEd → add 1 \"Berserker Cult\" Restrain from your Deck, PAST or banished cards to your hand",
       "profiles": {
-        "CC": "When a card battles (once per turn) → Special ARISE this card, then gain 500 Memories",
-        "BC": "When a card battles (once per turn) → Special ARISE this card, then gain 500 Memories\nIf this card is Special ARISEd → add 1 \"Berserker Cult\" Restrain from your Deck, PAST or banished cards to your hand",
-        "CMC": "When a card battles (once per turn) → Special ARISE this card, then gain 500 Memories\nIf this card is Special ARISEd → add 1 \"Berserker Cult\" Restrain from your Deck, PAST or banished cards to your hand"
+        "CC": "When a card battles (once per turn) → Special ARISE this card from your hand, then gain 25 Memories",
+        "BC": "When a card battles (once per turn) → Special ARISE this card from your hand, then gain 25 Memories\nIf this card is Special ARISEd → add 1 \"Berserker Cult\" Restrain from your Deck, PAST or banished cards to your hand",
+        "CMC": "When a card battles (once per turn) → Special ARISE this card from your hand, then gain 25 Memories\nIf this card is Special ARISEd → add 1 \"Berserker Cult\" Restrain from your Deck, PAST or banished cards to your hand"
       },
       "lore": "\"My daughter.. I  mean my CLONE is doing this thing. I am ju-just being a supportive mother!\" she said. The crowd of simps roars with excitement.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/eternal-sentinel-of-disapproval-berserker-cult/"
@@ -143,8 +136,7 @@
       "kind": "normal",
       "faction": "generic",
       "level": 0,
-      "atk": 0,
-      "def": 0,
+      "power": 0,
       "maxCircle": "BC",
       "effect": "Activate (once per turn) → Set 1 \"Berserker Cult\" Restrain from your Deck or banished cards to your field\nWhen your opponent activates an entity effect (once per turn) → Special ARISE 1 \"Berserker Cult\" entity from your hand, PAST or banished cards",
       "profiles": {
@@ -162,14 +154,13 @@
       "kind": "arisaErosion",
       "faction": "syndica",
       "level": 4,
-      "atk": 13,
-      "def": 9,
+      "power": 52,
       "maxCircle": "CMC",
-      "effect": "If a card gains Corruption Counters (twice per turn) → gain 2000 Memories, then send the top 1 card of your Deck to the PAST\nWhile you control 1 or more \"Silverheart\" entity, On the field and in the PAST, this card is also treated as \"Silverheart\"\nIf this card is sent to the PAST (once per turn) → inflict 250 damage to your opponent, then equip 1 ARMORY from your PAST or banished cards to 1 entity you control",
+      "effect": "If a card gains Corruption Counters (twice per turn) → gain 100 Memories, then send the top 1 card of your Deck to the PAST\nWhile you control 1 or more \"Silverheart\" entity, On the field and in the PAST, this card is also treated as \"Silverheart\"\nIf this card is sent to the PAST (once per turn) → inflict 13 damage to your opponent, then equip 1 ARMORY from your PAST or banished cards to 1 entity you control",
       "profiles": {
-        "CC": "If a card gains Corruption Counters (twice per turn) → gain 2000 Memories, then send the top 1 card of your Deck to the PAST",
-        "BC": "If a card gains Corruption Counters (twice per turn) → gain 2000 Memories, then send the top 1 card of your Deck to the PAST\nWhile you control 1 or more \"Silverheart\" entity, On the field and in the PAST, this card is also treated as \"Silverheart\"",
-        "CMC": "If a card gains Corruption Counters (twice per turn) → gain 2000 Memories, then send the top 1 card of your Deck to the PAST\nWhile you control 1 or more \"Silverheart\" entity, On the field and in the PAST, this card is also treated as \"Silverheart\"\nIf this card is sent to the PAST (once per turn) → inflict 250 damage to your opponent, then equip 1 ARMORY from your PAST or banished cards to 1 entity you control"
+        "CC": "If a card gains Corruption Counters (twice per turn) → gain 100 Memories, then send the top 1 card of your Deck to the PAST",
+        "BC": "If a card gains Corruption Counters (twice per turn) → gain 100 Memories, then send the top 1 card of your Deck to the PAST\nWhile you control 1 or more \"Silverheart\" entity, On the field and in the PAST, this card is also treated as \"Silverheart\"",
+        "CMC": "If a card gains Corruption Counters (twice per turn) → gain 100 Memories, then send the top 1 card of your Deck to the PAST\nWhile you control 1 or more \"Silverheart\" entity, On the field and in the PAST, this card is also treated as \"Silverheart\"\nIf this card is sent to the PAST (once per turn) → inflict 13 damage to your opponent, then equip 1 ARMORY from your PAST or banished cards to 1 entity you control"
       },
       "lore": "The cruel world that never accepts the descendant of an army, Fatina ran whenever she been harassed. ",
       "wiki": "https://arise-a.akashahahamad.cc/cards/fatina-the-tommy-gun-new-floranette-kid/"
@@ -180,15 +171,14 @@
       "category": "entity",
       "kind": "arisaPossessed",
       "faction": "syndica",
-      "level": 12,
-      "atk": 1540,
-      "def": 1240,
+      "level": 10,
+      "power": 130,
       "maxCircle": "CMC",
-      "effect": "On the field and in the PAST, this card is also treated as \"Darkness Halo Kael The First\"\nOn the field and in the PAST, this card is also treated as \"Pure Halo Kael The First\"\nWhen your opponent activates an entity effect (once per turn): pay half of your Memories → ARISA 1 \"Kael\" entity at random from your Extra Deck\nWhen your opponent activates a Restrain (once per turn) → ERISE 1 \"Kael\" ERISE at random from your Erise Deck, ignoring its summoning conditions, then gain 2000 Memories\nIf this card is sent to the PAST → gain half of your Memories, then Special ARISE 1 \"Kael\" ERISE from your PAST or banished cards",
+      "effect": "On the field and in the PAST, this card is also treated as \"Darkness Halo Kael The First\"\nOn the field and in the PAST, this card is also treated as \"Pure Halo Kael The First\"\nWhen your opponent activates an entity effect (once per turn): pay half of your Memories → ARISA 1 \"Kael\" entity at random from your Extra Deck\nWhen your opponent activates a Restrain (once per turn) → ERISE 1 \"Kael\" ERISE at random from your Erise Deck, ignoring its summoning conditions, then gain 100 Memories\nIf this card is sent to the PAST → gain half of your Memories, then Special ARISE 1 \"Kael\" ERISE from your PAST or banished cards",
       "profiles": {
         "CC": "On the field and in the PAST, this card is also treated as \"Darkness Halo Kael The First\"\nOn the field and in the PAST, this card is also treated as \"Pure Halo Kael The First\"\nIf this card is sent to the PAST → gain half of your Memories, then Special ARISE 1 \"Kael\" ERISE from your PAST or banished cards",
-        "BC": "On the field and in the PAST, this card is also treated as \"Darkness Halo Kael The First\"\nOn the field and in the PAST, this card is also treated as \"Pure Halo Kael The First\"\nWhen your opponent activates an entity effect (once per turn): pay half of your Memories → ARISA 1 \"Kael\" entity at random from your Extra Deck\nWhen your opponent activates a Restrain (once per turn) → ERISE 1 \"Kael\" ERISE at random from your Erise Deck, ignoring its summoning conditions, then gain 2000 Memories\nIf this card is sent to the PAST → gain half of your Memories, then Special ARISE 1 \"Kael\" ERISE from your PAST or banished cards",
-        "CMC": "On the field and in the PAST, this card is also treated as \"Darkness Halo Kael The First\"\nOn the field and in the PAST, this card is also treated as \"Pure Halo Kael The First\"\nWhen your opponent activates an entity effect (once per turn): pay half of your Memories → ARISA 1 \"Kael\" entity at random from your Extra Deck\nWhen your opponent activates a Restrain (once per turn) → ERISE 1 \"Kael\" ERISE at random from your Erise Deck, ignoring its summoning conditions, then gain 2000 Memories\nIf this card is sent to the PAST → gain half of your Memories, then Special ARISE 1 \"Kael\" ERISE from your PAST or banished cards"
+        "BC": "On the field and in the PAST, this card is also treated as \"Darkness Halo Kael The First\"\nOn the field and in the PAST, this card is also treated as \"Pure Halo Kael The First\"\nWhen your opponent activates an entity effect (once per turn): pay half of your Memories → ARISA 1 \"Kael\" entity at random from your Extra Deck\nWhen your opponent activates a Restrain (once per turn) → ERISE 1 \"Kael\" ERISE at random from your Erise Deck, ignoring its summoning conditions, then gain 100 Memories\nIf this card is sent to the PAST → gain half of your Memories, then Special ARISE 1 \"Kael\" ERISE from your PAST or banished cards",
+        "CMC": "On the field and in the PAST, this card is also treated as \"Darkness Halo Kael The First\"\nOn the field and in the PAST, this card is also treated as \"Pure Halo Kael The First\"\nWhen your opponent activates an entity effect (once per turn): pay half of your Memories → ARISA 1 \"Kael\" entity at random from your Extra Deck\nWhen your opponent activates a Restrain (once per turn) → ERISE 1 \"Kael\" ERISE at random from your Erise Deck, ignoring its summoning conditions, then gain 100 Memories\nIf this card is sent to the PAST → gain half of your Memories, then Special ARISE 1 \"Kael\" ERISE from your PAST or banished cards"
       },
       "lore": "Part of the acceptance is to embrace both the darkness and light on every detail of the history. Accepting that I am a royal blood sounds nice, but from a genocidal queen tho. I inherit her genes in brain capacity and able to wield the same halo center that the queen have wielded back then. I also have to accept that she did evil things to met her goal including using souls bounded to their remains and charges the very weapon everyone fears.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/kael-the-first-point-of-duality/"
@@ -200,8 +190,7 @@
       "kind": "continuous",
       "faction": "generic",
       "level": 0,
-      "atk": 0,
-      "def": 0,
+      "power": 0,
       "maxCircle": "CC",
       "effect": "If it is Chain Link 3 or higher, you can activate this card from your hand\nOn the field and in the PAST, this card is also treated as \"Erosion Caller\"\nQuick Effect, as Chain Link 2 or higher (once per turn): send this card to the PAST → ERISE 1 \"Erosion Caller\" ERISE at random from your Erise Deck, ignoring its summoning conditions, then each player sends the top 1 card of their Deck to the PAST",
       "profiles": {
@@ -209,7 +198,7 @@
         "BC": "If it is Chain Link 3 or higher, you can activate this card from your hand\nOn the field and in the PAST, this card is also treated as \"Erosion Caller\"\nQuick Effect, as Chain Link 2 or higher (once per turn): send this card to the PAST → ERISE 1 \"Erosion Caller\" ERISE at random from your Erise Deck, ignoring its summoning conditions, then each player sends the top 1 card of their Deck to the PAST",
         "CMC": "If it is Chain Link 3 or higher, you can activate this card from your hand\nOn the field and in the PAST, this card is also treated as \"Erosion Caller\"\nQuick Effect, as Chain Link 2 or higher (once per turn): send this card to the PAST → ERISE 1 \"Erosion Caller\" ERISE at random from your Erise Deck, ignoring its summoning conditions, then each player sends the top 1 card of their Deck to the PAST"
       },
-      "lore": "",
+      "lore": "The discharge lasted an instant. Its branching tracks remained in the plate for the Callers to read long after the light had gone.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/lichtenberg-figures/"
     },
     {
@@ -219,8 +208,7 @@
       "kind": "arisaPossessed",
       "faction": "generic",
       "level": 4,
-      "atk": 1400,
-      "def": 1209,
+      "power": 52,
       "maxCircle": "CMC",
       "effect": "When your opponent activates a card or effect targeting a card you control, you must send 1 \"Threnody\" entity you control to the PAST as material to Possessed ARISA this card from your Extra Deck as Chain Link 2 or higher. Once per turn for this card.\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities",
       "profiles": {
@@ -228,8 +216,26 @@
         "BC": "When your opponent activates a card or effect targeting a card you control, you must send 1 \"Threnody\" entity you control to the PAST as material to Possessed ARISA this card from your Extra Deck as Chain Link 2 or higher. Once per turn for this card.\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities",
         "CMC": "When your opponent activates a card or effect targeting a card you control, you must send 1 \"Threnody\" entity you control to the PAST as material to Possessed ARISA this card from your Extra Deck as Chain Link 2 or higher. Once per turn for this card.\nIf this card is sent to the PAST (once per turn) → for the rest of the duel, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities"
       },
-      "lore": "",
+      "lore": "The bargain made Threnody a servant to whoever held the ritual. The Erosion Callers found the knot in that ritual and cut it with a spark. She stayed with them anyway: the first side she ever chose for herself.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/threnody-of-floranette-erosion-caller/"
+    },
+    {
+      "id": "bartholomew-gizmo-the-untold-truth-of-jax",
+      "name": "Bartholomew Gizmo The Untold Truth of Jax",
+      "category": "entity",
+      "kind": "sacrificial",
+      "faction": "generic",
+      "level": 5,
+      "power": 60,
+      "maxCircle": "CC",
+      "effect": "On the field and in the PAST, this card is also treated as \"Runisia\"\nRune Weapon (Main Phase): send 1 entity in your support zones to the PAST (a card equipped to this card can be the one) → choose 1 entity equipped to this card and trigger 1 of its printed effects as this card's own (its own costs are not paid, and it names no card, archetype or nation)\nIf a player draws by a card effect (once per turn) → equip 1 sacrificial entity from your opponent's PAST to this card",
+      "profiles": {
+        "CC": "On the field and in the PAST, this card is also treated as \"Runisia\"\nRune Weapon (Main Phase): send 1 entity in your support zones to the PAST (a card equipped to this card can be the one) → choose 1 entity equipped to this card and trigger 1 of its printed effects as this card's own (its own costs are not paid, and it names no card, archetype or nation)\nIf a player draws by a card effect (once per turn) → equip 1 sacrificial entity from your opponent's PAST to this card",
+        "BC": "On the field and in the PAST, this card is also treated as \"Runisia\"\nRune Weapon (Main Phase): send 1 entity in your support zones to the PAST (a card equipped to this card can be the one) → choose 1 entity equipped to this card and trigger 1 of its printed effects as this card's own (its own costs are not paid, and it names no card, archetype or nation)\nIf a player draws by a card effect (once per turn) → equip 1 sacrificial entity from your opponent's PAST to this card",
+        "CMC": "On the field and in the PAST, this card is also treated as \"Runisia\"\nRune Weapon (Main Phase): send 1 entity in your support zones to the PAST (a card equipped to this card can be the one) → choose 1 entity equipped to this card and trigger 1 of its printed effects as this card's own (its own costs are not paid, and it names no card, archetype or nation)\nIf a player draws by a card effect (once per turn) → equip 1 sacrificial entity from your opponent's PAST to this card"
+      },
+      "lore": "Being the love child of Gizmo and his mistress Jax, post Civil War he rose to found the idea of having a city of Syndica that belongs to no nation and everyone is treated equally.",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/bartholomew-gizmo-the-untold-truth-of-jax/"
     }
   ]
 }

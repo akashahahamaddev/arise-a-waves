@@ -26,3 +26,6 @@ The game launched with the Base Set and Wave 1. Each catalogue update ships with
 | Wave 11.6 | Cloey Silverheart Origin | 11 December 2026 | Released |
 | Wave 11.7 | Tommy Gun Upgrade | 11 December 2026 | Released |
 | Wave 11.8 | The Repented Zephiras | 11 December 2026 | Released |
+| Wave 12 | Aeolidida Chronicles | 1 January 2027 | Upcoming |
+| Wave 13 | Sakakris in Syndica | to be announced | Upcoming |
+| Wave 14 | The Ratukuni | to be announced | Upcoming |

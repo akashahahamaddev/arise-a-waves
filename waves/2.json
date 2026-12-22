@@ -10,14 +10,13 @@
       "kind": "sacrificial",
       "faction": "floranette",
       "level": 5,
-      "atk": 1700,
-      "def": 2000,
+      "power": 60,
       "maxCircle": "BC",
-      "effect": "(Quick Effect): When your opponent activates a card or effect while you control no entities or fewer entities than your opponent: You can pay 500 Memories; Special ARISE this card from your hand. If this card is Special ARISE: You can banish 1 \"Floranette\" card from your PAST; Special ARISE 1 \"Floranette\" entity from your PAST in Defense Position. You can only use each effect of \"Merrli, Counsel Against the War\" once per turn.",
+      "effect": "When your opponent activates a card or effect (once per turn, by name), if you control no entities or you control fewer entities than your opponent: pay 25 Memories → Special ARISE this card\nIf this card is Special ARISEd (once per turn, by name), if your PAST holds 2 or more \"Floranette\" cards: banish 1 \"Floranette\" card from your PAST → Special ARISE 1 \"Floranette\" entity from your PAST in Defense Position",
       "profiles": {
-        "CC": "(Quick Effect): When your opponent activates a card or effect while you control no entities or fewer entities than your opponent: You can pay 500 Memories; Special ARISE this card from your hand. You can only use each effect of \"Merrli, Counsel Against the War\" once per turn.",
-        "BC": "(Quick Effect): When your opponent activates a card or effect while you control no entities or fewer entities than your opponent: You can pay 500 Memories; Special ARISE this card from your hand. If this card is Special ARISE: You can banish 1 \"Floranette\" card from your PAST; Special ARISE 1 \"Floranette\" entity from your PAST in Defense Position. You can only use each effect of \"Merrli, Counsel Against the War\" once per turn.",
-        "CMC": "(Quick Effect): When your opponent activates a card or effect while you control no entities or fewer entities than your opponent: You can pay 500 Memories; Special ARISE this card from your hand. If this card is Special ARISE: You can banish 1 \"Floranette\" card from your PAST; Special ARISE 1 \"Floranette\" entity from your PAST in Defense Position. You can only use each effect of \"Merrli, Counsel Against the War\" once per turn."
+        "CC": "When your opponent activates a card or effect (once per turn, by name), if you control no entities or you control fewer entities than your opponent: pay 25 Memories → Special ARISE this card",
+        "BC": "When your opponent activates a card or effect (once per turn, by name), if you control no entities or you control fewer entities than your opponent: pay 25 Memories → Special ARISE this card\nIf this card is Special ARISEd (once per turn, by name), if your PAST holds 2 or more \"Floranette\" cards: banish 1 \"Floranette\" card from your PAST → Special ARISE 1 \"Floranette\" entity from your PAST in Defense Position",
+        "CMC": "When your opponent activates a card or effect (once per turn, by name), if you control no entities or you control fewer entities than your opponent: pay 25 Memories → Special ARISE this card\nIf this card is Special ARISEd (once per turn, by name), if your PAST holds 2 or more \"Floranette\" cards: banish 1 \"Floranette\" card from your PAST → Special ARISE 1 \"Floranette\" entity from your PAST in Defense Position"
       },
       "lore": "She told her queen the war was wrong. Scheiren marched anyway, and Merrli followed.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/merrli-counsel-against-the-war/"
@@ -29,14 +28,13 @@
       "kind": "sacrificial",
       "faction": "floranette",
       "level": 6,
-      "atk": 1500,
-      "def": 1900,
+      "power": 72,
       "maxCircle": "BC",
-      "effect": "You can Special ARISE this card (from your hand) by banishing 2 \"Floranette\" cards from your PAST. If this card is Special ARISE: You can pay 1000 Memories; Special ARISE up to 2 \"Floranette\" entities with different names from your banished cards in Defense Position. You can only use each effect of \"Merrli and Scheiren Look Away\" once per turn.",
+      "effect": "From your hand (once per turn, by name): banish 2 \"Floranette\" cards from your PAST → Special ARISE this card\nIf this card is Special ARISEd (once per turn, by name): pay 50 Memories → Special ARISE up to 2 \"Floranette\" entities with different names from your banished cards in Defense Position",
       "profiles": {
-        "CC": "You can Special ARISE this card (from your hand) by banishing 2 \"Floranette\" cards from your PAST. You can only use each effect of \"Merrli and Scheiren Look Away\" once per turn.",
-        "BC": "You can Special ARISE this card (from your hand) by banishing 2 \"Floranette\" cards from your PAST. If this card is Special ARISE: You can pay 1000 Memories; Special ARISE up to 2 \"Floranette\" entities with different names from your banished cards in Defense Position. You can only use each effect of \"Merrli and Scheiren Look Away\" once per turn.",
-        "CMC": "You can Special ARISE this card (from your hand) by banishing 2 \"Floranette\" cards from your PAST. If this card is Special ARISE: You can pay 1000 Memories; Special ARISE up to 2 \"Floranette\" entities with different names from your banished cards in Defense Position. You can only use each effect of \"Merrli and Scheiren Look Away\" once per turn."
+        "CC": "From your hand (once per turn, by name): banish 2 \"Floranette\" cards from your PAST → Special ARISE this card",
+        "BC": "From your hand (once per turn, by name): banish 2 \"Floranette\" cards from your PAST → Special ARISE this card\nIf this card is Special ARISEd (once per turn, by name): pay 50 Memories → Special ARISE up to 2 \"Floranette\" entities with different names from your banished cards in Defense Position",
+        "CMC": "From your hand (once per turn, by name): banish 2 \"Floranette\" cards from your PAST → Special ARISE this card\nIf this card is Special ARISEd (once per turn, by name): pay 50 Memories → Special ARISE up to 2 \"Floranette\" entities with different names from your banished cards in Defense Position"
       },
       "lore": "The guards dragged a red-haired peasant past them. The two knights of Floranette said nothing.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/merrli-and-scheiren-look-away/"
@@ -48,14 +46,13 @@
       "kind": "sacrificial",
       "faction": "floranette",
       "level": 5,
-      "atk": 800,
-      "def": 1267,
+      "power": 60,
       "maxCircle": "BC",
-      "effect": "(Quick Effect): When a \"Floranette\" card you control is sent to the PAST or banished by your opponent: You can Special ARISE this card from your hand. (Quick Effect): When your opponent activates a card or effect: You can pay 1000 Memories; negate the activation. You can only use each effect of \"Merrli Senses the Rot of Floranette\" once per turn.",
+      "effect": "If a \"Floranette\" card you control is sent to the PAST from the field by your opponent, or if a \"Floranette\" card you control is banished by your opponent (once per turn, by name) → Special ARISE this card\nWhen your opponent activates a card or effect (once per turn, by name): pay 50 Memories → negate that activation",
       "profiles": {
-        "CC": "(Quick Effect): When a \"Floranette\" card you control is sent to the PAST or banished by your opponent: You can Special ARISE this card from your hand. You can only use each effect of \"Merrli Senses the Rot of Floranette\" once per turn.",
-        "BC": "(Quick Effect): When a \"Floranette\" card you control is sent to the PAST or banished by your opponent: You can Special ARISE this card from your hand. (Quick Effect): When your opponent activates a card or effect: You can pay 1000 Memories; negate the activation. You can only use each effect of \"Merrli Senses the Rot of Floranette\" once per turn.",
-        "CMC": "(Quick Effect): When a \"Floranette\" card you control is sent to the PAST or banished by your opponent: You can Special ARISE this card from your hand. (Quick Effect): When your opponent activates a card or effect: You can pay 1000 Memories; negate the activation. You can only use each effect of \"Merrli Senses the Rot of Floranette\" once per turn."
+        "CC": "If a \"Floranette\" card you control is sent to the PAST from the field by your opponent, or if a \"Floranette\" card you control is banished by your opponent (once per turn, by name) → Special ARISE this card",
+        "BC": "If a \"Floranette\" card you control is sent to the PAST from the field by your opponent, or if a \"Floranette\" card you control is banished by your opponent (once per turn, by name) → Special ARISE this card\nWhen your opponent activates a card or effect (once per turn, by name): pay 50 Memories → negate that activation",
+        "CMC": "If a \"Floranette\" card you control is sent to the PAST from the field by your opponent, or if a \"Floranette\" card you control is banished by your opponent (once per turn, by name) → Special ARISE this card\nWhen your opponent activates a card or effect (once per turn, by name): pay 50 Memories → negate that activation"
       },
       "lore": "The banners still flew and the bells still rang. Merrli knew the kingdom was already dead.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/merrli-senses-the-rot-of-floranette/"
@@ -67,14 +64,13 @@
       "kind": "arisaErosion",
       "faction": "floranette",
       "level": 6,
-      "atk": 1350,
-      "def": 1395,
+      "power": 78,
       "maxCircle": "CMC",
-      "effect": "EROSION ARISA Cost: 6 Corruption Counters from your field. You can also Erosion ARISA this card by paying 2000 Memories instead. When this card is ARISA: Special ARISE up to 2 Level 4 or lower \"Floranette\" entities from your PAST and/or banished cards in Defense Position. Once per turn (Quick Effect): You can pay 500 Memories; Special ARISE 1 \"Floranette\" entity from your banished cards.",
+      "effect": "EROSION ARISA Cost: 6 Corruption Counters from your field.\nMain Phase (once per turn, by name): pay 100 Memories → Erosion ARISA this card from your Extra Deck\nIf this card is ARISA → Special ARISE up to 2 \"Floranette\" entities (Level 4 or lower) from your PAST or banished cards in Defense Position\nQuick Effect (once per turn): pay 25 Memories → Special ARISE 1 \"Floranette\" entity from your banished cards",
       "profiles": {
-        "CC": "EROSION ARISA Cost: 6 Corruption Counters from your field. You can also Erosion ARISA this card by paying 2000 Memories instead.",
-        "BC": "EROSION ARISA Cost: 6 Corruption Counters from your field. You can also Erosion ARISA this card by paying 2000 Memories instead. When this card is ARISA: Special ARISE up to 2 Level 4 or lower \"Floranette\" entities from your PAST and/or banished cards in Defense Position.",
-        "CMC": "EROSION ARISA Cost: 6 Corruption Counters from your field. You can also Erosion ARISA this card by paying 2000 Memories instead. When this card is ARISA: Special ARISE up to 2 Level 4 or lower \"Floranette\" entities from your PAST and/or banished cards in Defense Position. Once per turn (Quick Effect): You can pay 500 Memories; Special ARISE 1 \"Floranette\" entity from your banished cards."
+        "CC": "EROSION ARISA Cost: 6 Corruption Counters from your field.\nMain Phase (once per turn, by name): pay 100 Memories → Erosion ARISA this card from your Extra Deck",
+        "BC": "EROSION ARISA Cost: 6 Corruption Counters from your field.\nMain Phase (once per turn, by name): pay 100 Memories → Erosion ARISA this card from your Extra Deck\nIf this card is ARISA → Special ARISE up to 2 \"Floranette\" entities (Level 4 or lower) from your PAST or banished cards in Defense Position",
+        "CMC": "EROSION ARISA Cost: 6 Corruption Counters from your field.\nMain Phase (once per turn, by name): pay 100 Memories → Erosion ARISA this card from your Extra Deck\nIf this card is ARISA → Special ARISE up to 2 \"Floranette\" entities (Level 4 or lower) from your PAST or banished cards in Defense Position\nQuick Effect (once per turn): pay 25 Memories → Special ARISE 1 \"Floranette\" entity from your banished cards"
       },
       "lore": "Scheiren fell to Merrli's own blade, and still Merrli would not let go of her hand.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/merrli-watches-scheiren-fall/"
@@ -86,14 +82,13 @@
       "kind": "arisaPossessed",
       "faction": "floranette",
       "level": 8,
-      "atk": 1450,
-      "def": 1700,
+      "power": 104,
       "maxCircle": "CMC",
-      "effect": "POSSESSED ARISA Cost: 1 Psychic entity + 1 or more non-Psychic entities whose Levels total 8. Once per turn (Quick Effect): When your opponent activates a card or effect: You can banish 2 \"Floranette\" cards from your PAST (including at least 1 entity); destroy 1 card your opponent controls. If this card is sent to the PAST or banished by your opponent: You can pay 1500 Memories; Special ARISE 1 \"Merrli\" or \"Scheiren\" entity from your PAST or banished cards.",
+      "effect": "POSSESSED ARISA Cost: 1 Psychic entity + 1 or more non-Psychic entities whose Levels total 8.\nWhen your opponent activates a card or effect (once per turn): banish 2 \"Floranette\" cards from your PAST → destroy 1 card your opponent controls\nIf this card is sent to the PAST by your opponent, or if this card is banished by your opponent (once per turn, by name): pay 50 Memories → Special ARISE 1 \"Merrli\" or \"Scheiren\" entity from your PAST or banished cards",
       "profiles": {
-        "CC": "POSSESSED ARISA Cost: 1 Psychic entity + 1 or more non-Psychic entities whose Levels total 8. Once per turn (Quick Effect): When your opponent activates a card or effect: You can banish 2 \"Floranette\" cards from your PAST (including at least 1 entity); destroy 1 card your opponent controls.",
-        "BC": "POSSESSED ARISA Cost: 1 Psychic entity + 1 or more non-Psychic entities whose Levels total 8. Once per turn (Quick Effect): When your opponent activates a card or effect: You can banish 2 \"Floranette\" cards from your PAST (including at least 1 entity); destroy 1 card your opponent controls. If this card is sent to the PAST or banished by your opponent: You can pay 1500 Memories; Special ARISE 1 \"Merrli\" or \"Scheiren\" entity from your PAST or banished cards.",
-        "CMC": "POSSESSED ARISA Cost: 1 Psychic entity + 1 or more non-Psychic entities whose Levels total 8. Once per turn (Quick Effect): When your opponent activates a card or effect: You can banish 2 \"Floranette\" cards from your PAST (including at least 1 entity); destroy 1 card your opponent controls. If this card is sent to the PAST or banished by your opponent: You can pay 1500 Memories; Special ARISE 1 \"Merrli\" or \"Scheiren\" entity from your PAST or banished cards."
+        "CC": "POSSESSED ARISA Cost: 1 Psychic entity + 1 or more non-Psychic entities whose Levels total 8.\nWhen your opponent activates a card or effect (once per turn): banish 2 \"Floranette\" cards from your PAST → destroy 1 card your opponent controls",
+        "BC": "POSSESSED ARISA Cost: 1 Psychic entity + 1 or more non-Psychic entities whose Levels total 8.\nWhen your opponent activates a card or effect (once per turn): banish 2 \"Floranette\" cards from your PAST → destroy 1 card your opponent controls\nIf this card is sent to the PAST by your opponent, or if this card is banished by your opponent (once per turn, by name): pay 50 Memories → Special ARISE 1 \"Merrli\" or \"Scheiren\" entity from your PAST or banished cards",
+        "CMC": "POSSESSED ARISA Cost: 1 Psychic entity + 1 or more non-Psychic entities whose Levels total 8.\nWhen your opponent activates a card or effect (once per turn): banish 2 \"Floranette\" cards from your PAST → destroy 1 card your opponent controls\nIf this card is sent to the PAST by your opponent, or if this card is banished by your opponent (once per turn, by name): pay 50 Memories → Special ARISE 1 \"Merrli\" or \"Scheiren\" entity from your PAST or banished cards"
       },
       "lore": "The queen's blade burned with stolen fire. Merrli met it with the sword Scheiren had once given her.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/merrli-against-the-rogue-queen/"
@@ -105,14 +100,13 @@
       "kind": "arisaPossessed",
       "faction": "floranette",
       "level": 6,
-      "atk": 1500,
-      "def": 1150,
+      "power": 78,
       "maxCircle": "CMC",
-      "effect": "POSSESSED ARISA Cost: 1 Psychic entity + 1 or more non-Psychic entities whose Levels total 6. When this card is ARISA: You can pay 1000 Memories; Special ARISE up to 2 \"Silverheart\" entities from your PAST and/or banished cards. Once per turn (Quick Effect): When your opponent declares an attack: You can banish 1 \"Floranette\" card from your PAST; negate the attack.",
+      "effect": "POSSESSED ARISA Cost: 1 Psychic entity + 1 or more non-Psychic entities whose Levels total 6.\nIf this card is ARISA: pay 50 Memories → Special ARISE up to 2 \"Silverheart\" entities from your PAST or banished cards\nWhen your opponent declares an attack (once per turn): banish 1 \"Floranette\" card from your PAST → negate the attack",
       "profiles": {
-        "CC": "POSSESSED ARISA Cost: 1 Psychic entity + 1 or more non-Psychic entities whose Levels total 6. When this card is ARISA: You can pay 1000 Memories; Special ARISE up to 2 \"Silverheart\" entities from your PAST and/or banished cards.",
-        "BC": "POSSESSED ARISA Cost: 1 Psychic entity + 1 or more non-Psychic entities whose Levels total 6. When this card is ARISA: You can pay 1000 Memories; Special ARISE up to 2 \"Silverheart\" entities from your PAST and/or banished cards. Once per turn (Quick Effect): When your opponent declares an attack: You can banish 1 \"Floranette\" card from your PAST; negate the attack.",
-        "CMC": "POSSESSED ARISA Cost: 1 Psychic entity + 1 or more non-Psychic entities whose Levels total 6. When this card is ARISA: You can pay 1000 Memories; Special ARISE up to 2 \"Silverheart\" entities from your PAST and/or banished cards. Once per turn (Quick Effect): When your opponent declares an attack: You can banish 1 \"Floranette\" card from your PAST; negate the attack."
+        "CC": "POSSESSED ARISA Cost: 1 Psychic entity + 1 or more non-Psychic entities whose Levels total 6.\nIf this card is ARISA: pay 50 Memories → Special ARISE up to 2 \"Silverheart\" entities from your PAST or banished cards",
+        "BC": "POSSESSED ARISA Cost: 1 Psychic entity + 1 or more non-Psychic entities whose Levels total 6.\nIf this card is ARISA: pay 50 Memories → Special ARISE up to 2 \"Silverheart\" entities from your PAST or banished cards\nWhen your opponent declares an attack (once per turn): banish 1 \"Floranette\" card from your PAST → negate the attack",
+        "CMC": "POSSESSED ARISA Cost: 1 Psychic entity + 1 or more non-Psychic entities whose Levels total 6.\nIf this card is ARISA: pay 50 Memories → Special ARISE up to 2 \"Silverheart\" entities from your PAST or banished cards\nWhen your opponent declares an attack (once per turn): banish 1 \"Floranette\" card from your PAST → negate the attack"
       },
       "lore": "Through the smoke she saw the blue fire and the girl burning in it, and knew whose knight she should have been.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/scheiren-duty-abandoned/"
@@ -124,14 +118,13 @@
       "kind": "arisaErosion",
       "faction": "floranette",
       "level": 7,
-      "atk": 1650,
-      "def": 1600,
+      "power": 91,
       "maxCircle": "CMC",
-      "effect": "EROSION ARISA Cost: 7 Corruption Counters from your field. You can also Erosion ARISA this card by banishing 7 \"Floranette\" cards from your PAST instead. When this card is ARISA: You can pay half your Memories; Special ARISE as many \"Floranette\" entities as possible from your banished cards. Once per turn (Quick Effect): When your opponent activates a card or effect: You can banish 1 \"Floranette\" entity you control; negate the activation.",
+      "effect": "EROSION ARISA Cost: 7 Corruption Counters from your field.\nMain Phase (once per turn, by name): banish 7 \"Floranette\" cards from your PAST → Erosion ARISA this card from your Extra Deck\nIf this card is ARISA, if you have 2 or more Memories: pay half of your Memories → Special ARISE as many \"Floranette\" entities as possible from your banished cards\nWhen your opponent activates a card or effect (once per turn): banish 1 \"Floranette\" entity (other than this card) from your entity zones → negate that activation",
       "profiles": {
-        "CC": "EROSION ARISA Cost: 7 Corruption Counters from your field. You can also Erosion ARISA this card by banishing 7 \"Floranette\" cards from your PAST instead.",
-        "BC": "EROSION ARISA Cost: 7 Corruption Counters from your field. You can also Erosion ARISA this card by banishing 7 \"Floranette\" cards from your PAST instead. When this card is ARISA: You can pay half your Memories; Special ARISE as many \"Floranette\" entities as possible from your banished cards.",
-        "CMC": "EROSION ARISA Cost: 7 Corruption Counters from your field. You can also Erosion ARISA this card by banishing 7 \"Floranette\" cards from your PAST instead. When this card is ARISA: You can pay half your Memories; Special ARISE as many \"Floranette\" entities as possible from your banished cards. Once per turn (Quick Effect): When your opponent activates a card or effect: You can banish 1 \"Floranette\" entity you control; negate the activation."
+        "CC": "EROSION ARISA Cost: 7 Corruption Counters from your field.\nMain Phase (once per turn, by name): banish 7 \"Floranette\" cards from your PAST → Erosion ARISA this card from your Extra Deck",
+        "BC": "EROSION ARISA Cost: 7 Corruption Counters from your field.\nMain Phase (once per turn, by name): banish 7 \"Floranette\" cards from your PAST → Erosion ARISA this card from your Extra Deck\nIf this card is ARISA, if you have 2 or more Memories: pay half of your Memories → Special ARISE as many \"Floranette\" entities as possible from your banished cards",
+        "CMC": "EROSION ARISA Cost: 7 Corruption Counters from your field.\nMain Phase (once per turn, by name): banish 7 \"Floranette\" cards from your PAST → Erosion ARISA this card from your Extra Deck\nIf this card is ARISA, if you have 2 or more Memories: pay half of your Memories → Special ARISE as many \"Floranette\" entities as possible from your banished cards\nWhen your opponent activates a card or effect (once per turn): banish 1 \"Floranette\" entity (other than this card) from your entity zones → negate that activation"
       },
       "lore": "Merrli ended it herself. No one else had the right.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/the-end-of-scheiren/"
@@ -143,14 +136,13 @@
       "kind": "normal",
       "faction": "floranette",
       "level": 4,
-      "atk": 1104,
-      "def": 1002,
+      "power": 40,
       "maxCircle": "CMC",
-      "effect": "When a card your opponent controls declares an attack (once per turn), if you control 1 or more \"Malphas\" entity → Special ARISE this card, then send the top 1 card of your opponent's Deck to the PAST\nWhen your opponent declares an attack (once per turn), if you control 1 or more \"Malphas\" entity → send this card to the PAST, then Set 1 \"Berserker Cult\" Restrain from your Deck to your field, then add 1 \"Sentinel of Disapproval\" entity from your Deck, PAST or banished cards to your hand\nWhile you control 1 or more \"Malphas\" entity, This card can be the entire material of \"Sentinel of Disapproval\" ERISE or ARISA",
+      "effect": "When a card your opponent controls declares an attack (once per turn), if you control 1 or more \"Malphas\" entity → Special ARISE this card from your hand, PAST or banished cards, then send the top 1 card of your opponent's Deck to the PAST\nWhen your opponent declares an attack (once per turn), if you control 1 or more \"Malphas\" entity → send this card to the PAST, then Set 1 \"Berserker Cult\" Restrain from your Deck to your field, then add 1 \"Sentinel of Disapproval\" entity from your Deck, PAST or banished cards to your hand\nWhile you control 1 or more \"Malphas\" entity, This card can be the entire material of \"Sentinel of Disapproval\" ERISE or ARISA",
       "profiles": {
-        "CC": "When a card your opponent controls declares an attack (once per turn), if you control 1 or more \"Malphas\" entity → Special ARISE this card, then send the top 1 card of your opponent's Deck to the PAST",
-        "BC": "When a card your opponent controls declares an attack (once per turn), if you control 1 or more \"Malphas\" entity → Special ARISE this card, then send the top 1 card of your opponent's Deck to the PAST\nWhen your opponent declares an attack (once per turn), if you control 1 or more \"Malphas\" entity → send this card to the PAST, then Set 1 \"Berserker Cult\" Restrain from your Deck to your field, then add 1 \"Sentinel of Disapproval\" entity from your Deck, PAST or banished cards to your hand",
-        "CMC": "When a card your opponent controls declares an attack (once per turn), if you control 1 or more \"Malphas\" entity → Special ARISE this card, then send the top 1 card of your opponent's Deck to the PAST\nWhen your opponent declares an attack (once per turn), if you control 1 or more \"Malphas\" entity → send this card to the PAST, then Set 1 \"Berserker Cult\" Restrain from your Deck to your field, then add 1 \"Sentinel of Disapproval\" entity from your Deck, PAST or banished cards to your hand\nWhile you control 1 or more \"Malphas\" entity, This card can be the entire material of \"Sentinel of Disapproval\" ERISE or ARISA"
+        "CC": "When a card your opponent controls declares an attack (once per turn), if you control 1 or more \"Malphas\" entity → Special ARISE this card from your hand, PAST or banished cards, then send the top 1 card of your opponent's Deck to the PAST",
+        "BC": "When a card your opponent controls declares an attack (once per turn), if you control 1 or more \"Malphas\" entity → Special ARISE this card from your hand, PAST or banished cards, then send the top 1 card of your opponent's Deck to the PAST\nWhen your opponent declares an attack (once per turn), if you control 1 or more \"Malphas\" entity → send this card to the PAST, then Set 1 \"Berserker Cult\" Restrain from your Deck to your field, then add 1 \"Sentinel of Disapproval\" entity from your Deck, PAST or banished cards to your hand",
+        "CMC": "When a card your opponent controls declares an attack (once per turn), if you control 1 or more \"Malphas\" entity → Special ARISE this card from your hand, PAST or banished cards, then send the top 1 card of your opponent's Deck to the PAST\nWhen your opponent declares an attack (once per turn), if you control 1 or more \"Malphas\" entity → send this card to the PAST, then Set 1 \"Berserker Cult\" Restrain from your Deck to your field, then add 1 \"Sentinel of Disapproval\" entity from your Deck, PAST or banished cards to your hand\nWhile you control 1 or more \"Malphas\" entity, This card can be the entire material of \"Sentinel of Disapproval\" ERISE or ARISA"
       },
       "lore": "The people of Floranette deserve to have a better life than being in a continuous war period just because we believe everyone else needs Floranette's guidance.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/asmiya-the-malphas-berserker-cult-leader/"
@@ -162,16 +154,15 @@
       "kind": "sacrificial",
       "faction": "floranette",
       "level": 5,
-      "atk": 11,
-      "def": 12,
+      "power": 60,
       "maxCircle": "CMC",
-      "effect": "When your opponent declares an attack (once per turn), if you control 1 or more \"Malphas\" entity → Special ARISE this card, then every other entity on the field loses all its ATK, and this card gains ATK equal to 1/10 of the total ATK they lost (rounded down)\nIf this card is sent to the PAST (once per turn), if you control 1 or more \"Malphas\" entity → each player draws cards equal to half the cards on the field (rounded down)\nOn the field and in the PAST, this card is also treated as \"Sentinel of Disapproval\"",
+      "effect": "When your opponent declares an attack (once per turn), if you control 1 or more \"Malphas\" entity → Special ARISE this card from your hand, PAST or banished cards, then every other entity on the field loses all its Power, and this card gains Power equal to 1/10 of the total Power they lost (rounded down)\nIf this card is sent to the PAST (once per turn), if you control 1 or more \"Malphas\" entity → each player draws cards equal to half the cards on the field (rounded down)\nOn the field and in the PAST, this card is also treated as \"Sentinel of Disapproval\"",
       "profiles": {
-        "CC": "When your opponent declares an attack (once per turn), if you control 1 or more \"Malphas\" entity → Special ARISE this card, then every other entity on the field loses all its ATK, and this card gains ATK equal to 1/10 of the total ATK they lost (rounded down)",
-        "BC": "When your opponent declares an attack (once per turn), if you control 1 or more \"Malphas\" entity → Special ARISE this card, then every other entity on the field loses all its ATK, and this card gains ATK equal to 1/10 of the total ATK they lost (rounded down)\nIf this card is sent to the PAST (once per turn), if you control 1 or more \"Malphas\" entity → each player draws cards equal to half the cards on the field (rounded down)",
-        "CMC": "When your opponent declares an attack (once per turn), if you control 1 or more \"Malphas\" entity → Special ARISE this card, then every other entity on the field loses all its ATK, and this card gains ATK equal to 1/10 of the total ATK they lost (rounded down)\nIf this card is sent to the PAST (once per turn), if you control 1 or more \"Malphas\" entity → each player draws cards equal to half the cards on the field (rounded down)\nOn the field and in the PAST, this card is also treated as \"Sentinel of Disapproval\""
+        "CC": "When your opponent declares an attack (once per turn), if you control 1 or more \"Malphas\" entity → Special ARISE this card from your hand, PAST or banished cards, then every other entity on the field loses all its Power, and this card gains Power equal to 1/10 of the total Power they lost (rounded down)",
+        "BC": "When your opponent declares an attack (once per turn), if you control 1 or more \"Malphas\" entity → Special ARISE this card from your hand, PAST or banished cards, then every other entity on the field loses all its Power, and this card gains Power equal to 1/10 of the total Power they lost (rounded down)\nIf this card is sent to the PAST (once per turn), if you control 1 or more \"Malphas\" entity → each player draws cards equal to half the cards on the field (rounded down)",
+        "CMC": "When your opponent declares an attack (once per turn), if you control 1 or more \"Malphas\" entity → Special ARISE this card from your hand, PAST or banished cards, then every other entity on the field loses all its Power, and this card gains Power equal to 1/10 of the total Power they lost (rounded down)\nIf this card is sent to the PAST (once per turn), if you control 1 or more \"Malphas\" entity → each player draws cards equal to half the cards on the field (rounded down)\nOn the field and in the PAST, this card is also treated as \"Sentinel of Disapproval\""
       },
-      "lore": "",
+      "lore": "Asmiya swung a common axe through the fire. Malphas had shown her how to light it, and now an entire class was waiting for Asmiya to show them how to hold it.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/teen-asmiya-the-malphas-berserker-cult-leader/"
     },
     {
@@ -181,14 +172,13 @@
       "kind": "normal",
       "faction": "syndica",
       "level": 4,
-      "atk": 900,
-      "def": 423,
+      "power": 40,
       "maxCircle": "BC",
-      "effect": "On the field and in the PAST, this card is also treated as \"Darkness Halo Kael The First\"\nAutonomous Future: records each effect your opponent resolves (+100 Aura), filed in Flaming, Ocean and Windy logs; negations are not recorded. Its Aura adds to its ATK and DEF (up to 1000)\nAutonomous Future: when a log holds 5 records, execute that whole log by itself and purge its records, then ARISA 1 \"Kael The First\" ARISA at random from your PAST, banished cards or Extra Deck",
+      "effect": "On the field and in the PAST, this card is also treated as \"Darkness Halo Kael The First\"\nAutonomous Future: records each effect your opponent resolves (+100 Aura), filed in Flaming, Ocean and Windy logs; negations are not recorded\nAutonomous Future: when a log holds 5 records, execute that whole log by itself and purge its records, then ARISA 1 \"Kael The First\" ARISA at random from your PAST, banished cards or Extra Deck",
       "profiles": {
         "CC": "On the field and in the PAST, this card is also treated as \"Darkness Halo Kael The First\"\nAutonomous Future: when a log holds 5 records, execute that whole log by itself and purge its records, then ARISA 1 \"Kael The First\" ARISA at random from your PAST, banished cards or Extra Deck",
-        "BC": "On the field and in the PAST, this card is also treated as \"Darkness Halo Kael The First\"\nAutonomous Future: records each effect your opponent resolves (+100 Aura), filed in Flaming, Ocean and Windy logs; negations are not recorded. Its Aura adds to its ATK and DEF (up to 1000)\nAutonomous Future: when a log holds 5 records, execute that whole log by itself and purge its records, then ARISA 1 \"Kael The First\" ARISA at random from your PAST, banished cards or Extra Deck",
-        "CMC": "On the field and in the PAST, this card is also treated as \"Darkness Halo Kael The First\"\nAutonomous Future: records each effect your opponent resolves (+100 Aura), filed in Flaming, Ocean and Windy logs; negations are not recorded. Its Aura adds to its ATK and DEF (up to 1000)\nAutonomous Future: when a log holds 5 records, execute that whole log by itself and purge its records, then ARISA 1 \"Kael The First\" ARISA at random from your PAST, banished cards or Extra Deck"
+        "BC": "On the field and in the PAST, this card is also treated as \"Darkness Halo Kael The First\"\nAutonomous Future: records each effect your opponent resolves (+100 Aura), filed in Flaming, Ocean and Windy logs; negations are not recorded\nAutonomous Future: when a log holds 5 records, execute that whole log by itself and purge its records, then ARISA 1 \"Kael The First\" ARISA at random from your PAST, banished cards or Extra Deck",
+        "CMC": "On the field and in the PAST, this card is also treated as \"Darkness Halo Kael The First\"\nAutonomous Future: records each effect your opponent resolves (+100 Aura), filed in Flaming, Ocean and Windy logs; negations are not recorded\nAutonomous Future: when a log holds 5 records, execute that whole log by itself and purge its records, then ARISA 1 \"Kael The First\" ARISA at random from your PAST, banished cards or Extra Deck"
       },
       "lore": "\"I cannot be forever downed just because of where I came from right?\" said Kael The First",
       "wiki": "https://arise-a.akashahahamad.cc/cards/kael-the-first-acceptance/"
@@ -200,8 +190,7 @@
       "kind": "arisaPossessed",
       "faction": "syndica",
       "level": 8,
-      "atk": 1050,
-      "def": 450,
+      "power": 104,
       "maxCircle": "CMC",
       "effect": "Main Phase, as Chain Link 3 or higher (once per turn), if you control 1 or more \"Darkness Halo Kael The First\" entity → send 1 random Caster or Restrain your opponent controls to the PAST\nWhen an Autonomous on your field records or replays an effect (once per turn) → gain half of your Memories",
       "profiles": {
@@ -219,8 +208,7 @@
       "kind": "arisaErosion",
       "faction": "generic",
       "level": 2,
-      "atk": 1500,
-      "def": 1200,
+      "power": 26,
       "maxCircle": "CMC",
       "effect": "When your opponent adds a card from their Deck to their hand outside the Draw Phase, you must remove 2 Corruption Counters from your field to Erosion ARISA this card from your Extra Deck. Once per turn for this card.\nIf a card your opponent controls is added to the hand (once per turn) → each player draws 1\nIf this card is sent to the PAST (once per turn) → for the rest of this turn, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities",
       "profiles": {
@@ -228,8 +216,26 @@
         "BC": "When your opponent adds a card from their Deck to their hand outside the Draw Phase, you must remove 2 Corruption Counters from your field to Erosion ARISA this card from your Extra Deck. Once per turn for this card.\nIf a card your opponent controls is added to the hand (once per turn) → each player draws 1\nIf this card is sent to the PAST (once per turn) → for the rest of this turn, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities",
         "CMC": "When your opponent adds a card from their Deck to their hand outside the Draw Phase, you must remove 2 Corruption Counters from your field to Erosion ARISA this card from your Extra Deck. Once per turn for this card.\nIf a card your opponent controls is added to the hand (once per turn) → each player draws 1\nIf this card is sent to the PAST (once per turn) → for the rest of this turn, you cannot Normal ARISE \"Darkmagia\" entity or \"Floranette\" entity or \"Runisia\" entity or \"Syndica\" entities"
       },
-      "lore": "",
+      "lore": "Her ancestor baked bread in early Darkmagia and paid the oligarchs' tax on every crumb. Cyneburga kept the bakery and the slogan. \"Every bit matters,\" she says, and now the Erosion Callers are the ones counting what is owed.",
       "wiki": "https://arise-a.akashahahamad.cc/cards/cyneburga-of-every-bit-erosion-caller/"
+    },
+    {
+      "id": "inanna-calliope-of-leon-s-disciple",
+      "name": "Inanna Calliope of Leon's Disciple",
+      "category": "entity",
+      "kind": "arisaErosion",
+      "faction": "hybrid",
+      "level": 3,
+      "power": 39,
+      "maxCircle": "CMC",
+      "effect": "This card cannot attack unless you tribute 1 other ARMORY you control",
+      "profiles": {
+        "CC": "This card cannot attack unless you tribute 1 other ARMORY you control",
+        "BC": "This card cannot attack unless you tribute 1 other ARMORY you control",
+        "CMC": "This card cannot attack unless you tribute 1 other ARMORY you control"
+      },
+      "lore": "Inanna is the daughter of Calliope and the granddaughter of Enheduanna joins the Rais the Second's faction with her senior Kubaba. She refuse to settle down in peaceful Sunken city like his brother Cyrus as she is inspired by the stories about the great nation of the past and believes to continue the fight her grandmother chose to fight, which she joined decades post Civil War. Later become the second wife of Rais the Second next to Kubaba and continue their fight in Syndica as Mob Justice. She is also the mother to Enheduanna the Second. ",
+      "wiki": "https://arise-a.akashahahamad.cc/cards/inanna-calliope-of-leon-s-disciple/"
     }
   ]
 }
