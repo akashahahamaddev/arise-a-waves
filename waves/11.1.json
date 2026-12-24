@@ -227,12 +227,12 @@
       "faction": "generic",
       "level": 0,
       "power": 0,
-      "maxCircle": "CC",
-      "effect": "Activate, as Chain Link 2 or higher (once per turn) → create 2 \"Sierra Kael Tokens\" (Level 3 Water, Power 30; Autonomous Future: records nothing by itself, filed in Flaming, Ocean and Windy logs; a log executes at 2 records)",
+      "maxCircle": "BC",
+      "effect": "Activate, as Chain Link 2 or higher (once per turn) → create 2 \"Sierra Kael Tokens\" (Level 3 Water, Power 30; Autonomous Future: records nothing by itself, filed in Flaming, Ocean and Windy logs; a log executes at 2 records)\nEach \"Sierra Kael\", \"Kael, the Darkmagia Harbinger\" or \"Kael of Darkmagia\" entity you control gains 25 Power and can make 1 extra attack each Battle Phase",
       "profiles": {
         "CC": "Activate, as Chain Link 2 or higher (once per turn) → create 2 \"Sierra Kael Tokens\" (Level 3 Water, Power 30; Autonomous Future: records nothing by itself, filed in Flaming, Ocean and Windy logs; a log executes at 2 records)",
-        "BC": "Activate, as Chain Link 2 or higher (once per turn) → create 2 \"Sierra Kael Tokens\" (Level 3 Water, Power 30; Autonomous Future: records nothing by itself, filed in Flaming, Ocean and Windy logs; a log executes at 2 records)",
-        "CMC": "Activate, as Chain Link 2 or higher (once per turn) → create 2 \"Sierra Kael Tokens\" (Level 3 Water, Power 30; Autonomous Future: records nothing by itself, filed in Flaming, Ocean and Windy logs; a log executes at 2 records)"
+        "BC": "Activate, as Chain Link 2 or higher (once per turn) → create 2 \"Sierra Kael Tokens\" (Level 3 Water, Power 30; Autonomous Future: records nothing by itself, filed in Flaming, Ocean and Windy logs; a log executes at 2 records)\nEach \"Sierra Kael\", \"Kael, the Darkmagia Harbinger\" or \"Kael of Darkmagia\" entity you control gains 25 Power and can make 1 extra attack each Battle Phase",
+        "CMC": "Activate, as Chain Link 2 or higher (once per turn) → create 2 \"Sierra Kael Tokens\" (Level 3 Water, Power 30; Autonomous Future: records nothing by itself, filed in Flaming, Ocean and Windy logs; a log executes at 2 records)\nEach \"Sierra Kael\", \"Kael, the Darkmagia Harbinger\" or \"Kael of Darkmagia\" entity you control gains 25 Power and can make 1 extra attack each Battle Phase"
       },
       "lore": "\"Go away, breed of Floranette Lab\" said a children at the playground. \"L-leave me alone!\" said Kael The First. ",
       "wiki": "https://arise-a.akashahahamad.cc/cards/racism-perspective-fake-empress-bloodline/"
